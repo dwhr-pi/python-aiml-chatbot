@@ -143,8 +143,8 @@
             <learn>standard-de/update_mccormick-de.aiml</learn>
             <learn>standard-de/update1-de.aiml</learn>
 <learn>standard-de/last_fortress_underground/last_fortress_underground-de.aiml</learn>
+
 <learn>errors.aiml</learn>
-</learn>
-</template>
+        </template>
     </category>
 </aiml>
