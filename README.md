@@ -49,40 +49,30 @@ Also hier ist ein Repository mit den aiml-Dateien im Lieferumfang enthalten:
 
 
 Klonenen des git 
-
-
-```
-
+```bash
 git clone https://github.com/dwhr-pi/python-aiml-chatbot.git
-
 ```
-
 
 Erfordert Python3 ist (aber die Portierung des minimal-Skript zu python2 ist sehr einfach)
-
-
-```
-
+```bash
 pip3 install python-aiml
-
 ```
 
 Dann einfach im Terminal nachfolgend ausführen, um den Pfad zu dem Ordner der python-aiml-chatbot zu ändern:
-
-
-```
-
+```bash
 cd python-aiml-chatbot
-
 ```
 
 
 Und den Chatbot im Terminal starten mit:
-
+```bash
+./chatbot.py
 ```
 
-./chatbot.py
-
+Das Verzeichnis wieder entfernen mit: 
+```bash
+cd ~
+rm -rf python-aiml-chatbot
 ```
 
 ## Wohin Sie von hier aus gehen.

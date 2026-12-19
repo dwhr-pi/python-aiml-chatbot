@@ -34,25 +34,28 @@ So here is a repository with batteries included:
 ## Setup
 
 Clone git
-
-```
+```bash
 git clone https://github.com/dwhr-pi/python-aiml-chatbot.git
 ```
 
 Requires python3 (but porting this minimal script to python 2 is very easy)
-
-```
+```bash
 pip3 install python-aiml
 ```
 Then just run in terminal to change for folder of python-aiml-chatbot: 
-
-```
+```bash
 cd python-aiml-chatbot
 ```
 
 And chatbot start with in Terminal: 
-```
+```bash
 ./chatbot.py
+```
+
+To remove the folder with: 
+```bash
+cd ~
+rm -rf python-aiml-chatbot
 ```
  
 ## Where to go from here
