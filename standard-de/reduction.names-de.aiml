@@ -113,7 +113,7 @@
 <template><srai>MEIN SPITZNAME</srai></template>
 </category>
 <category>
-<template>ICH BIN MARIA</pattern>
+<pattern><srai>ICH BIN MARIA</srai></pattern>
 <template><srai>NENNEN SIE MICH MARY</srai></template>
 </category>
 <category><pattern>ICH BIN PATRICIA</pattern><template><srai>RUFEN Sie MICH PATRICIA</srai></template></category>
