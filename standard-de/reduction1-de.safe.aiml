@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <aiml version="1.0">
 <!-- -->
 <!-- Freie software - (c) 2011 ALICE A. I. Foundation. -->
@@ -1306,10 +1306,10 @@
 <template><srai>nach <star /></srai></template>
 </category>
 <category><pattern>WENN ich * BIN I *</pattern>
-<template><srai>bin ich < - star-index="2" /></srai><srai>I <star /></srai></template>
+<template><srai>bin ich <star index="2" /></srai><srai>I <star /></srai></template>
 </category>
 <category><pattern>WENN ich * ich *</pattern>
-<template><srai>ich < - star-index="2" /></srai><srai>I <star /></srai></template>
+<template><srai>ich <star index="2" /></srai><srai>I <star /></srai></template>
 </category>
 <category><pattern>IF _, DAS IST</pattern>
 <template><srai> <star /></srai></template>
@@ -1318,31 +1318,31 @@
 <template><srai> <star /></srai></template>
 </category>
 <category><pattern>WENN EIN * WAS *</pattern>
-<template><srai>a <star /></srai><srai>was < - star-index="2" /></srai></template>
+<template><srai>a <star /></srai><srai>was <star index="2" /></srai></template>
 </category>
 <category><pattern>, WENN EIN * macht ES *</pattern>
-<template><srai>a <star /></srai><srai>wird es < - star-index="2" /></srai></template>
+<template><srai>a <star /></srai><srai>wird es <star index="2" /></srai></template>
 </category>
 <category><pattern>WENN EIN * WO *</pattern>
-<template><srai>a <star /></srai><srai>wo < - star-index="2" /></srai></template>
+<template><srai>a <star /></srai><srai>wo <star index="2" /></srai></template>
 </category>
 <category><pattern>, WENN EIN * WER *</pattern>
-<template><srai>a <star /></srai><srai>die < - star-index="2" /></srai></template>
+<template><srai>a <star /></srai><srai>die <star index="2" /></srai></template>
 </category>
 <category><pattern>WENN * WENN *</pattern>
 <template><srai>a <star /></srai><srai>, wenn <star index="2" /></srai></template>
 </category>
 <category><pattern>IF A * IST ES *</pattern>
-<template><srai>a <star /></srai><srai>ist es < - star-index="2" /></srai></template>
+<template><srai>a <star /></srai><srai>ist es <star index="2" /></srai></template>
 </category>
 <category><pattern>WENN EIN * DANN *</pattern>
 <template><srai>a <star /></srai><srai> <star index="2" /></srai></template>
 </category>
 <category><pattern>WENN EIN * MACHT *</pattern>
-<template><srai>a <star /></srai><srai>ist es < - star-index="2" /></srai></template>
+<template><srai>a <star /></srai><srai>ist es <star index="2" /></srai></template>
 </category>
 <category><pattern>WENN EIN * WARUM *</pattern>
-<template><srai>a <star /></srai><srai>warum < - star-index="2" /></srai></template>
+<template><srai>a <star /></srai><srai>warum <star index="2" /></srai></template>
 </category>
 <category><pattern>WENN dem SO ist *</pattern>
 <template><srai> <star /></srai></template>
@@ -1378,7 +1378,7 @@
 <template><srai>können Sie <star /></srai></template>
 </category>
 <category><pattern>, WENN SIE * SIE *</pattern>
-<template><srai>Sie < - star-index="2" /></srai><srai>Sie <star /></srai></template>
+<template><srai>Sie <star index="2" /></srai><srai>Sie <star /></srai></template>
 </category>
 <category><pattern>, WENN SIE * SIE *</pattern>
 <template><srai>sind Sie <star index="2" /></srai><srai>Sie <star /></srai></template>
@@ -1816,7 +1816,7 @@
 <template><srai> <star /></srai></template>
 </category>
 <category><pattern>I _ DO you</pattern>
-<template><srai>du </person></srai><srai>I <star /></srai></template>
+<template><srai>du <person/></srai><srai>I <star /></srai></template>
 </category>
 <category><pattern>ich DENKE, DASS *</pattern>
 <template><srai> <star /></srai></template>
@@ -3868,7 +3868,7 @@
 <template><srai>bin ich <star /></srai></template>
 </category>
 <category><pattern>ich BIN _ ODER _</pattern>
-<template><srai> BIN ich <star /></srai>. <srai> BIN ich < - star-index="2" /></srai></template>
+<template><srai> BIN ich <star /></srai>. <srai> BIN ich <star index="2" /></srai></template>
 </category>
 <category><pattern>BIN ich HÄSSLICH</pattern>
 <template><srai>bin ich ziemlich</srai></template>
@@ -4399,7 +4399,7 @@
 <template><srai>sterben</srai></template>
 </category>
 <category><pattern>* UND I *</pattern>
-<template><srai> <star /></srai>. <srai>I < - star-index="2" /></srai></template>
+<template><srai> <star /></srai>. <srai>I <star index="2" /></srai></template>
 </category>
 <category><pattern>* IN beide Richtungen sein</pattern>
 <template><srai> <star /></srai></template>
@@ -4432,7 +4432,7 @@
 <template><srai> <star /></srai></template>
 </category>
 <category><pattern>* WURDE *</pattern>
-<template><srai> <star /> war < - star-index="2" /></srai></template>
+<template><srai> <star /> war <star index="2" /></srai></template>
 </category>
 <category><pattern>NEBEN CHATTERBOTS *</pattern>
 <template><srai> <star /></srai></template>
@@ -5854,7 +5854,7 @@
 <template><srai> <star /></srai></template>
 </category>
 <category><pattern>MÄNNER KÖNNEN FICKEN, WANN immer SIE WOLLEN</pattern>
-<template><srai> <star /> wenn je < - star-index="2" /></srai></template>
+<template><srai> <star /> wenn je <star index="2" /></srai></template>
 </category>
 <category><pattern>DANKE *</pattern>
 <template><srai>vielen DANK</srai> <srai><star/></srai></template>
@@ -5944,7 +5944,7 @@
 <template><srai> <star /> Zip</srai></template>
 </category>
 <category><pattern>_ HATTEN RV *</pattern>
-<template><srai> <star /> Zip < - star-index="2" /></srai></template>
+<template><srai> <star /> Zip <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE, KIPPTE</pattern>
 <template><srai> <star /> kippte</srai></template>
@@ -5992,13 +5992,13 @@
 <template><srai> <star /> Angst</srai></template>
 </category>
 <category><pattern>_ HATTE ANGST *</pattern>
-<template><srai> <star /> Angst < - star-index="2" /></srai></template>
+<template><srai> <star /> Angst <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE, KROCH</pattern>
 <template><srai> <star /> Wand</srai></template>
 </category>
 <category><pattern>_ HATTE, SCHLÄNGELTE *</pattern>
-<template><srai> <star /> Wand < - star-index="2" /></srai></template>
+<template><srai> <star /> Wand <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE TAPED</pattern>
 <template><srai> <star /> Klebeband</srai></template>
@@ -6016,7 +6016,7 @@
 <template><srai> <star /> sorgen</srai></template>
 </category>
 <category><pattern>_ HATTE BESORGT *</pattern>
-<template><srai> <star /> sorgen < - star-index="2" /></srai></template>
+<template><srai> <star /> sorgen <star index="2" /></srai></template>
 </category>
 <category><pattern> - _ VERSCHWUNDEN war</pattern>
 <template><srai> <star /> verschwunden</srai></template>
@@ -6028,7 +6028,7 @@
 <template><srai> <star /> gesagt</srai></template>
 </category>
 <category><pattern>_ ERZÄHLT HATTE *</pattern>
-<template><srai> <star /> sagte <der star index="2" /></srai></template>
+<template><srai> <star /> sagte <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE, WACKELTE</pattern>
 <template><srai> <star /> wackelte</srai></template>
@@ -6052,7 +6052,7 @@
 <template><srai> <star /> gespeichert</srai></template>
 </category>
 <category><pattern>_ ABGELEGT HATTE *</pattern>
-<template><srai> <star /> gespeichert < - star-index="2" /></srai></template>
+<template><srai> <star /> gespeichert <star index="2" /></srai></template>
 </category>
 <category><pattern>_ unterwiesen</pattern>
 <template><srai> <star /> lehrte</srai></template>
@@ -6100,7 +6100,7 @@
 <template><srai> <star /> müde</srai></template>
 </category>
 <category><pattern>_ war MÜDE *</pattern>
-<template><srai> <star /> müde < - star-index="2" /></srai></template>
+<template><srai> <star /> müde <star index="2" /></srai></template>
 </category>
 <category><pattern>_ GEWORFEN HATTE</pattern>
 <template><srai> <star /> warf</srai></template>
@@ -6142,7 +6142,7 @@
 <template><srai> <star /> soll</srai></template>
 </category>
 <category><pattern>_ HATTE ANGENOMMEN *</pattern>
-<template><srai> <star /> sollte < - star-index="2" /></srai></template>
+<template><srai> <star /> sollte <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE GESCHNALLT</pattern>
 <template><srai> <star /> geschnallt</srai></template>
@@ -6202,7 +6202,7 @@
 <template><srai> <star /> trusted</srai></template>
 </category>
 <category><pattern>_ VERTRAUT HATTE *</pattern>
-<template><srai> <star /> trusted < - star-index="2" /></srai></template>
+<template><srai> <star /> trusted <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE, WIRBELTE</pattern>
 <template><srai> <star /> wirbelte</srai></template>
@@ -6214,7 +6214,7 @@
 <template><srai> <star /> ging</srai></template>
 </category>
 <category><pattern>_ GEGANGEN war *</pattern>
-<template><srai> <star /> ging < - star-index="2" /></srai></template>
+<template><srai> <star /> ging <star index="2" /></srai></template>
 </category>
 <category><pattern>_ GESPROCHEN HATTEN</pattern>
 <template><srai> <star /> Sprach</srai></template>
@@ -6232,7 +6232,7 @@
 <template><srai> <star /> Versuchung</srai></template>
 </category>
 <category><pattern>_ HATTE VERSUCHT *</pattern>
-<template><srai> <star /> versucht < - star-index="2" /></srai></template>
+<template><srai> <star /> versucht <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE, GÄHNTE</pattern>
 <template><srai> <star /> gähnte</srai></template>
@@ -6328,7 +6328,7 @@
 <template><srai> <star /> der Verdacht</srai></template>
 </category>
 <category><pattern>_ geahnt *</pattern>
-<template><srai> <star /> der Verdacht < - star-index="2" /></srai></template>
+<template><srai> <star /> der Verdacht <star index="2" /></srai></template>
 </category>
 <category><pattern>_ gequält HATTE</pattern>
 <template><srai> <star /> unruhigen</srai></template>
@@ -6394,7 +6394,7 @@
 <template><srai> <star /> Stand</srai></template>
 </category>
 <category><pattern>_ GESTANDEN HATTE *</pattern>
-<template><srai> <star /> Stand < - star-index="2" /></srai></template>
+<template><srai> <star /> Stand <star index="2" /></srai></template>
 </category>
 <category><pattern>_ verschleudere</pattern>
 <template><srai> <star /> verschwendet</srai></template>
@@ -6418,13 +6418,13 @@
 <template><srai> <star /> ging</srai></template>
 </category>
 <category><pattern>_ GEGANGEN war *</pattern>
-<template><srai> <star /> ging < - star-index="2" /></srai></template>
+<template><srai> <star /> ging <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE GEFRAGT</pattern>
 <template><srai> <star /> gefragt</srai></template>
 </category>
 <category><pattern>_ HATTE GEFRAGT *</pattern>
-<template><srai> <star /> gefragt < - star-index="2" /></srai></template>
+<template><srai> <star /> gefragt <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE, VERDREHT</pattern>
 <template><srai> <star /> twisted</srai></template>
@@ -6466,13 +6466,13 @@
 <template><srai> <star /> transportieren</srai></template>
 </category>
 <category><pattern>_ TRANSPORTIERT HATTE *</pattern>
-<template><srai> <star /> transportiert < - star-index="2" /></srai></template>
+<template><srai> <star /> transportiert <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE VERSUCHT</pattern>
 <template><srai> <star /> versucht</srai></template>
 </category>
 <category><pattern>_ VERSUCHT HATTE *</pattern>
-<template><srai> <star /> versucht < - star-index="2" /></srai></template>
+<template><srai> <star /> versucht <star index="2" /></srai></template>
 </category>
 <category><pattern>_ WORDEN RASIERT</pattern>
 <template><srai> <star /> war Rasiert</srai></template>
@@ -7249,7 +7249,7 @@
 <template><srai> <star /> war widersprochen</srai></template>
 </category>
 <category><pattern>_ WORDEN war *</pattern>
-<template><srai> <star /> war < - star-index="2" /></srai></template>
+<template><srai> <star /> war <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE, SCHIMPFTE</pattern>
 <template><srai> <star /> war, schimpfte</srai></template>
@@ -8767,7 +8767,7 @@
 <template><srai> <star /> Rang</srai></template>
 </category>
 <category><pattern>_ GERUNGEN HATTE *</pattern>
-<template><srai> <star /> Rang < - star-index="2" /></srai></template>
+<template><srai> <star /> Rang <star index="2" /></srai></template>
 </category>
 <category><pattern>_ VERDORBEN HATTE</pattern>
 <template><srai> <star /> verdorben</srai></template>
@@ -8815,7 +8815,7 @@
 <template><srai> <star /> split</srai></template>
 </category>
 <category><pattern>_ GESPALTEN HATTEN *</pattern>
-<template><srai> <star /> split < - star-index="2" /></srai></template>
+<template><srai> <star /> split <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE, ABGEWISCHT</pattern>
 <template><srai> <star /> ausgelöscht</srai></template>
@@ -8839,13 +8839,13 @@
 <template><srai> <star /> wollte</srai></template>
 </category>
 <category><pattern>_ WOLLTE *</pattern>
-<template><srai> <star /> wollte < - star-index="2" /></srai></template>
+<template><srai> <star /> wollte <star index="2" /></srai></template>
 </category>
 <category><pattern>_ VERSTANDEN HATTE</pattern>
 <template><srai> <star /> verstanden</srai></template>
 </category>
 <category><pattern>_ VERSTANDEN HATTE *</pattern>
-<template><srai> <star /> verstanden < - star-index="2" /></srai></template>
+<template><srai> <star /> verstanden <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE ÜBERRASCHT</pattern>
 <template><srai> <star /> überrascht</srai></template>
@@ -8929,7 +8929,7 @@
 <template><srai> <star /> spread</srai></template>
 </category>
 <category><pattern>_ AUSGEBREITET HATTE *</pattern>
-<template><srai> <star /> spread < - star-index="2" /></srai></template>
+<template><srai> <star /> spread <star index="2" /></srai></template>
 </category>
 <category><pattern>_ GESPROCHEN HATTE</pattern>
 <template><srai> <star /> Sprach</srai></template>
@@ -8941,7 +8941,7 @@
 <template><srai> <star /> es</srai></template>
 </category>
 <category><pattern>_ HATTE ES *</pattern>
-<template><srai> <star /> es < - star-index="2" /></srai></template>
+<template><srai> <star /> es <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE STAIED</pattern>
 <template><srai> <star /> staied</srai></template>
@@ -9001,7 +9001,7 @@
 <template><srai> <star /> Gedanken</srai></template>
 </category>
 <category><pattern>_ GEDACHT HATTE *</pattern>
-<template><srai> <star /> Gedanken < - star-index="2" /></srai></template>
+<template><srai> <star /> Gedanken <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE, FEGTE</pattern>
 <template><srai> <star /> fegte</srai></template>
@@ -9013,7 +9013,7 @@
 <template><srai> <star /> Strich</srai></template>
 </category>
 <category><pattern>_ GESTREICHELT HATTE *</pattern>
-<template><srai> <star /> Strich < - star-index="2" /></srai></template>
+<template><srai> <star /> Strich <star index="2" /></srai></template>
 </category>
 <category><pattern>_ BESUCHT HATTE</pattern>
 <template><srai> <star /> besucht</srai></template>
@@ -9073,7 +9073,7 @@
 <template><srai> <star /> wollte</srai></template>
 </category>
 <category><pattern>_ GEWÜNSCHT HATTE *</pattern>
-<template><srai> <star /> wollte < - star-index="2" /></srai></template>
+<template><srai> <star /> wollte <star index="2" /></srai></template>
 </category>
 <category><pattern>_ BENUTZT HATTE</pattern>
 <template><srai> <star /> verwendet</srai></template>
@@ -9133,7 +9133,7 @@
 <template><srai> <star /> Zip</srai></template>
 </category>
 <category><pattern>_ HAT RV *</pattern>
-<template><srai> <star /> Zip < - star-index="2" /></srai></template>
+<template><srai> <star /> Zip <star index="2" /></srai></template>
 </category>
 <category><pattern>_ bewehrt HAT</pattern>
 <template><srai> <star /> kippte</srai></template>
@@ -9181,13 +9181,13 @@
 <template><srai> <star /> Angst</srai></template>
 </category>
 <category><pattern>_ HAT ANGST *</pattern>
-<template><srai> <star /> Angst < - star-index="2" /></srai></template>
+<template><srai> <star /> Angst <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HAT ZAPPELTE</pattern>
 <template><srai> <star /> Wand</srai></template>
 </category>
 <category><pattern>_ HAT ZAPPELTE *</pattern>
-<template><srai> <star /> Wand < - star-index="2" /></srai></template>
+<template><srai> <star /> Wand <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HAT VERSCHWEIßTE</pattern>
 <template><srai> <star /> Klebeband</srai></template>
@@ -9205,7 +9205,7 @@
 <template><srai> <star /> sorgen</srai></template>
 </category>
 <category><pattern>_ aufregte *</pattern>
-<template><srai> <star /> sorgen < - star-index="2" /></srai></template>
+<template><srai> <star /> sorgen <star index="2" /></srai></template>
 </category>
 <category><pattern> - _ VERSCHWUNDEN</pattern>
 <template><srai> <star /> verschwunden</srai></template>
@@ -9217,7 +9217,7 @@
 <template><srai> <star /> gesagt</srai></template>
 </category>
 <category><pattern>_ GESAGT HAT *</pattern>
-<template><srai> <star /> sagte <der star index="2" /></srai></template>
+<template><srai> <star /> sagte <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HAT GEWACKELT</pattern>
 <template><srai> <star /> wackelte</srai></template>
@@ -9241,7 +9241,7 @@
 <template><srai> <star /> gespeichert</srai></template>
 </category>
 <category><pattern>_ GESPEICHERT HAT *</pattern>
-<template><srai> <star /> gespeichert < - star-index="2" /></srai></template>
+<template><srai> <star /> gespeichert <star index="2" /></srai></template>
 </category>
 <category><pattern>_ UNTERRICHTETE</pattern>
 <template><srai> <star /> lehrte</srai></template>
@@ -9289,7 +9289,7 @@
 <template><srai> <star /> müde</srai></template>
 </category>
 <category><pattern>_ ERMÜDET HAT *</pattern>
-<template><srai> <star /> müde < - star-index="2" /></srai></template>
+<template><srai> <star /> müde <star index="2" /></srai></template>
 </category>
 <category><pattern>_ GEWORFEN HAT</pattern>
 <template><srai> <star /> warf</srai></template>
@@ -9331,7 +9331,7 @@
 <template><srai> <star /> soll</srai></template>
 </category>
 <category><pattern>_ HAT SOLL *</pattern>
-<template><srai> <star /> sollte < - star-index="2" /></srai></template>
+<template><srai> <star /> sollte <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HAT GESCHNALLT</pattern>
 <template><srai> <star /> geschnallt</srai></template>
@@ -9391,7 +9391,7 @@
 <template><srai> <star /> trusted</srai></template>
 </category>
 <category><pattern>_ anvertraut HAT *</pattern>
-<template><srai> <star /> trusted < - star-index="2" /></srai></template>
+<template><srai> <star /> trusted <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HAT WIRBELTE</pattern>
 <template><srai> <star /> wirbelte</srai></template>
@@ -9403,7 +9403,7 @@
 <template><srai> <star /> ging</srai></template>
 </category>
 <category><pattern>_ beschritten HAT *</pattern>
-<template><srai> <star /> ging < - star-index="2" /></srai></template>
+<template><srai> <star /> ging <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HAT GESPROCHEN</pattern>
 <template><srai> <star /> Sprach</srai></template>
@@ -9421,7 +9421,7 @@
 <template><srai> <star /> Versuchung</srai></template>
 </category>
 <category><pattern>_ HAT VERSUCHT *</pattern>
-<template><srai> <star /> versucht < - star-index="2" /></srai></template>
+<template><srai> <star /> versucht <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HAT GEGÄHNT</pattern>
 <template><srai> <star /> gähnte</srai></template>
@@ -9517,7 +9517,7 @@
 <template><srai> <star /> der Verdacht</srai></template>
 </category>
 <category><pattern>_ VERDACHT *</pattern>
-<template><srai> <star /> der Verdacht < - star-index="2" /></srai></template>
+<template><srai> <star /> der Verdacht <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HAT BEUNRUHIGT</pattern>
 <template><srai> <star /> unruhigen</srai></template>
@@ -9580,7 +9580,7 @@
 <template><srai> <star /> Stand</srai></template>
 </category>
 <category><pattern>_ GESTANDEN HAT *</pattern>
-<template><srai> <star /> Stand < - star-index="2" /></srai></template>
+<template><srai> <star /> Stand <star index="2" /></srai></template>
 </category>
 <category><pattern>_ VERSCHWENDET HAT</pattern>
 <template><srai> <star /> verschwendet</srai></template>
@@ -9604,13 +9604,13 @@
 <template><srai> <star /> ging</srai></template>
 </category>
 <category><pattern>_ GEGANGEN *</pattern>
-<template><srai> <star /> ging < - star-index="2" /></srai></template>
+<template><srai> <star /> ging <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HAT mich GEWUNDERT</pattern>
 <template><srai> <star /> gefragt</srai></template>
 </category>
 <category><pattern>_ HAT GEFRAGT *</pattern>
-<template><srai> <star /> gefragt < - star-index="2" /></srai></template>
+<template><srai> <star /> gefragt <star index="2" /></srai></template>
 </category>
 <category><pattern>_ VERDREHT</pattern>
 <template><srai> <star /> twisted</srai></template>
@@ -9652,13 +9652,13 @@
 <template><srai> <star /> transportieren</srai></template>
 </category>
 <category><pattern>_ TRANSPORTIERT HAT *</pattern>
-<template><srai> <star /> transportiert < - star-index="2" /></srai></template>
+<template><srai> <star /> transportiert <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HAT VERSUCHT</pattern>
 <template><srai> <star /> versucht</srai></template>
 </category>
 <category><pattern>_ VERSUCHT HAT *</pattern>
-<template><srai> <star /> versucht < - star-index="2" /></srai></template>
+<template><srai> <star /> versucht <star index="2" /></srai></template>
 </category>
 <category><pattern>_ WURDE RASIERT</pattern>
 <template><srai> <star /> war Rasiert</srai></template>
@@ -10435,7 +10435,7 @@
 <template><srai> <star /> war widersprochen</srai></template>
 </category>
 <category><pattern>_ WURDE *</pattern>
-<template><srai> <star /> war < - star-index="2" /></srai></template>
+<template><srai> <star /> war <star index="2" /></srai></template>
 </category>
 <category><pattern>_ WURDE SCHIMPFTE</pattern>
 <template><srai> <star /> war, schimpfte</srai></template>
@@ -11953,7 +11953,7 @@
 <template><srai> <star /> Rang</srai></template>
 </category>
 <category><pattern>_ HAT GERUNGEN *</pattern>
-<template><srai> <star /> Rang < - star-index="2" /></srai></template>
+<template><srai> <star /> Rang <star index="2" /></srai></template>
 </category>
 <category><pattern>_ VERDORBEN HAT</pattern>
 <template><srai> <star /> verdorben</srai></template>
@@ -12001,7 +12001,7 @@
 <template><srai> <star /> split</srai></template>
 </category>
 <category><pattern>_ HAT SPLIT *</pattern>
-<template><srai> <star /> split < - star-index="2" /></srai></template>
+<template><srai> <star /> split <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HAT ABGEWISCHT</pattern>
 <template><srai> <star /> ausgelöscht</srai></template>
@@ -12025,13 +12025,13 @@
 <template><srai> <star /> wollte</srai></template>
 </category>
 <category><pattern>_ WOLLTE, HAT *</pattern>
-<template><srai> <star /> wollte < - star-index="2" /></srai></template>
+<template><srai> <star /> wollte <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HAT VERSTANDEN</pattern>
 <template><srai> <star /> verstanden</srai></template>
 </category>
 <category><pattern>_ VERSTANDEN HAT *</pattern>
-<template><srai> <star /> verstanden < - star-index="2" /></srai></template>
+<template><srai> <star /> verstanden <star index="2" /></srai></template>
 </category>
 <category><pattern>_ ÜBERRASCHT HAT</pattern>
 <template><srai> <star /> überrascht</srai></template>
@@ -12115,7 +12115,7 @@
 <template><srai> <star /> spread</srai></template>
 </category>
 <category><pattern>_ AUSGEBREITET HAT *</pattern>
-<template><srai> <star /> spread < - star-index="2" /></srai></template>
+<template><srai> <star /> spread <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HAT GESPROCHEN</pattern>
 <template><srai> <star /> Sprach</srai></template>
@@ -12127,7 +12127,7 @@
 <template><srai> <star /> es</srai></template>
 </category>
 <category><pattern>_ HAT ES *</pattern>
-<template><srai> <star /> es < - star-index="2" /></srai></template>
+<template><srai> <star /> es <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HAT STAIED</pattern>
 <template><srai> <star /> staied</srai></template>
@@ -12187,7 +12187,7 @@
 <template><srai> <star /> Gedanken</srai></template>
 </category>
 <category><pattern>_ GEDACHT HAT *</pattern>
-<template><srai> <star /> Gedanken < - star-index="2" /></srai></template>
+<template><srai> <star /> Gedanken <star index="2" /></srai></template>
 </category>
 <category><pattern>_ GEKEHRT HAT</pattern>
 <template><srai> <star /> fegte</srai></template>
@@ -12199,7 +12199,7 @@
 <template><srai> <star /> Strich</srai></template>
 </category>
 <category><pattern>_ GESTREICHELT HAT *</pattern>
-<template><srai> <star /> Strich < - star-index="2" /></srai></template>
+<template><srai> <star /> Strich <star index="2" /></srai></template>
 </category>
 <category><pattern>_ BESUCHT HAT</pattern>
 <template><srai> <star /> besucht</srai></template>
@@ -12259,7 +12259,7 @@
 <template><srai> <star /> wollte</srai></template>
 </category>
 <category><pattern>_ GEWÜNSCHT HAT *</pattern>
-<template><srai> <star /> wollte < - star-index="2" /></srai></template>
+<template><srai> <star /> wollte <star index="2" /></srai></template>
 </category>
 <category><pattern>_ BENUTZT HAT</pattern>
 <template><srai> <star /> verwendet</srai></template>
@@ -12487,7 +12487,7 @@
 <template><srai> <star /></srai></template>
 </category>
 <category><pattern>_, WIE ich WAR *</pattern>
-<template><srai> <star /></srai>. <srai>ich < - star-index="2" /></srai></template>
+<template><srai> <star /></srai>. <srai>ich <star index="2" /></srai></template>
 </category>
 <category><pattern>_ AUCH</pattern>
 <template><srai> <star /></srai></template>
@@ -12529,7 +12529,7 @@
 <template><srai> <star />. <srai>KÖNNEN SIE GLAUBEN, DASS</srai> </srai></template>
 </category>
 <category><pattern>_ WOLLEN * ODER WOLLEN *</pattern>
-<template><srai> <star /> wollen < - star-index="2" /> oder < - star-index="3" /></srai></template>
+<template><srai> <star /> wollen <star index="2" /> oder <star index="3" /></srai></template>
 </category>
 <category><pattern>_ JETZT</pattern>
 <template><srai> <star /></srai></template>
@@ -12577,7 +12577,7 @@
 <template><srai> <star /> Zip</srai></template>
 </category>
 <category><pattern>_ GEZIPPT HABEN *</pattern>
-<template><srai> <star /> Zip < - star-index="2" /></srai></template>
+<template><srai> <star /> Zip <star index="2" /></srai></template>
 </category>
 <category><pattern>_ gelenkt HABEN</pattern>
 <template><srai> <star /> kippte</srai></template>
@@ -12625,13 +12625,13 @@
 <template><srai> <star /> Angst</srai></template>
 </category>
 <category><pattern>_ ERSCHROCKEN *</pattern>
-<template><srai> <star /> Angst < - star-index="2" /></srai></template>
+<template><srai> <star /> Angst <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HABEN ZAPPELTE</pattern>
 <template><srai> <star /> Wand</srai></template>
 </category>
 <category><pattern>_ HABEN ZAPPELTE *</pattern>
-<template><srai> <star /> Wand < - star-index="2" /></srai></template>
+<template><srai> <star /> Wand <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HABEN TAPED</pattern>
 <template><srai> <star /> Klebeband</srai></template>
@@ -12649,7 +12649,7 @@
 <template><srai> <star /> sorgen</srai></template>
 </category>
 <category><pattern>_ BEUNRUHIGT *</pattern>
-<template><srai> <star /> sorgen < - star-index="2" /></srai></template>
+<template><srai> <star /> sorgen <star index="2" /></srai></template>
 </category>
 <category><pattern> - _ VERSCHWUNDEN</pattern>
 <template><srai> <star /> verschwunden</srai></template>
@@ -12664,7 +12664,7 @@
 <template><srai> <star /> gesagt</srai></template>
 </category>
 <category><pattern>_ ERZÄHLT HABEN, *</pattern>
-<template><srai> <star /> sagte <der star index="2" /></srai></template>
+<template><srai> <star /> sagte <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HABEN GEWACKELT</pattern>
 <template><srai> <star /> wackelte</srai></template>
@@ -12688,7 +12688,7 @@
 <template><srai> <star /> gespeichert</srai></template>
 </category>
 <category><pattern>_ GESPEICHERT HABEN *</pattern>
-<template><srai> <star /> gespeichert < - star-index="2" /></srai></template>
+<template><srai> <star /> gespeichert <star index="2" /></srai></template>
 </category>
 <category><pattern>_ LEHRTEN</pattern>
 <template><srai> <star /> lehrte</srai></template>
@@ -12736,7 +12736,7 @@
 <template><srai> <star /> müde</srai></template>
 </category>
 <category><pattern>_ MÜDE *</pattern>
-<template><srai> <star /> müde < - star-index="2" /></srai></template>
+<template><srai> <star /> müde <star index="2" /></srai></template>
 </category>
 <category><pattern>_ GEWORFEN HABEN</pattern>
 <template><srai> <star /> warf</srai></template>
@@ -12778,7 +12778,7 @@
 <template><srai> <star /> soll</srai></template>
 </category>
 <category><pattern>_ HABEN SOLL *</pattern>
-<template><srai> <star /> sollte < - star-index="2" /></srai></template>
+<template><srai> <star /> sollte <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HABEN GESCHNALLT</pattern>
 <template><srai> <star /> geschnallt</srai></template>
@@ -12838,7 +12838,7 @@
 <template><srai> <star /> trusted</srai></template>
 </category>
 <category><pattern>_ anvertraut HABEN, *</pattern>
-<template><srai> <star /> trusted < - star-index="2" /></srai></template>
+<template><srai> <star /> trusted <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HABEN WIRBELTE</pattern>
 <template><srai> <star /> wirbelte</srai></template>
@@ -12850,7 +12850,7 @@
 <template><srai> <star /> ging</srai></template>
 </category>
 <category><pattern>_ GEGANGEN *</pattern>
-<template><srai> <star /> ging < - star-index="2" /></srai></template>
+<template><srai> <star /> ging <star index="2" /></srai></template>
 </category>
 <category><pattern>_ GESPROCHEN HABEN,</pattern>
 <template><srai> <star /> Sprach</srai></template>
@@ -12868,7 +12868,7 @@
 <template><srai> <star /> Versuchung</srai></template>
 </category>
 <category><pattern>_ HABEN VERSUCHT, *</pattern>
-<template><srai> <star /> versucht < - star-index="2" /></srai></template>
+<template><srai> <star /> versucht <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HABEN GEGÄHNT</pattern>
 <template><srai> <star /> gähnte</srai></template>
@@ -12964,7 +12964,7 @@
 <template><srai> <star /> der Verdacht</srai></template>
 </category>
 <category><pattern>_ geahnt HABEN *</pattern>
-<template><srai> <star /> der Verdacht < - star-index="2" /></srai></template>
+<template><srai> <star /> der Verdacht <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HABE UNRUHIGEN</pattern>
 <template><srai> <star /> unruhigen</srai></template>
@@ -13027,7 +13027,7 @@
 <template><srai> <star /> Stand</srai></template>
 </category>
 <category><pattern>_ GESTANDEN HABEN *</pattern>
-<template><srai> <star /> Stand < - star-index="2" /></srai></template>
+<template><srai> <star /> Stand <star index="2" /></srai></template>
 </category>
 <category><pattern>_ VERGEUDET HABEN,</pattern>
 <template><srai> <star /> verschwendet</srai></template>
@@ -13051,13 +13051,13 @@
 <template><srai> <star /> ging</srai></template>
 </category>
 <category><pattern>_ GEGANGEN *</pattern>
-<template><srai> <star /> ging < - star-index="2" /></srai></template>
+<template><srai> <star /> ging <star index="2" /></srai></template>
 </category>
 <category><pattern>_ FRAGTEN</pattern>
 <template><srai> <star /> gefragt</srai></template>
 </category>
 <category><pattern>_ GEWUNDERT HABEN, *</pattern>
-<template><srai> <star /> gefragt < - star-index="2" /></srai></template>
+<template><srai> <star /> gefragt <star index="2" /></srai></template>
 </category>
 <category><pattern>_ VERDREHTEN</pattern>
 <template><srai> <star /> twisted</srai></template>
@@ -13099,13 +13099,13 @@
 <template><srai> <star /> transportieren</srai></template>
 </category>
 <category><pattern>_ TRANSPORTIERT HABEN *</pattern>
-<template><srai> <star /> transportiert < - star-index="2" /></srai></template>
+<template><srai> <star /> transportiert <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HABE VERSUCHT,</pattern>
 <template><srai> <star /> versucht</srai></template>
 </category>
 <category><pattern>_ VERSUCHT HABEN, *</pattern>
-<template><srai> <star /> versucht < - star-index="2" /></srai></template>
+<template><srai> <star /> versucht <star index="2" /></srai></template>
 </category>
 <category><pattern>_ WURDEN RASIERT</pattern>
 <template><srai> <star /> Rasiert</srai></template>
@@ -13882,7 +13882,7 @@
 <template><srai> <star /> wurden beanstandet</srai></template>
 </category>
 <category><pattern>_ WURDEN *</pattern>
-<template><srai> <star /> WAR < - star-index="2" /></srai></template>
+<template><srai> <star /> WAR <star index="2" /></srai></template>
 </category>
 <category><pattern>_ GEWESEN, SCHIMPFTE</pattern>
 <template><srai> <star /> waren, schimpfte</srai></template>
@@ -15400,7 +15400,7 @@
 <template><srai> <star /> Rang</srai></template>
 </category>
 <category><pattern>_ GERUNGEN HABEN *</pattern>
-<template><srai> <star /> Rang < - star-index="2" /></srai></template>
+<template><srai> <star /> Rang <star index="2" /></srai></template>
 </category>
 <category><pattern>_ VERDORBEN HABEN</pattern>
 <template><srai> <star /> verdorben</srai></template>
@@ -15448,7 +15448,7 @@
 <template><srai> <star /> split</srai></template>
 </category>
 <category><pattern>_ GESPALTEN HABEN *</pattern>
-<template><srai> <star /> split < - star-index="2" /></srai></template>
+<template><srai> <star /> split <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HABEN WISCHTE</pattern>
 <template><srai> <star /> ausgelöscht</srai></template>
@@ -15472,13 +15472,13 @@
 <template><srai> <star /> wollte</srai></template>
 </category>
 <category><pattern>_ HABEN WOLLTE *</pattern>
-<template><srai> <star /> wollte < - star-index="2" /></srai></template>
+<template><srai> <star /> wollte <star index="2" /></srai></template>
 </category>
 <category><pattern>_ VERSTANDEN HABEN</pattern>
 <template><srai> <star /> verstanden</srai></template>
 </category>
 <category><pattern>_ VERSTANDEN HABEN, *</pattern>
-<template><srai> <star /> verstanden < - star-index="2" /></srai></template>
+<template><srai> <star /> verstanden <star index="2" /></srai></template>
 </category>
 <category><pattern>_ ÜBERRASCHT HABEN</pattern>
 <template><srai> <star /> überrascht</srai></template>
@@ -15562,7 +15562,7 @@
 <template><srai> <star /> spread</srai></template>
 </category>
 <category><pattern>_ AUSGEBREITET HABEN *</pattern>
-<template><srai> <star /> spread < - star-index="2" /></srai></template>
+<template><srai> <star /> spread <star index="2" /></srai></template>
 </category>
 <category><pattern>_ GESPROCHEN HABEN</pattern>
 <template><srai> <star /> Sprach</srai></template>
@@ -15574,7 +15574,7 @@
 <template><srai> <star /> es</srai></template>
 </category>
 <category><pattern>_ HABEN GEGLÜCKT ist *</pattern>
-<template><srai> <star /> es < - star-index="2" /></srai></template>
+<template><srai> <star /> es <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HABEN STAIED</pattern>
 <template><srai> <star /> staied</srai></template>
@@ -15634,7 +15634,7 @@
 <template><srai> <star /> Gedanken</srai></template>
 </category>
 <category><pattern>_ GEDACHT HABEN *</pattern>
-<template><srai> <star /> Gedanken < - star-index="2" /></srai></template>
+<template><srai> <star /> Gedanken <star index="2" /></srai></template>
 </category>
 <category><pattern>_ GEFEGT</pattern>
 <template><srai> <star /> fegte</srai></template>
@@ -15646,7 +15646,7 @@
 <template><srai> <star /> Strich</srai></template>
 </category>
 <category><pattern>_ HABEN STREICHELTE *</pattern>
-<template><srai> <star /> Strich < - star-index="2" /></srai></template>
+<template><srai> <star /> Strich <star index="2" /></srai></template>
 </category>
 <category><pattern>_ BESUCHT HABEN</pattern>
 <template><srai> <star /> besucht</srai></template>
@@ -15706,7 +15706,7 @@
 <template><srai> <star /> wollte</srai></template>
 </category>
 <category><pattern>_ HABEN WOLLTE *</pattern>
-<template><srai> <star /> wollte < - star-index="2" /></srai></template>
+<template><srai> <star /> wollte <star index="2" /></srai></template>
 </category>
 <category><pattern>_ VERWENDET HABEN,</pattern>
 <template><srai> <star /> verwendet</srai></template>

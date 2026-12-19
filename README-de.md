@@ -1,5 +1,36 @@
 ## Python AIML-Chatbot
 
+### Lokales Webinterface
+
+Im Projektordner mit Python 3.10 ausführen. Die Installation ist nur einmal nötig.
+
+```powershell
+python -m pip install aiml==0.9.2
+python webchat.py
+```
+
+Sobald die Adresse im Terminal erscheint, [Zenbot im Browser öffnen](http://127.0.0.1:8765/).
+Mit **Enter** senden, mit **Umschalt + Enter** eine neue Zeile beginnen.
+**Neuer Chat** startet ein separates Gespräch. Beim Neuladen verschwindet der sichtbare Verlauf.
+Der Server hält den Gesprächskontext im Arbeitsspeicher und entfernt inaktive Sitzungen
+nach einer Stunde bei der nächsten Anfrage. Mit **Strg + C** den Server beenden.
+
+Der Webserver lädt die Regeln bei jedem Start aus der Dateiliste in `std-startup.aiml`.
+Änderungen an AIML-Dateien werden nach einem Neustart wirksam. Fehlende Dateien werden
+im Terminal gemeldet. Die Konsole aktualisiert ihren Cache `brain.dump` beim Start,
+wenn die Startliste oder eine eingebundene AIML-Datei neuer ist.
+
+### Zusatzregeln prüfen
+
+`python -m unittest test_addon` prüft die Startliste, die Eingabebehandlung und die
+Last-Fortress-Dateien anhand von `generation_summary.json`. Die 6.855 Kategorien
+pro Datei sind XML-Einträge. Mehrfach vorkommende Fragen können sich beim Laden
+überschreiben. Die Artikelzahl stammt aus dem ursprünglichen Wiki-Export.
+
+Konsole und Webchat verwenden `safe_respond.py`. Die neuen Rechenregeln unterstützen
+zwei ganze Operanden von 0 bis 10, etwa `3*4`, `Was ist 8 geteilt durch 3?` oder
+`What is 7 minus 5?`. Nicht ganzzahlige Ergebnisse erscheinen als gekürzte Brüche.
+
 Neu ist die Übersetzung der im Text als "aiml-en-us-foundation-alice" beschrieben Dateinen zu sozusagen "aiml-de-de-foundation-alice", sich daraus die Deutschesprache als fertig gestellte Übersetzung ergibt. 
 Übersetzungsfehler bzw. Grammatikfehler sind möglich, wodurch es etwas missverständlich in dessen Antwort wirken k&ouml;nnte. 
 

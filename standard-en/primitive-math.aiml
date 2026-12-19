@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+  <category><pattern>WHAT IS 0 PLUS 0</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 MINUS 0</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 TIMES 0</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 DIVIDED BY 0</pattern><template>Division by zero is undefined.</template></category>
+  <category><pattern>WHAT IS 0 PLUS 1</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 0 MINUS 1</pattern><template>-1</template></category>
+  <category><pattern>WHAT IS 0 TIMES 1</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 DIVIDED BY 1</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 PLUS 2</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 0 MINUS 2</pattern><template>-2</template></category>
+  <category><pattern>WHAT IS 0 TIMES 2</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 DIVIDED BY 2</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 PLUS 3</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 0 MINUS 3</pattern><template>-3</template></category>
+  <category><pattern>WHAT IS 0 TIMES 3</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 DIVIDED BY 3</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 PLUS 4</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 0 MINUS 4</pattern><template>-4</template></category>
+  <category><pattern>WHAT IS 0 TIMES 4</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 DIVIDED BY 4</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 PLUS 5</pattern><template>5</template></category>
+  <category><pattern>WHAT IS 0 MINUS 5</pattern><template>-5</template></category>
+  <category><pattern>WHAT IS 0 TIMES 5</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 DIVIDED BY 5</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 PLUS 6</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 0 MINUS 6</pattern><template>-6</template></category>
+  <category><pattern>WHAT IS 0 TIMES 6</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 DIVIDED BY 6</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 PLUS 7</pattern><template>7</template></category>
+  <category><pattern>WHAT IS 0 MINUS 7</pattern><template>-7</template></category>
+  <category><pattern>WHAT IS 0 TIMES 7</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 DIVIDED BY 7</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 PLUS 8</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 0 MINUS 8</pattern><template>-8</template></category>
+  <category><pattern>WHAT IS 0 TIMES 8</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 DIVIDED BY 8</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 PLUS 9</pattern><template>9</template></category>
+  <category><pattern>WHAT IS 0 MINUS 9</pattern><template>-9</template></category>
+  <category><pattern>WHAT IS 0 TIMES 9</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 DIVIDED BY 9</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 PLUS 10</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 0 MINUS 10</pattern><template>-10</template></category>
+  <category><pattern>WHAT IS 0 TIMES 10</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 0 DIVIDED BY 10</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 1 PLUS 0</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 1 MINUS 0</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 1 TIMES 0</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 1 DIVIDED BY 0</pattern><template>Division by zero is undefined.</template></category>
+  <category><pattern>WHAT IS 1 PLUS 1</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 1 MINUS 1</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 1 TIMES 1</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 1 DIVIDED BY 1</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 1 PLUS 2</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 1 MINUS 2</pattern><template>-1</template></category>
+  <category><pattern>WHAT IS 1 TIMES 2</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 1 DIVIDED BY 2</pattern><template>1/2</template></category>
+  <category><pattern>WHAT IS 1 PLUS 3</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 1 MINUS 3</pattern><template>-2</template></category>
+  <category><pattern>WHAT IS 1 TIMES 3</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 1 DIVIDED BY 3</pattern><template>1/3</template></category>
+  <category><pattern>WHAT IS 1 PLUS 4</pattern><template>5</template></category>
+  <category><pattern>WHAT IS 1 MINUS 4</pattern><template>-3</template></category>
+  <category><pattern>WHAT IS 1 TIMES 4</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 1 DIVIDED BY 4</pattern><template>1/4</template></category>
+  <category><pattern>WHAT IS 1 PLUS 5</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 1 MINUS 5</pattern><template>-4</template></category>
+  <category><pattern>WHAT IS 1 TIMES 5</pattern><template>5</template></category>
+  <category><pattern>WHAT IS 1 DIVIDED BY 5</pattern><template>1/5</template></category>
+  <category><pattern>WHAT IS 1 PLUS 6</pattern><template>7</template></category>
+  <category><pattern>WHAT IS 1 MINUS 6</pattern><template>-5</template></category>
+  <category><pattern>WHAT IS 1 TIMES 6</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 1 DIVIDED BY 6</pattern><template>1/6</template></category>
+  <category><pattern>WHAT IS 1 PLUS 7</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 1 MINUS 7</pattern><template>-6</template></category>
+  <category><pattern>WHAT IS 1 TIMES 7</pattern><template>7</template></category>
+  <category><pattern>WHAT IS 1 DIVIDED BY 7</pattern><template>1/7</template></category>
+  <category><pattern>WHAT IS 1 PLUS 8</pattern><template>9</template></category>
+  <category><pattern>WHAT IS 1 MINUS 8</pattern><template>-7</template></category>
+  <category><pattern>WHAT IS 1 TIMES 8</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 1 DIVIDED BY 8</pattern><template>1/8</template></category>
+  <category><pattern>WHAT IS 1 PLUS 9</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 1 MINUS 9</pattern><template>-8</template></category>
+  <category><pattern>WHAT IS 1 TIMES 9</pattern><template>9</template></category>
+  <category><pattern>WHAT IS 1 DIVIDED BY 9</pattern><template>1/9</template></category>
+  <category><pattern>WHAT IS 1 PLUS 10</pattern><template>11</template></category>
+  <category><pattern>WHAT IS 1 MINUS 10</pattern><template>-9</template></category>
+  <category><pattern>WHAT IS 1 TIMES 10</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 1 DIVIDED BY 10</pattern><template>1/10</template></category>
+  <category><pattern>WHAT IS 2 PLUS 0</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 2 MINUS 0</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 2 TIMES 0</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 2 DIVIDED BY 0</pattern><template>Division by zero is undefined.</template></category>
+  <category><pattern>WHAT IS 2 PLUS 1</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 2 MINUS 1</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 2 TIMES 1</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 2 DIVIDED BY 1</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 2 PLUS 2</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 2 MINUS 2</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 2 TIMES 2</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 2 DIVIDED BY 2</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 2 PLUS 3</pattern><template>5</template></category>
+  <category><pattern>WHAT IS 2 MINUS 3</pattern><template>-1</template></category>
+  <category><pattern>WHAT IS 2 TIMES 3</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 2 DIVIDED BY 3</pattern><template>2/3</template></category>
+  <category><pattern>WHAT IS 2 PLUS 4</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 2 MINUS 4</pattern><template>-2</template></category>
+  <category><pattern>WHAT IS 2 TIMES 4</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 2 DIVIDED BY 4</pattern><template>1/2</template></category>
+  <category><pattern>WHAT IS 2 PLUS 5</pattern><template>7</template></category>
+  <category><pattern>WHAT IS 2 MINUS 5</pattern><template>-3</template></category>
+  <category><pattern>WHAT IS 2 TIMES 5</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 2 DIVIDED BY 5</pattern><template>2/5</template></category>
+  <category><pattern>WHAT IS 2 PLUS 6</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 2 MINUS 6</pattern><template>-4</template></category>
+  <category><pattern>WHAT IS 2 TIMES 6</pattern><template>12</template></category>
+  <category><pattern>WHAT IS 2 DIVIDED BY 6</pattern><template>1/3</template></category>
+  <category><pattern>WHAT IS 2 PLUS 7</pattern><template>9</template></category>
+  <category><pattern>WHAT IS 2 MINUS 7</pattern><template>-5</template></category>
+  <category><pattern>WHAT IS 2 TIMES 7</pattern><template>14</template></category>
+  <category><pattern>WHAT IS 2 DIVIDED BY 7</pattern><template>2/7</template></category>
+  <category><pattern>WHAT IS 2 PLUS 8</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 2 MINUS 8</pattern><template>-6</template></category>
+  <category><pattern>WHAT IS 2 TIMES 8</pattern><template>16</template></category>
+  <category><pattern>WHAT IS 2 DIVIDED BY 8</pattern><template>1/4</template></category>
+  <category><pattern>WHAT IS 2 PLUS 9</pattern><template>11</template></category>
+  <category><pattern>WHAT IS 2 MINUS 9</pattern><template>-7</template></category>
+  <category><pattern>WHAT IS 2 TIMES 9</pattern><template>18</template></category>
+  <category><pattern>WHAT IS 2 DIVIDED BY 9</pattern><template>2/9</template></category>
+  <category><pattern>WHAT IS 2 PLUS 10</pattern><template>12</template></category>
+  <category><pattern>WHAT IS 2 MINUS 10</pattern><template>-8</template></category>
+  <category><pattern>WHAT IS 2 TIMES 10</pattern><template>20</template></category>
+  <category><pattern>WHAT IS 2 DIVIDED BY 10</pattern><template>1/5</template></category>
+  <category><pattern>WHAT IS 3 PLUS 0</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 3 MINUS 0</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 3 TIMES 0</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 3 DIVIDED BY 0</pattern><template>Division by zero is undefined.</template></category>
+  <category><pattern>WHAT IS 3 PLUS 1</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 3 MINUS 1</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 3 TIMES 1</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 3 DIVIDED BY 1</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 3 PLUS 2</pattern><template>5</template></category>
+  <category><pattern>WHAT IS 3 MINUS 2</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 3 TIMES 2</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 3 DIVIDED BY 2</pattern><template>3/2</template></category>
+  <category><pattern>WHAT IS 3 PLUS 3</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 3 MINUS 3</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 3 TIMES 3</pattern><template>9</template></category>
+  <category><pattern>WHAT IS 3 DIVIDED BY 3</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 3 PLUS 4</pattern><template>7</template></category>
+  <category><pattern>WHAT IS 3 MINUS 4</pattern><template>-1</template></category>
+  <category><pattern>WHAT IS 3 TIMES 4</pattern><template>12</template></category>
+  <category><pattern>WHAT IS 3 DIVIDED BY 4</pattern><template>3/4</template></category>
+  <category><pattern>WHAT IS 3 PLUS 5</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 3 MINUS 5</pattern><template>-2</template></category>
+  <category><pattern>WHAT IS 3 TIMES 5</pattern><template>15</template></category>
+  <category><pattern>WHAT IS 3 DIVIDED BY 5</pattern><template>3/5</template></category>
+  <category><pattern>WHAT IS 3 PLUS 6</pattern><template>9</template></category>
+  <category><pattern>WHAT IS 3 MINUS 6</pattern><template>-3</template></category>
+  <category><pattern>WHAT IS 3 TIMES 6</pattern><template>18</template></category>
+  <category><pattern>WHAT IS 3 DIVIDED BY 6</pattern><template>1/2</template></category>
+  <category><pattern>WHAT IS 3 PLUS 7</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 3 MINUS 7</pattern><template>-4</template></category>
+  <category><pattern>WHAT IS 3 TIMES 7</pattern><template>21</template></category>
+  <category><pattern>WHAT IS 3 DIVIDED BY 7</pattern><template>3/7</template></category>
+  <category><pattern>WHAT IS 3 PLUS 8</pattern><template>11</template></category>
+  <category><pattern>WHAT IS 3 MINUS 8</pattern><template>-5</template></category>
+  <category><pattern>WHAT IS 3 TIMES 8</pattern><template>24</template></category>
+  <category><pattern>WHAT IS 3 DIVIDED BY 8</pattern><template>3/8</template></category>
+  <category><pattern>WHAT IS 3 PLUS 9</pattern><template>12</template></category>
+  <category><pattern>WHAT IS 3 MINUS 9</pattern><template>-6</template></category>
+  <category><pattern>WHAT IS 3 TIMES 9</pattern><template>27</template></category>
+  <category><pattern>WHAT IS 3 DIVIDED BY 9</pattern><template>1/3</template></category>
+  <category><pattern>WHAT IS 3 PLUS 10</pattern><template>13</template></category>
+  <category><pattern>WHAT IS 3 MINUS 10</pattern><template>-7</template></category>
+  <category><pattern>WHAT IS 3 TIMES 10</pattern><template>30</template></category>
+  <category><pattern>WHAT IS 3 DIVIDED BY 10</pattern><template>3/10</template></category>
+  <category><pattern>WHAT IS 4 PLUS 0</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 4 MINUS 0</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 4 TIMES 0</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 4 DIVIDED BY 0</pattern><template>Division by zero is undefined.</template></category>
+  <category><pattern>WHAT IS 4 PLUS 1</pattern><template>5</template></category>
+  <category><pattern>WHAT IS 4 MINUS 1</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 4 TIMES 1</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 4 DIVIDED BY 1</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 4 PLUS 2</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 4 MINUS 2</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 4 TIMES 2</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 4 DIVIDED BY 2</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 4 PLUS 3</pattern><template>7</template></category>
+  <category><pattern>WHAT IS 4 MINUS 3</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 4 TIMES 3</pattern><template>12</template></category>
+  <category><pattern>WHAT IS 4 DIVIDED BY 3</pattern><template>4/3</template></category>
+  <category><pattern>WHAT IS 4 PLUS 4</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 4 MINUS 4</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 4 TIMES 4</pattern><template>16</template></category>
+  <category><pattern>WHAT IS 4 DIVIDED BY 4</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 4 PLUS 5</pattern><template>9</template></category>
+  <category><pattern>WHAT IS 4 MINUS 5</pattern><template>-1</template></category>
+  <category><pattern>WHAT IS 4 TIMES 5</pattern><template>20</template></category>
+  <category><pattern>WHAT IS 4 DIVIDED BY 5</pattern><template>4/5</template></category>
+  <category><pattern>WHAT IS 4 PLUS 6</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 4 MINUS 6</pattern><template>-2</template></category>
+  <category><pattern>WHAT IS 4 TIMES 6</pattern><template>24</template></category>
+  <category><pattern>WHAT IS 4 DIVIDED BY 6</pattern><template>2/3</template></category>
+  <category><pattern>WHAT IS 4 PLUS 7</pattern><template>11</template></category>
+  <category><pattern>WHAT IS 4 MINUS 7</pattern><template>-3</template></category>
+  <category><pattern>WHAT IS 4 TIMES 7</pattern><template>28</template></category>
+  <category><pattern>WHAT IS 4 DIVIDED BY 7</pattern><template>4/7</template></category>
+  <category><pattern>WHAT IS 4 PLUS 8</pattern><template>12</template></category>
+  <category><pattern>WHAT IS 4 MINUS 8</pattern><template>-4</template></category>
+  <category><pattern>WHAT IS 4 TIMES 8</pattern><template>32</template></category>
+  <category><pattern>WHAT IS 4 DIVIDED BY 8</pattern><template>1/2</template></category>
+  <category><pattern>WHAT IS 4 PLUS 9</pattern><template>13</template></category>
+  <category><pattern>WHAT IS 4 MINUS 9</pattern><template>-5</template></category>
+  <category><pattern>WHAT IS 4 TIMES 9</pattern><template>36</template></category>
+  <category><pattern>WHAT IS 4 DIVIDED BY 9</pattern><template>4/9</template></category>
+  <category><pattern>WHAT IS 4 PLUS 10</pattern><template>14</template></category>
+  <category><pattern>WHAT IS 4 MINUS 10</pattern><template>-6</template></category>
+  <category><pattern>WHAT IS 4 TIMES 10</pattern><template>40</template></category>
+  <category><pattern>WHAT IS 4 DIVIDED BY 10</pattern><template>2/5</template></category>
+  <category><pattern>WHAT IS 5 PLUS 0</pattern><template>5</template></category>
+  <category><pattern>WHAT IS 5 MINUS 0</pattern><template>5</template></category>
+  <category><pattern>WHAT IS 5 TIMES 0</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 5 DIVIDED BY 0</pattern><template>Division by zero is undefined.</template></category>
+  <category><pattern>WHAT IS 5 PLUS 1</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 5 MINUS 1</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 5 TIMES 1</pattern><template>5</template></category>
+  <category><pattern>WHAT IS 5 DIVIDED BY 1</pattern><template>5</template></category>
+  <category><pattern>WHAT IS 5 PLUS 2</pattern><template>7</template></category>
+  <category><pattern>WHAT IS 5 MINUS 2</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 5 TIMES 2</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 5 DIVIDED BY 2</pattern><template>5/2</template></category>
+  <category><pattern>WHAT IS 5 PLUS 3</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 5 MINUS 3</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 5 TIMES 3</pattern><template>15</template></category>
+  <category><pattern>WHAT IS 5 DIVIDED BY 3</pattern><template>5/3</template></category>
+  <category><pattern>WHAT IS 5 PLUS 4</pattern><template>9</template></category>
+  <category><pattern>WHAT IS 5 MINUS 4</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 5 TIMES 4</pattern><template>20</template></category>
+  <category><pattern>WHAT IS 5 DIVIDED BY 4</pattern><template>5/4</template></category>
+  <category><pattern>WHAT IS 5 PLUS 5</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 5 MINUS 5</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 5 TIMES 5</pattern><template>25</template></category>
+  <category><pattern>WHAT IS 5 DIVIDED BY 5</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 5 PLUS 6</pattern><template>11</template></category>
+  <category><pattern>WHAT IS 5 MINUS 6</pattern><template>-1</template></category>
+  <category><pattern>WHAT IS 5 TIMES 6</pattern><template>30</template></category>
+  <category><pattern>WHAT IS 5 DIVIDED BY 6</pattern><template>5/6</template></category>
+  <category><pattern>WHAT IS 5 PLUS 7</pattern><template>12</template></category>
+  <category><pattern>WHAT IS 5 MINUS 7</pattern><template>-2</template></category>
+  <category><pattern>WHAT IS 5 TIMES 7</pattern><template>35</template></category>
+  <category><pattern>WHAT IS 5 DIVIDED BY 7</pattern><template>5/7</template></category>
+  <category><pattern>WHAT IS 5 PLUS 8</pattern><template>13</template></category>
+  <category><pattern>WHAT IS 5 MINUS 8</pattern><template>-3</template></category>
+  <category><pattern>WHAT IS 5 TIMES 8</pattern><template>40</template></category>
+  <category><pattern>WHAT IS 5 DIVIDED BY 8</pattern><template>5/8</template></category>
+  <category><pattern>WHAT IS 5 PLUS 9</pattern><template>14</template></category>
+  <category><pattern>WHAT IS 5 MINUS 9</pattern><template>-4</template></category>
+  <category><pattern>WHAT IS 5 TIMES 9</pattern><template>45</template></category>
+  <category><pattern>WHAT IS 5 DIVIDED BY 9</pattern><template>5/9</template></category>
+  <category><pattern>WHAT IS 5 PLUS 10</pattern><template>15</template></category>
+  <category><pattern>WHAT IS 5 MINUS 10</pattern><template>-5</template></category>
+  <category><pattern>WHAT IS 5 TIMES 10</pattern><template>50</template></category>
+  <category><pattern>WHAT IS 5 DIVIDED BY 10</pattern><template>1/2</template></category>
+  <category><pattern>WHAT IS 6 PLUS 0</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 6 MINUS 0</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 6 TIMES 0</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 6 DIVIDED BY 0</pattern><template>Division by zero is undefined.</template></category>
+  <category><pattern>WHAT IS 6 PLUS 1</pattern><template>7</template></category>
+  <category><pattern>WHAT IS 6 MINUS 1</pattern><template>5</template></category>
+  <category><pattern>WHAT IS 6 TIMES 1</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 6 DIVIDED BY 1</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 6 PLUS 2</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 6 MINUS 2</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 6 TIMES 2</pattern><template>12</template></category>
+  <category><pattern>WHAT IS 6 DIVIDED BY 2</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 6 PLUS 3</pattern><template>9</template></category>
+  <category><pattern>WHAT IS 6 MINUS 3</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 6 TIMES 3</pattern><template>18</template></category>
+  <category><pattern>WHAT IS 6 DIVIDED BY 3</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 6 PLUS 4</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 6 MINUS 4</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 6 TIMES 4</pattern><template>24</template></category>
+  <category><pattern>WHAT IS 6 DIVIDED BY 4</pattern><template>3/2</template></category>
+  <category><pattern>WHAT IS 6 PLUS 5</pattern><template>11</template></category>
+  <category><pattern>WHAT IS 6 MINUS 5</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 6 TIMES 5</pattern><template>30</template></category>
+  <category><pattern>WHAT IS 6 DIVIDED BY 5</pattern><template>6/5</template></category>
+  <category><pattern>WHAT IS 6 PLUS 6</pattern><template>12</template></category>
+  <category><pattern>WHAT IS 6 MINUS 6</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 6 TIMES 6</pattern><template>36</template></category>
+  <category><pattern>WHAT IS 6 DIVIDED BY 6</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 6 PLUS 7</pattern><template>13</template></category>
+  <category><pattern>WHAT IS 6 MINUS 7</pattern><template>-1</template></category>
+  <category><pattern>WHAT IS 6 TIMES 7</pattern><template>42</template></category>
+  <category><pattern>WHAT IS 6 DIVIDED BY 7</pattern><template>6/7</template></category>
+  <category><pattern>WHAT IS 6 PLUS 8</pattern><template>14</template></category>
+  <category><pattern>WHAT IS 6 MINUS 8</pattern><template>-2</template></category>
+  <category><pattern>WHAT IS 6 TIMES 8</pattern><template>48</template></category>
+  <category><pattern>WHAT IS 6 DIVIDED BY 8</pattern><template>3/4</template></category>
+  <category><pattern>WHAT IS 6 PLUS 9</pattern><template>15</template></category>
+  <category><pattern>WHAT IS 6 MINUS 9</pattern><template>-3</template></category>
+  <category><pattern>WHAT IS 6 TIMES 9</pattern><template>54</template></category>
+  <category><pattern>WHAT IS 6 DIVIDED BY 9</pattern><template>2/3</template></category>
+  <category><pattern>WHAT IS 6 PLUS 10</pattern><template>16</template></category>
+  <category><pattern>WHAT IS 6 MINUS 10</pattern><template>-4</template></category>
+  <category><pattern>WHAT IS 6 TIMES 10</pattern><template>60</template></category>
+  <category><pattern>WHAT IS 6 DIVIDED BY 10</pattern><template>3/5</template></category>
+  <category><pattern>WHAT IS 7 PLUS 0</pattern><template>7</template></category>
+  <category><pattern>WHAT IS 7 MINUS 0</pattern><template>7</template></category>
+  <category><pattern>WHAT IS 7 TIMES 0</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 7 DIVIDED BY 0</pattern><template>Division by zero is undefined.</template></category>
+  <category><pattern>WHAT IS 7 PLUS 1</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 7 MINUS 1</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 7 TIMES 1</pattern><template>7</template></category>
+  <category><pattern>WHAT IS 7 DIVIDED BY 1</pattern><template>7</template></category>
+  <category><pattern>WHAT IS 7 PLUS 2</pattern><template>9</template></category>
+  <category><pattern>WHAT IS 7 MINUS 2</pattern><template>5</template></category>
+  <category><pattern>WHAT IS 7 TIMES 2</pattern><template>14</template></category>
+  <category><pattern>WHAT IS 7 DIVIDED BY 2</pattern><template>7/2</template></category>
+  <category><pattern>WHAT IS 7 PLUS 3</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 7 MINUS 3</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 7 TIMES 3</pattern><template>21</template></category>
+  <category><pattern>WHAT IS 7 DIVIDED BY 3</pattern><template>7/3</template></category>
+  <category><pattern>WHAT IS 7 PLUS 4</pattern><template>11</template></category>
+  <category><pattern>WHAT IS 7 MINUS 4</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 7 TIMES 4</pattern><template>28</template></category>
+  <category><pattern>WHAT IS 7 DIVIDED BY 4</pattern><template>7/4</template></category>
+  <category><pattern>WHAT IS 7 PLUS 5</pattern><template>12</template></category>
+  <category><pattern>WHAT IS 7 MINUS 5</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 7 TIMES 5</pattern><template>35</template></category>
+  <category><pattern>WHAT IS 7 DIVIDED BY 5</pattern><template>7/5</template></category>
+  <category><pattern>WHAT IS 7 PLUS 6</pattern><template>13</template></category>
+  <category><pattern>WHAT IS 7 MINUS 6</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 7 TIMES 6</pattern><template>42</template></category>
+  <category><pattern>WHAT IS 7 DIVIDED BY 6</pattern><template>7/6</template></category>
+  <category><pattern>WHAT IS 7 PLUS 7</pattern><template>14</template></category>
+  <category><pattern>WHAT IS 7 MINUS 7</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 7 TIMES 7</pattern><template>49</template></category>
+  <category><pattern>WHAT IS 7 DIVIDED BY 7</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 7 PLUS 8</pattern><template>15</template></category>
+  <category><pattern>WHAT IS 7 MINUS 8</pattern><template>-1</template></category>
+  <category><pattern>WHAT IS 7 TIMES 8</pattern><template>56</template></category>
+  <category><pattern>WHAT IS 7 DIVIDED BY 8</pattern><template>7/8</template></category>
+  <category><pattern>WHAT IS 7 PLUS 9</pattern><template>16</template></category>
+  <category><pattern>WHAT IS 7 MINUS 9</pattern><template>-2</template></category>
+  <category><pattern>WHAT IS 7 TIMES 9</pattern><template>63</template></category>
+  <category><pattern>WHAT IS 7 DIVIDED BY 9</pattern><template>7/9</template></category>
+  <category><pattern>WHAT IS 7 PLUS 10</pattern><template>17</template></category>
+  <category><pattern>WHAT IS 7 MINUS 10</pattern><template>-3</template></category>
+  <category><pattern>WHAT IS 7 TIMES 10</pattern><template>70</template></category>
+  <category><pattern>WHAT IS 7 DIVIDED BY 10</pattern><template>7/10</template></category>
+  <category><pattern>WHAT IS 8 PLUS 0</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 8 MINUS 0</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 8 TIMES 0</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 8 DIVIDED BY 0</pattern><template>Division by zero is undefined.</template></category>
+  <category><pattern>WHAT IS 8 PLUS 1</pattern><template>9</template></category>
+  <category><pattern>WHAT IS 8 MINUS 1</pattern><template>7</template></category>
+  <category><pattern>WHAT IS 8 TIMES 1</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 8 DIVIDED BY 1</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 8 PLUS 2</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 8 MINUS 2</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 8 TIMES 2</pattern><template>16</template></category>
+  <category><pattern>WHAT IS 8 DIVIDED BY 2</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 8 PLUS 3</pattern><template>11</template></category>
+  <category><pattern>WHAT IS 8 MINUS 3</pattern><template>5</template></category>
+  <category><pattern>WHAT IS 8 TIMES 3</pattern><template>24</template></category>
+  <category><pattern>WHAT IS 8 DIVIDED BY 3</pattern><template>8/3</template></category>
+  <category><pattern>WHAT IS 8 PLUS 4</pattern><template>12</template></category>
+  <category><pattern>WHAT IS 8 MINUS 4</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 8 TIMES 4</pattern><template>32</template></category>
+  <category><pattern>WHAT IS 8 DIVIDED BY 4</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 8 PLUS 5</pattern><template>13</template></category>
+  <category><pattern>WHAT IS 8 MINUS 5</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 8 TIMES 5</pattern><template>40</template></category>
+  <category><pattern>WHAT IS 8 DIVIDED BY 5</pattern><template>8/5</template></category>
+  <category><pattern>WHAT IS 8 PLUS 6</pattern><template>14</template></category>
+  <category><pattern>WHAT IS 8 MINUS 6</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 8 TIMES 6</pattern><template>48</template></category>
+  <category><pattern>WHAT IS 8 DIVIDED BY 6</pattern><template>4/3</template></category>
+  <category><pattern>WHAT IS 8 PLUS 7</pattern><template>15</template></category>
+  <category><pattern>WHAT IS 8 MINUS 7</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 8 TIMES 7</pattern><template>56</template></category>
+  <category><pattern>WHAT IS 8 DIVIDED BY 7</pattern><template>8/7</template></category>
+  <category><pattern>WHAT IS 8 PLUS 8</pattern><template>16</template></category>
+  <category><pattern>WHAT IS 8 MINUS 8</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 8 TIMES 8</pattern><template>64</template></category>
+  <category><pattern>WHAT IS 8 DIVIDED BY 8</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 8 PLUS 9</pattern><template>17</template></category>
+  <category><pattern>WHAT IS 8 MINUS 9</pattern><template>-1</template></category>
+  <category><pattern>WHAT IS 8 TIMES 9</pattern><template>72</template></category>
+  <category><pattern>WHAT IS 8 DIVIDED BY 9</pattern><template>8/9</template></category>
+  <category><pattern>WHAT IS 8 PLUS 10</pattern><template>18</template></category>
+  <category><pattern>WHAT IS 8 MINUS 10</pattern><template>-2</template></category>
+  <category><pattern>WHAT IS 8 TIMES 10</pattern><template>80</template></category>
+  <category><pattern>WHAT IS 8 DIVIDED BY 10</pattern><template>4/5</template></category>
+  <category><pattern>WHAT IS 9 PLUS 0</pattern><template>9</template></category>
+  <category><pattern>WHAT IS 9 MINUS 0</pattern><template>9</template></category>
+  <category><pattern>WHAT IS 9 TIMES 0</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 9 DIVIDED BY 0</pattern><template>Division by zero is undefined.</template></category>
+  <category><pattern>WHAT IS 9 PLUS 1</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 9 MINUS 1</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 9 TIMES 1</pattern><template>9</template></category>
+  <category><pattern>WHAT IS 9 DIVIDED BY 1</pattern><template>9</template></category>
+  <category><pattern>WHAT IS 9 PLUS 2</pattern><template>11</template></category>
+  <category><pattern>WHAT IS 9 MINUS 2</pattern><template>7</template></category>
+  <category><pattern>WHAT IS 9 TIMES 2</pattern><template>18</template></category>
+  <category><pattern>WHAT IS 9 DIVIDED BY 2</pattern><template>9/2</template></category>
+  <category><pattern>WHAT IS 9 PLUS 3</pattern><template>12</template></category>
+  <category><pattern>WHAT IS 9 MINUS 3</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 9 TIMES 3</pattern><template>27</template></category>
+  <category><pattern>WHAT IS 9 DIVIDED BY 3</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 9 PLUS 4</pattern><template>13</template></category>
+  <category><pattern>WHAT IS 9 MINUS 4</pattern><template>5</template></category>
+  <category><pattern>WHAT IS 9 TIMES 4</pattern><template>36</template></category>
+  <category><pattern>WHAT IS 9 DIVIDED BY 4</pattern><template>9/4</template></category>
+  <category><pattern>WHAT IS 9 PLUS 5</pattern><template>14</template></category>
+  <category><pattern>WHAT IS 9 MINUS 5</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 9 TIMES 5</pattern><template>45</template></category>
+  <category><pattern>WHAT IS 9 DIVIDED BY 5</pattern><template>9/5</template></category>
+  <category><pattern>WHAT IS 9 PLUS 6</pattern><template>15</template></category>
+  <category><pattern>WHAT IS 9 MINUS 6</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 9 TIMES 6</pattern><template>54</template></category>
+  <category><pattern>WHAT IS 9 DIVIDED BY 6</pattern><template>3/2</template></category>
+  <category><pattern>WHAT IS 9 PLUS 7</pattern><template>16</template></category>
+  <category><pattern>WHAT IS 9 MINUS 7</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 9 TIMES 7</pattern><template>63</template></category>
+  <category><pattern>WHAT IS 9 DIVIDED BY 7</pattern><template>9/7</template></category>
+  <category><pattern>WHAT IS 9 PLUS 8</pattern><template>17</template></category>
+  <category><pattern>WHAT IS 9 MINUS 8</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 9 TIMES 8</pattern><template>72</template></category>
+  <category><pattern>WHAT IS 9 DIVIDED BY 8</pattern><template>9/8</template></category>
+  <category><pattern>WHAT IS 9 PLUS 9</pattern><template>18</template></category>
+  <category><pattern>WHAT IS 9 MINUS 9</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 9 TIMES 9</pattern><template>81</template></category>
+  <category><pattern>WHAT IS 9 DIVIDED BY 9</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 9 PLUS 10</pattern><template>19</template></category>
+  <category><pattern>WHAT IS 9 MINUS 10</pattern><template>-1</template></category>
+  <category><pattern>WHAT IS 9 TIMES 10</pattern><template>90</template></category>
+  <category><pattern>WHAT IS 9 DIVIDED BY 10</pattern><template>9/10</template></category>
+  <category><pattern>WHAT IS 10 PLUS 0</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 10 MINUS 0</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 10 TIMES 0</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 10 DIVIDED BY 0</pattern><template>Division by zero is undefined.</template></category>
+  <category><pattern>WHAT IS 10 PLUS 1</pattern><template>11</template></category>
+  <category><pattern>WHAT IS 10 MINUS 1</pattern><template>9</template></category>
+  <category><pattern>WHAT IS 10 TIMES 1</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 10 DIVIDED BY 1</pattern><template>10</template></category>
+  <category><pattern>WHAT IS 10 PLUS 2</pattern><template>12</template></category>
+  <category><pattern>WHAT IS 10 MINUS 2</pattern><template>8</template></category>
+  <category><pattern>WHAT IS 10 TIMES 2</pattern><template>20</template></category>
+  <category><pattern>WHAT IS 10 DIVIDED BY 2</pattern><template>5</template></category>
+  <category><pattern>WHAT IS 10 PLUS 3</pattern><template>13</template></category>
+  <category><pattern>WHAT IS 10 MINUS 3</pattern><template>7</template></category>
+  <category><pattern>WHAT IS 10 TIMES 3</pattern><template>30</template></category>
+  <category><pattern>WHAT IS 10 DIVIDED BY 3</pattern><template>10/3</template></category>
+  <category><pattern>WHAT IS 10 PLUS 4</pattern><template>14</template></category>
+  <category><pattern>WHAT IS 10 MINUS 4</pattern><template>6</template></category>
+  <category><pattern>WHAT IS 10 TIMES 4</pattern><template>40</template></category>
+  <category><pattern>WHAT IS 10 DIVIDED BY 4</pattern><template>5/2</template></category>
+  <category><pattern>WHAT IS 10 PLUS 5</pattern><template>15</template></category>
+  <category><pattern>WHAT IS 10 MINUS 5</pattern><template>5</template></category>
+  <category><pattern>WHAT IS 10 TIMES 5</pattern><template>50</template></category>
+  <category><pattern>WHAT IS 10 DIVIDED BY 5</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 10 PLUS 6</pattern><template>16</template></category>
+  <category><pattern>WHAT IS 10 MINUS 6</pattern><template>4</template></category>
+  <category><pattern>WHAT IS 10 TIMES 6</pattern><template>60</template></category>
+  <category><pattern>WHAT IS 10 DIVIDED BY 6</pattern><template>5/3</template></category>
+  <category><pattern>WHAT IS 10 PLUS 7</pattern><template>17</template></category>
+  <category><pattern>WHAT IS 10 MINUS 7</pattern><template>3</template></category>
+  <category><pattern>WHAT IS 10 TIMES 7</pattern><template>70</template></category>
+  <category><pattern>WHAT IS 10 DIVIDED BY 7</pattern><template>10/7</template></category>
+  <category><pattern>WHAT IS 10 PLUS 8</pattern><template>18</template></category>
+  <category><pattern>WHAT IS 10 MINUS 8</pattern><template>2</template></category>
+  <category><pattern>WHAT IS 10 TIMES 8</pattern><template>80</template></category>
+  <category><pattern>WHAT IS 10 DIVIDED BY 8</pattern><template>5/4</template></category>
+  <category><pattern>WHAT IS 10 PLUS 9</pattern><template>19</template></category>
+  <category><pattern>WHAT IS 10 MINUS 9</pattern><template>1</template></category>
+  <category><pattern>WHAT IS 10 TIMES 9</pattern><template>90</template></category>
+  <category><pattern>WHAT IS 10 DIVIDED BY 9</pattern><template>10/9</template></category>
+  <category><pattern>WHAT IS 10 PLUS 10</pattern><template>20</template></category>
+  <category><pattern>WHAT IS 10 MINUS 10</pattern><template>0</template></category>
+  <category><pattern>WHAT IS 10 TIMES 10</pattern><template>100</template></category>
+  <category><pattern>WHAT IS 10 DIVIDED BY 10</pattern><template>1</template></category>
+</aiml>

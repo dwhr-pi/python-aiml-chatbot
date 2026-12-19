@@ -2,11 +2,11 @@
 <aiml version="1.0">
 <category>
 <pattern>WHAT IS LAST FORTRESS</pattern>
-Last Fortress: Underground is a mobile multiplayer strategy game set in a post-apocalyptic world. Players build an underground fortress, develop heroes, and fight against zombies and other alliances. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.
+<template>Last Fortress: Underground is a mobile multiplayer strategy game set in a post-apocalyptic world. Players build an underground fortress, develop heroes, and fight against zombies and other alliances. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.</template>
 </category>
 <category>
 <pattern>WHAT IS LAST FORTRESS UNDERGROUND</pattern>
-Last Fortress: Underground is a mobile multiplayer strategy game featuring fortification, heroes, research, alliances, and seasonal game worlds. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.
+<template>Last Fortress: Underground is a mobile multiplayer strategy game featuring fortification, heroes, research, alliances, and seasonal game worlds. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.</template>
 </category>
 <category>
 <pattern>HOW DO I BEGIN</pattern>
@@ -14,11 +14,11 @@ Last Fortress: Underground is a mobile multiplayer strategy game featuring forti
 </category>
 <category>
 <pattern>WHAT SHOULD I DO AS A BEGINNER</pattern>
-Improve your fortress step by step, save accelerators for crucial construction times, develop a balanced team of heroes, and participate in alliance activities. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.
+<template>Improve your fortress step by step, save accelerators for crucial construction times, develop a balanced team of heroes, and participate in alliance activities. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.</template>
 </category>
 <category>
 <pattern>WHAT IS AN APC</pattern>
-The APC is a deployment vehicle that lets you send troops and heroes on missions, against zombies, and into PvP battles. Multiple APCs allow for multiple deployments. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.
+<template>The APC is a deployment vehicle that lets you send troops and heroes on missions, against zombies, and into PvP battles. Multiple APCs allow for multiple deployments. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.</template>
 </category>
 <category>
 <pattern>WHAT ARE HEROES</pattern>
@@ -26,11 +26,11 @@ The APC is a deployment vehicle that lets you send troops and heroes on missions
 </category>
 <category>
 <pattern>HOW DO I IMPROVE HEROES</pattern>
-Heroes become stronger through levels, stars, skills, equipment, genetic material or fragments, and relevant research. The exact materials depend on the hero. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.
+<template>Heroes become stronger through levels, stars, skills, equipment, genetic material or fragments, and relevant research. The exact materials depend on the hero. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.</template>
 </category>
 <category>
 <pattern>WHAT IS RESEARCH</pattern>
-Research improves, among other things, construction, production, troops, heroes, and combat stats. Plan your research time and prioritize the area that best suits your current game goal. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.
+<template>Research improves, among other things, construction, production, troops, heroes, and combat stats. Plan your research time and prioritize the area that best suits your current game goal. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.</template>
 </category>
 <category>
 <pattern>WHAT ARE ALLIANCES</pattern>
@@ -42,15 +42,15 @@ Research improves, among other things, construction, production, troops, heroes,
 </category>
 <category>
 <pattern>WHAT IS VIP</pattern>
-VIP is a progression system with permanent and temporary benefits. Higher VIP levels can improve comfort, production, and combat attributes, among other things. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.
+<template>VIP is a progression system with permanent and temporary benefits. Higher VIP levels can improve comfort, production, and combat attributes, among other things. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.</template>
 </category>
 <category>
 <pattern>WHAT ARE RESOURCES</pattern>
-Resources are needed for buildings, research, training, healing, and other improvements. Typical resources include food, iron, stone, and other seasonal materials. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.
+<template>Resources are needed for buildings, research, training, healing, and other improvements. Typical resources include food, iron, stone, and other seasonal materials. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.</template>
 </category>
 <category>
 <pattern>WHAT ARE ULTIMATE WEAPONS</pattern>
-Ultimate Weapons are special weapons or systems with their own upgrades and effects. They can significantly alter the combat power of a lineup. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.
+<template>Ultimate Weapons are special weapons or systems with their own upgrades and effects. They can significantly alter the combat power of a lineup. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.</template>
 </category>
 <category>
 <pattern>WHAT IS CITY SIEGE</pattern>
@@ -58,15 +58,15 @@ Ultimate Weapons are special weapons or systems with their own upgrades and effe
 </category>
 <category>
 <pattern>WHAT ARE SEASONS</pattern>
-Seasons are time-limited game worlds with their own rules, maps, resources, buildings, quests, and rewards. The wiki contains articles on several seasons. You can find further details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.
+<template>Seasons are time-limited game worlds with their own rules, maps, resources, buildings, quests, and rewards. The wiki contains articles on several seasons. You can find further details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.</template>
 </category>
 <category>
 <pattern>HOW DO I FIND AN ITEM</pattern>
-Ask Alice about a specific term, for example: "What is APC 1?", "Tell me about Heroes", or "What is VIP?". You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.
+<template>Ask Alice about a specific term, for example: "What is APC 1?", "Tell me about Heroes", or "What is VIP?". You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.</template>
 </category>
 <category>
 <pattern>WHAT IS LAST FORTRESS</pattern>
-Last Fortress: Underground is a mobile multiplayer strategy game about building an underground fortress, developing heroes, fighting zombies, and competing with alliances. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.
+<template>Last Fortress: Underground is a mobile multiplayer strategy game about building an underground fortress, developing heroes, fighting zombies, and competing with alliances. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.</template>
 </category>
 <category>
 <pattern>WHAT IS AN APC</pattern>
@@ -78,7 +78,7 @@ Last Fortress: Underground is a mobile multiplayer strategy game about building 
 </category>
 <category>
 <pattern>WHAT IS VIP</pattern>
-VIP is a progression system that provides benefits and bonuses as its level increases. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.
+<template>VIP is a progression system that provides benefits and bonuses as its level increases. You can find more details about heroes, buildings, research, equipment, alliances, and seasonal content in the wiki.</template>
 </category>
 <category>
 <pattern>WHAT ARE SEASONS</pattern>
@@ -11158,15 +11158,15 @@ VIP is a progression system that provides benefits and bonuses as its level incr
 </category>
 <category>
 <pattern>WHAT IS Z COINS</pattern>
-Z Coins used in many places in the game, but mostly for Research and for upgrading Buildings. They are very scarce in the early game, thus it is good to know of the various ways to obtain these coins.</template>
+<template>Z Coins used in many places in the game, but mostly for Research and for upgrading Buildings. They are very scarce in the early game, thus it is good to know of the various ways to obtain these coins.</template>
 </category>
 <category>
 <pattern>TELL ME ABOUT Z COINS</pattern>
-Z Coins used in many places in the game, but mostly for Research and for upgrading Buildings. They are very scarce in the early game, thus it is good to know of the various ways to obtain these coins.</template>
+<template>Z Coins used in many places in the game, but mostly for Research and for upgrading Buildings. They are very scarce in the early game, thus it is good to know of the various ways to obtain these coins.</template>
 </category>
 <category>
 <pattern>WHAT IS Z COINS</pattern>
-Z Coins used in many places in the game, but mostly for Research and for upgrading Buildings. They are very scarce in the early game, thus it is good to know of the various ways to obtain these coins.</template>
+<template>Z Coins used in many places in the game, but mostly for Research and for upgrading Buildings. They are very scarce in the early game, thus it is good to know of the various ways to obtain these coins.</template>
 </category>
 <category>
 <pattern>WHAT IS APC 1</pattern>
@@ -17762,15 +17762,15 @@ Z Coins used in many places in the game, but mostly for Research and for upgradi
 </category>
 <category>
 <pattern>WHAT IS GATHERING BOOST</pattern>
-Gathering Boost Gathering boost can be bought for 150 diamonds, or 7 500 alliance bronze coins. There are two different gathering boosts, the first one is buyable and gives 50% gathering boost for 8 hours.</template>
+<template>Gathering Boost Gathering boost can be bought for 150 diamonds, or 7 500 alliance bronze coins. There are two different gathering boosts, the first one is buyable and gives 50% gathering boost for 8 hours.</template>
 </category>
 <category>
 <pattern>TELL ME ABOUT GATHERING BOOST</pattern>
-Gathering Boost Gathering boost can be bought for 150 diamonds, or 7 500 alliance bronze coins. There are two different gathering boosts, the first one is buyable and gives 50% gathering boost for 8 hours.</template>
+<template>Gathering Boost Gathering boost can be bought for 150 diamonds, or 7 500 alliance bronze coins. There are two different gathering boosts, the first one is buyable and gives 50% gathering boost for 8 hours.</template>
 </category>
 <category>
 <pattern>WHAT IS GATHERING BOOST</pattern>
-Gathering Boost Gathering boost can be bought for 150 diamonds, or 7 500 alliance bronze coins. There are two different gathering boosts, the first one is buyable and gives 50% gathering boost for 8 hours.</template>
+<template>Gathering Boost Gathering boost can be bought for 150 diamonds, or 7 500 alliance bronze coins. There are two different gathering boosts, the first one is buyable and gives 50% gathering boost for 8 hours.</template>
 </category>
 <category>
 <pattern>WHAT IS GENE CHIP</pattern>
@@ -24566,15 +24566,15 @@ Gathering Boost Gathering boost can be bought for 150 diamonds, or 7 500 allianc
 </category>
 <category>
 <pattern>WHAT IS UPDATE 1 262 001</pattern>
-Update 1.262.001: A separate wiki article exists on this topic.
+<template>Update 1.262.001: A separate wiki article exists on this topic.</template>
 </category>
 <category>
 <pattern>TELL ME ABOUT UPDATE 1 262 001</pattern>
-Update 1.262.001: A separate wiki article exists on this topic.
+<template>Update 1.262.001: A separate wiki article exists on this topic.</template>
 </category>
 <category>
 <pattern>WHAT IS UPDATE 1 262 001</pattern>
-Update 1.262.001: A separate wiki article exists on this topic.
+<template>Update 1.262.001: A separate wiki article exists on this topic.</template>
 </category>
 <category>
 <pattern>WHAT IS UPDATE 1 263 001</pattern>
@@ -25898,15 +25898,15 @@ Update 1.262.001: A separate wiki article exists on this topic.
 </category>
 <category>
 <pattern>WHAT IS UPDATE 24 1001 001</pattern>
-Update 24.1001.001: A separate wiki article exists on this topic.
+<template>Update 24.1001.001: A separate wiki article exists on this topic.</template>
 </category>
 <category>
 <pattern>TELL ME ABOUT UPDATE 24 1001 001</pattern>
-Update 24.1001.001: A separate wiki article exists on this topic.
+<template>Update 24.1001.001: A separate wiki article exists on this topic.</template>
 </category>
 <category>
 <pattern>WHAT IS UPDATE 24 1001 001</pattern>
-Update 24.1001.001: A separate wiki article exists on this topic.
+<template>Update 24.1001.001: A separate wiki article exists on this topic.</template>
 </category>
 <category>
 <pattern>WHAT IS UPDATE 24 1002 001</pattern>

@@ -3,11 +3,10 @@
         <pattern>LOAD AIML B</pattern>
         <template>
             <!-- Load standard AIML set -->
-           <learn>standard-en/reduction0.safe.aiml</learn>
+            <learn>standard-en/reduction0.safe.aiml</learn>
             <learn>standard-en/reduction1.safe.aiml</learn>
             <learn>standard-en/reduction2.safe.aiml</learn>
             <learn>standard-en/reduction3.safe.aiml</learn>
-            <learn>standard-en/reduction0.safe.aiml</learn>
             <learn>standard-en/reduction.names.aiml</learn>
             <learn>standard-en/reductions-update.aiml</learn>
             <learn>standard-en/mp0.aiml</learn>
@@ -70,16 +69,14 @@
 
             <learn>standard-en/update_mccormick.aiml</learn>
             <learn>standard-en/update1.aiml</learn>
-<learn>standard-en/last_fortress_underground/last_fortress_underground-en.aiml</learn>
 
 
 
 			
             <learn>standard-de/reduction0.safe-de.aiml</learn>
-            <learn>standard-de/reduction1.safe-de.aiml</learn>
+            <learn>standard-de/reduction1-de.safe.aiml</learn>
             <learn>standard-de/reduction2.safe-de.aiml</learn>
             <learn>standard-de/reduction3.safe-de.aiml</learn>
-            <learn>standard-de/reduction0.safe-de.aiml</learn>
             <learn>standard-de/reduction.names-de.aiml</learn>
             <learn>standard-de/reductions-update-de.aiml</learn>
             <learn>standard-de/mp0-de.aiml</learn>
@@ -128,7 +125,6 @@
             <learn>standard-de/primeminister-de.aiml</learn>
             <learn>standard-de/primitive-math-de.aiml</learn>
             <learn>standard-de/psychology-de.aiml</learn>
-            <learn>standard-de/pyschology-de.aiml</learn>
             <learn>standard-de/religion-de.aiml</learn>
             <learn>standard-de/salutations-de.aiml</learn>
             <learn>standard-de/science-de.aiml</learn>
@@ -142,9 +138,10 @@
 
             <learn>standard-de/update_mccormick-de.aiml</learn>
             <learn>standard-de/update1-de.aiml</learn>
-<learn>standard-de/last_fortress_underground/last_fortress_underground-de.aiml</learn>
+            <learn>standard-de/last_fortress_underground/last_fortress_underground-de.aiml</learn>
+            <learn>standard-en/last_fortress_underground/last_fortress_underground-en.aiml</learn>
 
-<learn>errors.aiml</learn>
+            <learn>errors.aiml</learn>
         </template>
     </category>
 </aiml>
