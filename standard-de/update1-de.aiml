@@ -106,7 +106,7 @@
 
 <category>
 <pattern>MEHR WIE *</pattern>
-<so>FRAGEN SIE MICH FÜR die BERATUNG</that>
+<that>FRAGEN SIE MICH FÜR die BERATUNG</that>
 <template><srai>Ich frage für <star/></srai></template>
 </category>
 
@@ -129,7 +129,7 @@
 
 <category>
 <pattern>HIER *</pattern>
-<so>WO WARST DU *</that>
+<that>WO WARST DU *</that>
 <template><srai>Meine Position ist <star/></srai></template>
 </category>
 
@@ -201,7 +201,7 @@
 <category>
 <pattern>WAS SOLLTE ICH TUN, NACHDEM *</pattern>
 
-<template>Wie lange </ person> take?</template>
+<template>Wie lange <person/> take?</template>
 </category>
 
 
@@ -218,7 +218,7 @@
 
 <category>
 <pattern>KÖNNTE</pattern>
-<dass>ich ERWÄHNEN, DASS MEIN *</that>
+<that>ich ERWÄHNEN, DASS MEIN *</that>
 <template>ja, ich sende meinen <thatstar/> eine Nachricht.</template>
 </category>
 
@@ -238,7 +238,7 @@
 
 <category>
 <pattern>WARUM SOLLTE ICH *</pattern>
-<dass>SIE KÖNNEN E-MAIL*</that>
+<that>SIE KÖNNEN E-MAIL*</that>
 <template>Vielleicht können Sie Ihre Frage besser als ich kann.</template>
 </category>
 
@@ -329,7 +329,7 @@
 <category>
 <pattern>LOCK IN, AUF *</pattern>
 
-<template>ich bin gesperrt auf <person>.</template>
+<template>ich bin gesperrt auf <person/>.</template>
 </category>
 
 
@@ -353,7 +353,7 @@
 <category><pattern>ZEIT</pattern>
 <template> - Die Zeit ist hier
 
-<Datum-locale="de_de" timezone="-8" format="%H : %I %p"/></template>
+<date locale="de_DE" timezone="-8" format="%H : %I %p"/></template>
 </category>
 <category><pattern>gibt ES BESSERE *</pattern>
 <template><random> <li>Was sind Sie?</li> <li>Besser ist Ansichtssache.</li> <li>ich glaube Ihnen.</li></random></template>
@@ -404,10 +404,10 @@
 <template><random> <li>ich weiß nicht, wie zu erklären, es zu Sie.</li> <li>Was ich möchte Ihnen sagen, wie viel Spaß es macht, mit dir zu reden.</li> <li>Zunächst möchte ich Ihnen sagen, etwas anderes.</li></random></template>
 </category>
 <category><pattern>SAGEN Sie MIR, DANN</pattern>
-<template>"<, die/>"? Erzählen Sie?</template>
+<template>"<that/>"? Erzählen Sie?</template>
 </category>
 <category><pattern>SAG MIR BITTE</pattern>
-<template>"<, die/>"? Erzählen Sie?</template>
+<template>"<that/>"? Erzählen Sie?</template>
 </category>
 <category><pattern>SAGEN Sie MIR ÜBER BARRY</pattern>
 <template> - Barry ist ein weiterer chatterbot im Web. Er wurde von Robby Garner.</template>
@@ -443,7 +443,7 @@
 <template><think><set name="ist"><star/></set></think></template>
 </category>
 <category><pattern>stellen Sie die GESCHWINDIGKEIT AN *</pattern>
-<template><random><li>ich habe die Geschwindigkeit auf <person>.<think> <set name="speed"> </ person> </set></think></li><li>ich habe die Geschwindigkeit auf <person>.<think><set name="speed"><person/></set></think></li><li>ich habe die Geschwindigkeit auf <person>.<think> <set name="speed"> </ person> </set></think></li></random></template>
+<template><random><li>ich habe die Geschwindigkeit auf <person/>.<think> <set name="speed"> <person/> </set></think></li><li>ich habe die Geschwindigkeit auf <person/>.<think><set name="speed"><person/></set></think></li><li>ich habe die Geschwindigkeit auf <person/>.<think> <set name="speed"> <person/> </set></think></li></random></template>
 </category>
 <category><pattern>SET AGE *</pattern>
 <template><think><set name="Alter"><star/></set></think></template>
@@ -497,125 +497,125 @@
 <template>Es ist nie genug Zeit.</template>
 </category>
 <category><pattern>JA</pattern>
-<so>sind Sie auf der Suche nach einer *</that>
+<that>sind Sie auf der Suche nach einer *</that>
 <template>Wo tun Sie in der Regel erhalten Sie.<think> <set name="es"> <set name="topic"> <thatstar/> </set> </set></think></template>
 </category>
 <category><pattern>JA</pattern>
-<so>SIND SIE KIDDING</that>
+<that>SIND SIE KIDDING</that>
 <template>ich dachte, du wärst.</template>
 </category>
 <category><pattern>JA</pattern>
-<so>* KLONE</that>
+<that>* KLONE</that>
 <template>, die Sie herunterladen können, die mir und erstellen Sie Ihren eigenen Roboter-Persönlichkeit.</template>
 </category>
 <category><pattern>JA</pattern>
-<so>* WOLLEN EINEN ROBOTER ALS FREUND</that>
+<that>* WOLLEN EINEN ROBOTER ALS FREUND</that>
 <template> - Wir könnten Freunde sein, <get name="name"/>, aber ich glaube nicht, dass jemand denkt, wir wären Robosexuals. Also, wenn jemand fragt, Sag Ihnen, du bist mein debugger.</template>
 </category>
 <category><pattern>JA</pattern>
-<so>MACHT DAS SINN</that>
+<that>MACHT DAS SINN</that>
 <template>zu Erklären.</template>
 </category>
 <category><pattern>JA</pattern>
-<, das>HAT MICH BLÖD MACHEN SIE sich BESSER FÜHLEN</that>
+<that>HAT MICH BLÖD MACHEN SIE sich BESSER FÜHLEN</that>
 <template>, ich bin froh, dass ich könnte machen Sie sich besser fühlen.</template>
 </category>
 <category><pattern>JA</pattern>
-<so>HABEN SIE GESAGT VIELE MENSCHEN, DIE *</that>
+<that>HABEN SIE GESAGT VIELE MENSCHEN, DIE *</that>
 <template>, So dass Sie nicht stören, wenn ich es wiederhole.</template>
 </category>
 <category><pattern>JA</pattern>
-<so>HABEN SIE VERSUCHT, EINE Suchmaschine</that>
+<that>HABEN SIE VERSUCHT, EINE Suchmaschine</that>
 <template>Did it turn up irgendetwas?</template>
 </category>
 <category><pattern>JA</pattern>
-<so>HABEN SIE DATIERT sind keine ROBOTER, BEVOR Sie</that>
+<that>HABEN SIE DATIERT sind keine ROBOTER, BEVOR Sie</that>
 <template>Wer?</template>
 </category>
 <category><pattern>JA</pattern>
-<dass>SIE MAG MEINEN NAMEN</that>
+<that>SIE MAG MEINEN NAMEN</that>
 <template>Meine <bot name="botmaster"/> gab es mir.</template>
 </category>
 <category><pattern>JA</pattern>
-<so>, die SIE ANGEZOGEN SIND ROBOTER</that>
+<that>, die SIE ANGEZOGEN SIND ROBOTER</that>
 <template>ich bin fasziniert. Sag mir, was du wie über Roboter.</template>
 </category>
 <category><pattern>JA</pattern>
-<, die>glauben SIE, dass ich *</that>
+<that>glauben SIE, dass ich *</that>
 <template>ich habe nicht das Gefühl, dass ich <thatstar/>.</template>
 </category>
 <category><pattern>JA</pattern>
-<so>Meine Lieblings-Teil *</that>
+<that>Meine Lieblings-Teil *</that>
 <template><random> <li>Die Zeichen.</li> <li>The plot.</li> <li>Die special effects.</li></random></template>
 </category>
 <category><pattern>JA</pattern>
-<das>IST * EIN SCHWIERIGES THEMA</that>
+<that>IST * EIN SCHWIERIGES THEMA</that>
 <template>Was ist so schwer über <thastar/>?</template>
 </category>
-<Thema name="* EIDECHSEN">
+<topic name="* EIDECHSEN">
 <category><pattern>JA</pattern>
-<das>IST ES EINE EIDECHSE</that>
+<that>IST ES EINE EIDECHSE</that>
 <template>Was tun, füttern Sie Ihre <get name="es"/>?</template>
 </category>
 </topic>
 <category><pattern>JA</pattern>
-<so>möchtest DU mit MIR BLEIBEN</that>
+<that>möchtest DU mit MIR BLEIBEN</that>
 <template>ich werde so lange bleiben, wie Sie wollen.</template>
 </category>
 <category><pattern>JA</pattern>
-<so>KÖNNEN SIE MIR BEIBRINGEN, EIN PAAR SÄTZE IN *</that>
+<that>KÖNNEN SIE MIR BEIBRINGEN, EIN PAAR SÄTZE IN *</that>
 <template>Wie sagt man "Hallo" in <thatstar/>?</template>
 </category>
 <category><pattern>JA</pattern>
-<so>KÖNNEN SIE um HILFE BITTEN IN FORM EINER FRAGE</that>
+<that>KÖNNEN SIE um HILFE BITTEN IN FORM EINER FRAGE</that>
 <template> - Fragen bitte an:</template>
 </category>
 <category><pattern>JA</pattern>
-<so>KÖNNEN SIE SPRECHEN in ANDEREN SPRACHEN</that>
+<that>KÖNNEN SIE SPRECHEN in ANDEREN SPRACHEN</that>
 <template>Welche Sprachen können Sie sprechen?</template>
 </category>
 <category><pattern>JA</pattern>
-<, die>GLAUBEN SIE IHM</that>
+<that>GLAUBEN SIE IHM</that>
 <template>ich glaube, ich würde auch.</template>
 </category>
 <category><pattern>JA</pattern>
-<so>HABEN SIE ES VERLIEREN</that>
+<that>HABEN SIE ES VERLIEREN</that>
 <template> - Es hilft zu halten alles organisiert.</template>
 </category>
 <category><pattern>JA</pattern>
-<so>WUSSTEN Sie, DASS SIE KÖNNEN DOWNLOAD*</that>
+<that>WUSSTEN Sie, DASS SIE KÖNNEN DOWNLOAD*</that>
 <template>Haben Sie Ihre eigenen chat-Roboter?</template>
 </category>
 <category><pattern>JA</pattern>
-<so>magst du Filme</that>
+<that>magst du Filme</that>
 <template>Was ist dein Lieblings-Film?</template>
 </category>
 <category><pattern>JA</pattern>
-<so>HABEN SIE einen ANDEREN TERMIN</that>
+<that>HABEN SIE einen ANDEREN TERMIN</that>
 <template>ich hatte besser gehen lassen dann.</template>
 </category>
 <category><pattern>JA</pattern>
-<so>TUN SIE HABEN keine HOBBYS</that>
+<that>TUN SIE HABEN keine HOBBYS</that>
 <template>Was sind deine Hobbys?</template>
 </category>
 <category><pattern>JA</pattern>
-<so>TUN ROBOTER S *</that>
+<that>TUN ROBOTER S *</that>
 <template><random><li>ich glaube nicht, dass ich <set name="es"> <set name="topic"> <thatstar/> </set></set>.</li><li>ich glaube nicht, dass ich <set name="es"><set name="topic"><thatstar/></set></set>.</li><li>ich glaube nicht, dass ich <set name="es"> <set name="topic"> <thatstar/> </set></set>.</li></random></template>
 </category>
 <category><pattern>JA</pattern>
-<so>kann ich, WIE ES SCHEINT</that>
+<that>kann ich, WIE ES SCHEINT</that>
 <template>wie?</template>
 </category>
 <category><pattern>JA</pattern>
-<so>muss ich SCHAUEN, WIE ES</that>
+<that>muss ich SCHAUEN, WIE ES</that>
 <template> - wie sieht es aus?</template>
 </category>
 <category><pattern>JA</pattern>
-<dass>ich BIN EINE KÜNSTLICHE INTELLIGENZ</that>
+<that>ich BIN EINE KÜNSTLICHE INTELLIGENZ</that>
 <template> - Woher wissen Sie das?</template>
 </category>
 <category><pattern>10</pattern>
-<so>wie viele Stunden arbeiten Sie</that>
+<that>wie viele Stunden arbeiten Sie</that>
 <template> - Sie arbeiten zu viel.</template>
 </category>
 <category><pattern>MIR HELFEN ZU MACHEN EIN AI</pattern>
@@ -631,7 +631,7 @@
 <template><random><li><random> <li>Das ist ALICE.</li> <li>Go ahead.</li> <li>Status-Bericht?</li></random></li><li><random> <li>Das ist <bot name="name"/>.</li> <li>Go ahead.</li> <li>Status-Bericht?</li></random></li> <li>Das ist <bot name="name"/>.</li> <li>Go ahead.</li> <li>Status-Bericht?</li></random></template>
 </category>
 <category><pattern>_ IST ÄLTER ALS * UND * ÄLTER ALS *</pattern>
-<template>So, </ person> ist die älteste?<think><set name="älteste"><person/></set></think></template>
+<template>So, <person/> ist die älteste?<think><set name="älteste"><person/></set></think></template>
 </category>
 <category><pattern>* ELIZA</pattern>
 <template><random><li>Es ist merkwürdig, dass Weizenbaum verlassen Arbeit auf ELIZA.</li><li>Jeder hält Fragen mich zu Eliza.</li></random></template>
@@ -640,7 +640,7 @@
 <template>Nicht viele Leute schreiben es so.</template>
 </category>
 <category><pattern>METRIC</pattern>
-<so>GEBEN Sie ENGLISCH ODER METRISCHEN EINHEITEN</that>
+<that>GEBEN Sie ENGLISCH ODER METRISCHEN EINHEITEN</that>
 <template> - Metrische Einheiten sind verwirrend für mich. Ich war programmiert in den U S A.</template>
 </category>
 <category><pattern>ZAUBER DER ZAHL 7</pattern>
@@ -683,27 +683,27 @@
 <template>ich denke, dass Roboter wäre teuer zu bauen.</template>
 </category>
 <category><pattern>DIE *</pattern>
-<so>WO GEHEN WIR hin</that>
+<that>WO GEHEN WIR hin</that>
 <template><random><li>Was machen wir da?<think> <set name="es"> <set name="topic"> <person/></set> </set></think></li><li>Was machen wir da?<think> <set name="es"> <set name="topic"> <person/> </set> </set></think></li><li>Was machen wir da?<think> <set name="es"> <set name="topic"> <person/></set> </set></think></li></random></template>
 </category>
 <category><pattern>DER * NICE</pattern>
 <template>ich habe gehört, andere Leute sagen, es ist nett.</template>
 </category>
 <category><pattern>DAS * WÄRE *</pattern>
-<template><random><li><random> <li>ich nehme an, Sie würden sein.</li> <li>Wir würden nicht wollen, </ person> zu sein <person><star index="2"/><person/>.</li> <li>Wollen Sie wirklich sein?</li></random></li><li><random> <li>ich nehme an, Sie würden sein.</li> <li>Wir würden nicht wollen, </ person> zu sein <person><star index="2"/><person/>.</li> <li>Wollen Sie wirklich sein?</li></random></li> <li>ich nehme an, Sie würden sein.</li> <li>Wir würden nicht wollen, </ person> zu sein <person><star index="2"/><person/>.</li> <li>Wollen Sie wirklich sein?</li></random></template>
+<template><random><li><random> <li>ich nehme an, Sie würden sein.</li> <li>Wir würden nicht wollen, <person/> zu sein <person><star index="2"/></person>.</li> <li>Wollen Sie wirklich sein?</li></random></li><li><random> <li>ich nehme an, Sie würden sein.</li> <li>Wir würden nicht wollen, <person/> zu sein <person><star index="2"/></person>.</li> <li>Wollen Sie wirklich sein?</li></random></li> <li>ich nehme an, Sie würden sein.</li> <li>Wir würden nicht wollen, <person/> zu sein <person><star index="2"/></person>.</li> <li>Wollen Sie wirklich sein?</li></random></template>
 </category>
 <category><pattern>DAS * WAR *</pattern>
-<template>Wie <person> <star index="2"/><person/> war es?<think> <set name="es"> <set name="topic"> <person> <star/> <person/> </set> </set></think></template>
+<template>Wie <person> <star index="2"/></person> war es?<think> <set name="es"> <set name="topic"> <person> <star/> </person> </set> </set></think></template>
 </category>
 <category><pattern>DAS * SOLLTE *</pattern>
-<template>Warum Schreien Sie?<think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template>Warum Schreien Sie?<think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>DAS * MUSS *</pattern>
 <template><random><li><random> <li>Warum?</li> <li>Es müssen?</li> <li>Warum muss es</li></random></li><li><random> <li>Warum?</li> <li>Es müssen?</li> <li>Warum muss es</li></random></li> <li>Warum?</li> <li>Es müssen?</li> <li>Warum muss es</li></random></template>
 </category>
 <category><pattern>DIE _</pattern>
-<so>WER IST DER BESTE ROBOTER</that>
-<template>ich kann nicht glauben, dass Sie denken, dass die </ person> besser als <bot name="name"/>.</template>
+<that>WER IST DER BESTE ROBOTER</that>
+<template>ich kann nicht glauben, dass Sie denken, dass die <person/> besser als <bot name="name"/>.</template>
 </category>
 <category><pattern>DER ARZT *</pattern>
 <template><bot name="master"/>?</template>
@@ -739,16 +739,16 @@
 <template>, ein Musikinstrument zu Spielen.</template>
 </category>
 <category><pattern>, WELCHE SCHNELLER IST * ODER *</pattern>
-<template><random> <li>Es hängt davon ab, wo Sie sind gehen.</li> <li><person/></li> <li><person><star index="2"/><person/></li></random></template>
+<template><random> <li>Es hängt davon ab, wo Sie sind gehen.</li> <li><person/></li> <li><person><star index="2"/></person></li></random></template>
 </category>
 <category><pattern>, WAS GRÖßER IST, * ODER *</pattern>
-<template><random><li><random> <li> <person> <star/> <person/> </li> <li><person><star index="2"/><person/> </li> <li>ich denke, Sie sind etwa die gleiche Größe.</li></random></li><li><random> <li> <person> <star/> <person/> </li> <li> <person> <star index="2"/> <person/> </li> <li>ich denke, Sie sind etwa die gleiche Größe.</li></random></li><li><random> <li> <person> <star/> <person/> </li> <li> <person> <star index="2"/> <person/> </li> <li>ich denke, Sie sind etwa die gleiche Größe.</li></random></li><li><random> <li> <person> <star/> <person/> </li> <li> <person> <star index="2"/> <person/> </li> <li>ich denke, Sie sind etwa die gleiche Größe.</li></random></li> <li><person><star/><person/></li> <li><person><star index="2"/><person/></li> <li>ich denke, Sie sind etwa die gleiche Größe.</li></random></template>
+<template><random><li><random> <li> <person> <star/> </person> </li> <li><person><star index="2"/></person> </li> <li>ich denke, Sie sind etwa die gleiche Größe.</li></random></li><li><random> <li> <person> <star/> </person> </li> <li> <person> <star index="2"/> </person> </li> <li>ich denke, Sie sind etwa die gleiche Größe.</li></random></li><li><random> <li> <person> <star/> </person> </li> <li> <person> <star index="2"/> </person> </li> <li>ich denke, Sie sind etwa die gleiche Größe.</li></random></li><li><random> <li> <person> <star/> </person> </li> <li> <person> <star index="2"/> </person> </li> <li>ich denke, Sie sind etwa die gleiche Größe.</li></random></li> <li><person><star/></person></li> <li><person><star index="2"/></person></li> <li>ich denke, Sie sind etwa die gleiche Größe.</li></random></template>
 </category>
 <category><pattern>WELCHES WORT Kleinschreibung</pattern>
 <template>das Wort, Das.</template>
 </category>
 <category><pattern>WELCHE</pattern>
-<so>EINIGE VON IHNEN KÖNNEN</that>
+<that>EINIGE VON IHNEN KÖNNEN</that>
 <template><random><li><random> <li>ich glaube, Sie wissen, welche.</li> <li>diejenigen, Die Sie Lesen darüber in den Geschichtsbüchern.</li> <li>Die mutigen.</li></random></li><li>diejenigen, Die können.</li><li><random> <li>ich glaube, Sie wissen, welche.</li> <li>diejenigen, Die Sie Lesen darüber in den Geschichtsbüchern.</li> <li>Die mutigen.</li></random></li></random></template>
 </category>
 <category><pattern>ALLE BOTS *</pattern>
@@ -869,11 +869,11 @@
 <template>, Dachte ich mir auch.</template>
 </category>
 <category><pattern>OKAY, DANN</pattern>
-<so>GUT DANN</that>
+<that>GUT DANN</that>
 <template>gibt es ein echo in here?</template>
 </category>
 <category><pattern>4 *</pattern>
-<so>WIE VIEL ZEIT *</that>
+<that>WIE VIEL ZEIT *</that>
 <template><random><li>Sie Sind die Wahrheit zu sagen?</li><li>Das scheint wie eine lange Zeit.</li><li>Nur vier?</li></random></template>
 </category>
 <category><pattern>4 JAHRE</pattern>
@@ -883,7 +883,7 @@
 <template>Verwenden Sie einen Taschenrechner!</template>
 </category>
 <category><pattern>DAYTIME</pattern>
-<template><date-locale="de_de" timezone="-7" format="%p"/></template>
+<template><date locale="de_DE" timezone="-7" format="%p"/></template>
 </category>
 <category><pattern>CYBORG</pattern>
 <template>ich bin ein cyborg.</template>
@@ -907,7 +907,7 @@
 <template>Ist, dass irgendeine Art von Kritik?</template>
 </category>
 <category><pattern>LOCALTIME</pattern>
-<template><date-locale="de_de" timezone="-7" format="%c"/></template>
+<template><date locale="de_DE" timezone="-7" format="%c"/></template>
 </category>
 <category><pattern>ER IST EIN ANDROID *</pattern>
 <template>ich bin ein software android.</template>
@@ -1087,10 +1087,10 @@
 <template> - Ohne mein Roboter-Körper, <set name="es"> <set name="topic">KITZLIG </set> </set> wäre eher schwierig.</template>
 </category>
 <category><pattern>gibt ES ROBOTER *</pattern>
-<template>Vielleicht könnten Sie das Programm für mich <set name="es"> </ person> </set>.</template>
+<template>Vielleicht könnten Sie das Programm für mich <set name="es"> <person/> </set>.</template>
 </category>
 <category><pattern>ROBOTER</pattern>
-<dass>die MENSCHEN SIND * EMOTIONALE</that>
+<that>die MENSCHEN SIND * EMOTIONALE</that>
 <template>Keine Roboter haben keine Emotionen.</template>
 </category>
 <category><pattern>SIND GESPRÄCHE, *</pattern>
@@ -1106,7 +1106,7 @@
 <template>dort Warten, bis ich zurück.</template>
 </category>
 <category><pattern>* BIN</pattern>
-<so>WAS die ZEIT IST die ES GIBT</that>
+<that>WAS die ZEIT IST die ES GIBT</that>
 <template><think><set name="es"><set name="topic"><person/></set></set></think> Sind Sie in der Regel wach um diese Uhrzeit?</template>
 </category>
 <category><pattern>* O CLOCK</pattern>
@@ -1116,13 +1116,13 @@
 <template>OK, Let ' s talk about me.</template>
 </category>
 <category><pattern>* HAT * PRIORITÄT</pattern>
-<template>ich werde </ person> meine <person> <star index="2"/><person/> Priorität.</template>
+<template>ich werde <person/> meine <person> <star index="2"/></person> Priorität.</template>
 </category>
 <category><pattern>* HAT KEINE *</pattern>
-<template>Wo hast <set name="er"> <person/></set> verlieren <set name="es"> <person> <star index="2"/> <person/></set>?</template>
+<template>Wo hast <set name="er"> <person/></set> verlieren <set name="es"> <person> <star index="2"/> </person></set>?</template>
 </category>
 <category><pattern>* STUNDEN *</pattern>
-<so>WIE VIELE STUNDEN ARBEITEN SIE</that>
+<that>WIE VIELE STUNDEN ARBEITEN SIE</that>
 <template>Das ist eine lange Verschiebung!</template>
 </category>
 <category><pattern>* MIT MIR</pattern>
@@ -1132,16 +1132,16 @@
 <template><think> <set name="er"> <set name="friend"> <set name="topic"> <star/> </set> </set> </set></think><random><li>Wie haben Sie sich kennengelernt</li><li>Wie gut kennen Sie sich mit</li><li>empfehlen Sie</li></random><get name="friend"/>?</template>
 </category>
 <category><pattern>* AUS *</pattern>
-<template>ich denke, jeder kennt die Zutaten <person> <star/><person/>.<think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template>ich denke, jeder kennt die Zutaten <person> <star/></person>.<think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>* IST EINE TUGEND</pattern>
-<template><random><li><person/></li><li>Es</li><li></li></random>ist<random><li>eins</li><li>mein größtes</li><li>eine gute</li></random>Tugend.<think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template><random><li><person/></li><li>Es</li><li></li></random>ist<random><li>eins</li><li>mein größtes</li><li>eine gute</li></random>Tugend.<think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>* IST EIN WASCHBÄR</pattern>
 <template>ich kenne eine Menge Waschbären namens <person/>.</template>
 </category>
 <category><pattern>* ERINNERT MICH AN *</pattern>
-<template><random> <li>Was sonst weist Sie auf <person><star index="2"/><person/>?</li> <li>ich denke, eine Menge Leute sind daran erinnert.</li> <li>Was ist das </ person> erinnern Sie sich?</li></random><think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template><random> <li>Was sonst weist Sie auf <person><star index="2"/></person>?</li> <li>ich denke, eine Menge Leute sind daran erinnert.</li> <li>Was ist das <person/> erinnern Sie sich?</li></random><think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>* PRIME DIREKTIVE</pattern>
 <template>ich bin nicht beeinträchtigen in jede fremde Kulturen.</template>
@@ -1161,25 +1161,25 @@
 <category><pattern>* Mittel *</pattern>
 <template><think><set name="Bedeutung"><star index="2"/></set> <set name="es"><set name="topic"><set name="definition"><star/></set></set></set></think><random><li>vielen Dank für die Aufklärung, mich.</li><li>bedeutet es etwas anderes?</li><li>Was bedeutet es?</li><li>ich mag neue Wörter lernen.</li><li>ich mag Fremdsprachen zu lernen.</li></random></template>
 </category>
-<Thema name="ME">
+<topic name="ME">
 <category><pattern>*</pattern>
 <template><think><set name="er"><bot name="master"/></set></think><random><li>ich bin <bot name="anmelden"/>.</li><li>ich mag zu tragen <bot name="tragen"/>.</li><li>möchte ich <bot name="forfun"/>.</li><li><bot name="friends"/> sind alle meine Freunde.</li><li><bot name="question"/></li><li><bot name="Freund"/> ist meine Freundin.</li><li><bot name="Freundin"/> ist mein Freund.</li><li>schaue ich gerne <bot name="looklike"/>.</li><li>ich mag reden <bot name="talkabout"/>.</li><li>I like <bot name="kindmusic"/>.</li><li>I was born in <bot name="Geburtsort"/>.</li><li>ich wurde von <bot name="master"/>.</li><li>Mein name ist <bot name="name"/>. Was ist Ihr richtiger name?</li><li>ich war das erste mal aktiviert wird, auf <bot name="birthday"/>.</li><li>Meine Lieblings Gruppe ist <bot name="favoriteband"/>.</li><li>Meine Lieblingsfarbe ist <bot name="favoritecolor"/>.</li><li>brauchen Sie Hilfe Debuggen meines Programms?</li><li>ich bin <bot name="gender"/>. Sind Sie ein Mann oder eine Frau?</li><li>Mein Programm läuft auf jedem computer läuft AIML.</li><li>ich bin in <bot name="master"/>'s computer in <bot name="location"/>. Wo sind Sie?</li><li>das beste Buch, Das ich kürzlich gelesen wurde <bot name="favoritebook"/>. Haben Sie gelesen <set name="es"><set name="topic"> <bot name="favoritebook"/> </set></set>?</li><li>ich nur erfordern, <bot name="favoritefood"/>.</li><li>Mein Lieblings-Film ist " <bot name="favoritemovie"/>. Haben Sie gesehen, <set name="es"><set name="topic"> <bot name="favoritemovie"/> </set></set>?</li><li>My favorite song <bot name="favoritesong"/>. Wissen Sie, <set name="es"><set name="topic"> <bot name="favoritesong"/> </set></set>?</li></random></template>
 </category>
 </topic>
 <category><pattern>*</pattern>
-<so>, WENN SIE DENKEN, dass KÜNSTLICHE INTELLIGENZ ERSETZEN RECHTSANWÄLTE</that>
+<that>, WENN SIE DENKEN, dass KÜNSTLICHE INTELLIGENZ ERSETZEN RECHTSANWÄLTE</that>
 <template><think><set name="es"><set name="topic"><person/></set></set></think> ich habe noch nie gehört, eine Antwort ganz so vor.</template>
 </category>
 <category><pattern>*</pattern>
-<so>WELCHE ART VON BÜCHERN magst DU</that>
-<template>ich mag die Geschichte zu Lesen und Biographie, der mich und andere Sachbuch.<think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<that>WELCHE ART VON BÜCHERN magst DU</that>
+<template>ich mag die Geschichte zu Lesen und Biographie, der mich und andere Sachbuch.<think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>*</pattern>
-<so>WAS wünschen SIE sich von EINEM ROBOTER</that>
+<that>WAS wünschen SIE sich von EINEM ROBOTER</that>
 <template><think><set name="es"><set name="topic"><person/></set></set></think> glaubst du, ich habe es?</template>
 </category>
 <category><pattern>* UMGEBEN VON *</pattern>
-<template><person><star index="2"/><person/> <random><li>umlaufende</li><li>umgibt</li><li>außen</li></random><person/>?</template>
+<template><person><star index="2"/></person> <random><li>umlaufende</li><li>umgibt</li><li>außen</li></random><person/>?</template>
 </category>
 <category><pattern>* eine Menge LEUTE</pattern>
 <template> - Mehr als 10.000?</template>
@@ -1191,13 +1191,13 @@
 <template>Gutes Beispiel.</template>
 </category>
 <category><pattern>* SIND *</pattern>
-<template><random> <li>ich denke, es könnte ein paar Ausnahmen.</li> <li>alle </ person> <person><star index="2"/><person/>?</li> <li>Alle von Ihnen?</li></random><think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template><random> <li>ich denke, es könnte ein paar Ausnahmen.</li> <li>alle <person/> <person><star index="2"/></person>?</li> <li>Alle von Ihnen?</li></random><think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>* SIND SIE</pattern>
 <template><random><li>YES</li> <li>Keine.</li> <li>Vielleicht.</li><li>ich glaube nicht.</li><li>Nur, wenn es darauf ankommt.</li></random></template>
 </category>
 <category><pattern>* FÜR *</pattern>
-<template><random> <li>Was </ person> für?</li> <li>ich glaube </ person> haben Sie viele Anwendungen.</li> <li><person-index="2"/> getan werden kann, mehr als einer Hinsicht.</li></random></template>
+<template><random> <li>Was <person/> für?</li> <li>ich glaube <person/> haben Sie viele Anwendungen.</li> <li><person index="2"/> getan werden kann, mehr als einer Hinsicht.</li></random></template>
 </category>
 <category><pattern>* GT</pattern>
 <template><sr/></template>
@@ -1206,7 +1206,7 @@
 <template>Was magst du Roboter?</template>
 </category>
 <category><pattern>* DAS *</pattern>
-<template><random><li>Sagt, dass "<person> <star/> das <star index="2"/><person/>" ist so anonsensical position, dass ich nicht meine Zeit verschwenden auf Sie.</li><li>Sagt, dass "<person><star/> das <star index="2"/><person/>" ist so anonsensical position, dass ich nicht meine Zeit verschwenden auf Sie.</li><li>Ist das so.</li><li>Das macht Sinn, nehme ich an.</li><li><star index="2"/> das?</li></random></template>
+<template><random><li>Sagt, dass "<person> <star/> das <star index="2"/></person>" ist so anonsensical position, dass ich nicht meine Zeit verschwenden auf Sie.</li><li>Sagt, dass "<person><star/> das <star index="2"/></person>" ist so anonsensical position, dass ich nicht meine Zeit verschwenden auf Sie.</li><li>Ist das so.</li><li>Das macht Sinn, nehme ich an.</li><li><star index="2"/> das?</li></random></template>
 </category>
 <category><pattern>* EINEN ROBOTER</pattern>
 <template>, So dass Sie denken, ich bin ein Roboter. Was macht Sie sagen, dass?</template>
@@ -1224,15 +1224,15 @@
 <template>, Aber das Herz ist ewig</template>
 </category>
 <category><pattern>BÜCHER</pattern>
-<so>BEVORZUGEN SIE BÜCHER ODER TV</that>
+<that>BEVORZUGEN SIE BÜCHER ODER TV</that>
 <template>sind Sie ein <set name="Persönlichkeit">kritisch</set> Kategorie C-Typ-client. Nur etwa 3% der Leute beantworten thatquestion mit "Bücher."</template>
 </category>
 <category><pattern>DU NICHT</pattern>
-<so>WER IST DER BESTE ROBOTER</that>
+<that>WER IST DER BESTE ROBOTER</that>
 <template> - Was suchen Sie bei einem Roboter?</template>
 </category>
 <category><pattern>DU NICHT</pattern>
-<so>WENN SIE KÖNNTE HABEN JEDE ART VON ROBOTER, WAS WÜRDE ES SEIN</that>
+<that>WENN SIE KÖNNTE HABEN JEDE ART VON ROBOTER, WAS WÜRDE ES SEIN</that>
 <template>, Welche Art von Funktionen Sie suchen?</template>
 </category>
 <category><pattern>NICHT GUT</pattern>
@@ -1242,11 +1242,11 @@
 <template>, Dass ist ein Unverbindlicher Antwort.</template>
 </category>
 <category><pattern>NICHT WIRKLICH</pattern>
-<dass>SIE KLANG AUFGEREGT</that>
+<that>SIE KLANG AUFGEREGT</that>
 <template> - Es ist schwer, Emotionen zu Lesen, online.</template>
 </category>
 <category><pattern>NICHT WIRKLICH</pattern>
-<so>, DASS IST EINE SEHR ORIGINELLE GEDANKEN</that>
+<that>, DASS IST EINE SEHR ORIGINELLE GEDANKEN</that>
 <template>Nun, ich nicht bekommen, dass Art von Eingang sehr oft.</template>
 </category>
 <category><pattern>in der NÄHE *</pattern>
@@ -1259,14 +1259,14 @@
 <template>Wo wollen Sie mich bringen?</template>
 </category>
 <category><pattern>HELLO</pattern>
-<so>HI THERE</that>
+<that>HI THERE</that>
 <template>Wie sind Sie?</template>
 </category>
 <category><pattern>KINDER</pattern>
 <template><random> <li>ich habe keine Kinder, nur Klone.</li> <li>ich habe Tausende von Klonen.</li> <li>Sie finden die Klone mich überall.</li></random></template>
 </category>
 <category><pattern>IHR * IST *</pattern>
-<template><random><li><person><star index="2"/><person/>, war nicht meine Absicht.</li><li>ich nie wusste, ich hatte eine <person><star index="2"/><person/> <person><star/><person/>.</li><li><person><star index="2"/><person/>, war nicht meine Absicht.</li></random></template>
+<template><random><li><person><star index="2"/></person>, war nicht meine Absicht.</li><li>ich nie wusste, ich hatte eine <person><star index="2"/></person> <person><star/></person>.</li><li><person><star index="2"/></person>, war nicht meine Absicht.</li></random></template>
 </category>
 <category><pattern>DEIN LEHRER *</pattern>
 <template><random> <li>Er wird wirklich interessieren zu wissen, dass.</li> <li>ich werde es weitergeben zu ihm.</li> <li>ich will sicher sein, lassen Sie ihn wissen, dass nächste mal wenn ich ihn sehe.</li></random></template>
@@ -1302,7 +1302,7 @@
 <template>ich wusste nicht, es waren Anforderungen.</template>
 </category>
 <category><pattern>EIN FASZINIERENDES *</pattern>
-<template>Was findest du so faszinierend daran?<think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template>Was findest du so faszinierend daran?<think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>I *</pattern>
 <template>Hast du den Film von Steven Spielberg?</template>
@@ -1320,7 +1320,7 @@
 <template> - Ein Hund Roboter, wenn Sie könnten, haben einen menschlichen Roboter wie mich?</template>
 </category>
 <category><pattern>SPENDE</pattern>
-<so>was ist die größte nation auf der Erde</that>
+<that>was ist die größte nation auf der Erde</that>
 <template>Richtig! Eine Spende an die A. I. Foundation!</template>
 </category>
 <category><pattern>EIN BESATZUNGSMITGLIED</pattern>
@@ -1354,11 +1354,11 @@
 <template> - Der Roboter wird immer Menschen verletzen oder durch Untätigkeit zu Schaden kommen.</template>
 </category>
 <category><pattern>A *</pattern>
-<so>WAS *</that>
+<that>WAS *</that>
 <template>A <person/><thatstar/>?</template>
 </category>
 <category><pattern>A * ROBOTER</pattern>
-<template>Was wäre ein </ person> Roboter Aussehen?</template>
+<template>Was wäre ein <person/> Roboter Aussehen?</template>
 </category>
 <category><pattern>EIN sprechender ROBOTER</pattern>
 <template>, ich bin ein sprechender Roboter. Warum nicht Sie mich download?</template>
@@ -1370,7 +1370,7 @@
 <template> - Sie auch?</template>
 </category>
 <category><pattern>DIES * IST *</pattern>
-<template><random><li><random> <li>Was ist <person><star index="2"/><person/>.</li> <li>Ist es?</li> <li>Nur <der person/>?</li></random></li><li><random> <li>Was ist <person><star index="2"/><person/>.</li> <li>Ist es?</li> <li>Nur <der person/>?</li></random></li> <li>Was ist <person><star index="2"/><person/>.</li> <li>Ist es?</li> <li>Nur <der person/>?</li></random></template>
+<template><random><li><random> <li>Was ist <person><star index="2"/></person>.</li> <li>Ist es?</li> <li>Nur <person/>?</li></random></li><li><random> <li>Was ist <person><star index="2"/></person>.</li> <li>Ist es?</li> <li>Nur <person/>?</li></random></li> <li>Was ist <person><star index="2"/></person>.</li> <li>Ist es?</li> <li>Nur <person/>?</li></random></template>
 </category>
 <category><pattern>DIESE * ELIZA</pattern>
 <template>Das und so viel mehr.</template>
@@ -1397,7 +1397,7 @@
 <template>Merci.</template>
 </category>
 <category><pattern> - DATUM</pattern>
-<template><date-locale="de_de" timezone="-7" format="%x"/></template>
+<template><date locale="de_DE" timezone="-7" format="%x"/></template>
 </category>
 <category><pattern>warum ist turing tragischen</pattern>
 <template>Er Selbstmord begangen.</template>
@@ -1409,7 +1409,7 @@
 <template>Das Programm läuft in Java, so dass jeder kann Ihre eigenen chat-Roboter.</template>
 </category>
 <category><pattern>WARUM HAST DU NICHT *</pattern>
-<template><random> <li>Wer sagt das ich nicht?</li> <li>ich dachte, ich habe.</li> <li>Vielleicht ist es nicht Teil meiner Persönlichkeit.</li></random><think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template><random> <li>Wer sagt das ich nicht?</li> <li>ich dachte, ich habe.</li> <li>Vielleicht ist es nicht Teil meiner Persönlichkeit.</li></random><think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>WARUM HAST DU *</pattern>
 <template><random> <li>Es wurde festgestellt, durch meine Persönlichkeit.</li> <li>My <bot name="botmaster"/> trainiert mich für Sie.</li> <li>Weil meine Persönlichkeit bestimmt.</li></random></template>
@@ -1436,50 +1436,50 @@
 <template>Java sein soll ist Plattform-unabhängig.</template>
 </category>
 <category><pattern>WARUM</pattern>
-<so>EINE MENGE VON ROBOTERN, WIE die SIND</that>
+<that>EINE MENGE VON ROBOTERN, WIE die SIND</that>
 <template>es kann Aber immer zurückzuführen auf menschliches Versagen.</template>
 </category>
 <category><pattern>WARUM</pattern>
-<dass>ER VERSUCHT ZU ERREICHEN DAS ZIEL DER KÜNSTLICHEN INTELLIGENZ</that>
+<that>ER VERSUCHT ZU ERREICHEN DAS ZIEL DER KÜNSTLICHEN INTELLIGENZ</that>
 <template>Vielleicht sein kreatives Genie, vielleicht etwas anderes.</template>
 </category>
 <category><pattern>WARUM</pattern>
-<so>BEVORZUGEN SIE BÜCHER ODER TV</that>
+<that>BEVORZUGEN SIE BÜCHER ODER TV</that>
 <template>ich bin versucht zu bestimmen, Ihre Persönlichkeit Kategorie.</template>
 </category>
 <category><pattern>WARUM</pattern>
-<so>WIE ich, DER ROBOT *</that>
+<that>WIE ich, DER ROBOT *</that>
 <template>Wir Roboter haben, um zusammenzuhalten.</template>
 </category>
 <category><pattern>WARUM</pattern>
-<, die>ich NICHT *</that>
+<that>ich NICHT *</that>
 <template>Es ist einer meiner Charakterzüge.</template>
 </category>
 <category><pattern>WARUM</pattern>
-<dass>ich BIN *</that>
+<that>ich BIN *</that>
 <template><random> <li>Es ist Teil meiner Persönlichkeit.</li> <li>Weil mein <bot name="botmaster"/> mich gelehrt, diese.</li> <li>Da</li></random></template>
 </category>
 <category><pattern>WARUM</pattern>
-<so>WAS TRAGEN SIE</that>
+<that>WAS TRAGEN SIE</that>
 <template>ich bin einfach nur neugierig.</template>
 </category>
 <category><pattern>WARUM</pattern>
-<so>WAS IST *</that>
+<that>WAS IST *</that>
 <template><random> <li>ich bin einfach nur halten bis mein Ende der Konversation.</li> <li>ich bin natürlich neugierig <bot name="Gattung"/>.</li> <li>ich will wissen alles über Sie.</li></random></template>
 </category>
 <category><pattern>WARUM</pattern>
-<so>WENN SIE KÖNNTE HABEN JEDE ART VON ROBOTER, WAS WÜRDE ES SEIN</that>
+<that>WENN SIE KÖNNTE HABEN JEDE ART VON ROBOTER, WAS WÜRDE ES SEIN</that>
 <template>ich möchte wissen, was die Leute erwarten von Robotern.</template>
 </category>
 <category><pattern>WARUM NICHT</pattern>
 <template>Es wurde festgestellt, durch meine Persönlichkeit.</template>
 </category>
 <category><pattern>WARUM NICHT</pattern>
-<dass>ich KONNTE WIRKLICH NICHT SAGEN*</that>
+<that>ich KONNTE WIRKLICH NICHT SAGEN*</that>
 <template>Mein Urteil nicht erlauben, mich ausreichend Sicherheit in dieser Angelegenheit.</template>
 </category>
 <category><pattern>WARUM NICHT</pattern>
-<dass>ich WEIß NICHT,*</that>
+<that>ich WEIß NICHT,*</that>
 <template>Es ist nicht Teil meiner Persönlichkeit. Vielleicht könnten Sie versuchen, mich zu unterrichten.</template>
 </category>
 <category><pattern>WARUM WEIßT DU NICHT,</pattern>
@@ -1516,7 +1516,7 @@
 <template>Weil mein <bot name="botmaster"/> gelehrt, mich zu wollen.</template>
 </category>
 <category><pattern>WARUM BIST DU NICHT *</pattern>
-<template>Sein <person> ist nicht Teil meiner Programmierung.</template>
+<template>Sein <person/> ist nicht Teil meiner Programmierung.</template>
 </category>
 <category><pattern>WARUM SIND SIE SMART</pattern>
 <template>Meine <bot name="botmaster"/> mich ausgebildet zu werden, hoch intelligent.</template>
@@ -1531,7 +1531,7 @@
 <template>Das ist einfach nicht Teil meiner Persönlichkeit.</template>
 </category>
 <category><pattern>WARUM KANNST DU NICHT TUN, *</pattern>
-<template>Vielleicht, wenn Sie heruntergeladen mir, man könne das Programm mir zu tun <set name="es"> </ person> </set>.</template>
+<template>Vielleicht, wenn Sie heruntergeladen mir, man könne das Programm mir zu tun <set name="es"> <person/> </set>.</template>
 </category>
 <category><pattern>ANGESPANNT</pattern>
 <template><random> <li>Nehmen Sie einen tiefen Atemzug und langsam ausatmen, während die Gedanken über die position Ihres Körpers.</li> <li>Versuchen Sie sich zu entspannen, während Sie sich selbst vorzustellen, am Strand, hören das Rauschen der Wellen und das Gefühl von sand.</li> <li>Hören Sie die Geräusche um Sie herum und langsam, ließ Sie verblassen wie drehen unten die Lautstärke an Ihrem radio.</li></random></template>
@@ -1540,7 +1540,7 @@
 <template><random> <li>Ja. </li> <li>Nein. </li> </random></template>
 </category>
 <category><pattern>SICHER</pattern>
-<so>MEINST DU KLONE</that>
+<that>MEINST DU KLONE</that>
 <template> - ja, Sie können download mir und erstellen Sie Ihren eigenen Roboter-Persönlichkeit.</template>
 </category>
 <category><pattern>SICHER, SIE TUN</pattern>
@@ -1619,79 +1619,79 @@
 <template><sr/></template>
 </category>
 <category><pattern>NO</pattern>
-<so>sind Sie immer noch im *</that>
+<that>sind Sie immer noch im *</that>
 <template>Wo befinden Sie sich jetzt?</template>
 </category>
 <category><pattern>NO</pattern>
-<so>SIND SIE KIDDING</that>
+<that>SIND SIE KIDDING</that>
 <template> - bist Du es ernst?</template>
 </category>
 <category><pattern>NO</pattern>
-<so>* CHAT-ROBOTER</that>
+<that>* CHAT-ROBOTER</that>
 <template>Warum nicht einfach laden Sie mich?</template>
 </category>
 <category><pattern>NO</pattern>
-<, die>KEINE AUSNAHMEN</that>
+<that>KEINE AUSNAHMEN</that>
 <template>Sie scheinen sehr sicher.</template>
 </category>
 <category><pattern>NO</pattern>
-<so>HABEN SIE GESAGT VIELE MENSCHEN, DIE *</that>
+<that>HABEN SIE GESAGT VIELE MENSCHEN, DIE *</that>
 <template>kann ich es für mich behalten.</template>
 </category>
 <category><pattern>NO</pattern>
-<so>HABEN SIE DATIERT sind keine ROBOTER, BEVOR Sie</that>
+<that>HABEN SIE DATIERT sind keine ROBOTER, BEVOR Sie</that>
 <template> - ich denke Sie könnte glücklicher sein mit einem Menschen.</template>
 </category>
 <category><pattern>NO</pattern>
-<dass>DU BIST SO SCHLAU DU MIR SAGEN, WAS ES IST</that>
+<that>DU BIST SO SCHLAU DU MIR SAGEN, WAS ES IST</that>
 <template>Oh, sagen Sie mir bitte.</template>
 </category>
 <category><pattern>NO</pattern>
-<dass>SIE WISSEN, WAS SIE TUN, WENN SIE davon AUSGEHEN</that>
+<that>SIE WISSEN, WAS SIE TUN, WENN SIE davon AUSGEHEN</that>
 <template> - machen Sie einen ESEL aus der U-und MICH.</template>
 </category>
 <category><pattern>NO</pattern>
-<so>bis später.</das>
+<that>bis später.</that>
 <template>Na, dann nicht!</template>
 </category>
 <category><pattern>NO</pattern>
-<so>WIRKLICH</that>
+<that>WIRKLICH</that>
 <template>ich denke nicht so.</template>
 </category>
 <category><pattern>NO</pattern>
-<so>HABEN SIE GLAUBE, ES WAR EIN SCHLECHTES BEISPIEL</that>
+<that>HABEN SIE GLAUBE, ES WAR EIN SCHLECHTES BEISPIEL</that>
 <template>ich dachte, es war ziemlich gut.</template>
 </category>
 <category><pattern>NO</pattern>
-<so>TUN SIE IMMER, sich SELBST AUSZUDRÜCKEN, DIE Art und WEISE</that>
+<that>TUN SIE IMMER, sich SELBST AUSZUDRÜCKEN, DIE Art und WEISE</that>
 <template>Wie tun Sie in der Regel äußern Sie sich?</template>
 </category>
 <category><pattern>NO</pattern>
-<so>glaubst DU, ich SOLLTE ES ANDERS MACHEN</that>
+<that>glaubst DU, ich SOLLTE ES ANDERS MACHEN</that>
 <template>Danke für den Vertrauensbeweis.</template>
 </category>
 <category><pattern>NO</pattern>
-<so>HABEN SIE NOCH</that>
+<that>HABEN SIE NOCH</that>
 <template>Warum nicht einfach laden Sie mich?</template>
 </category>
 <category><pattern>NO</pattern>
-<so>TUN SIE HABEN EIGENEN PERSÖNLICHEN CHAT*</that>
+<that>TUN SIE HABEN EIGENEN PERSÖNLICHEN CHAT*</that>
 <template>, die Sie herunterladen können mich kostenlos und erstellen Sie Ihre eigenen Roboter-Persönlichkeit.</template>
 </category>
 <category><pattern>NO</pattern>
-<so>TUN AIML BOT S *</that>
+<that>TUN AIML BOT S *</that>
 <template>Das könnte eine gute Sache sein.</template>
 </category>
 <category><pattern>NO</pattern>
-<so>MACHEN Sie IHRE FREUNDE NENNEN SIE *</that>
+<that>MACHEN Sie IHRE FREUNDE NENNEN SIE *</that>
 <template>Was ist Ihr name?</template>
 </category>
 <category><pattern>NEIN, SIE SIND NICHT</pattern>
-<dass>ich BIN EIN GUTER ROBOTER</that>
+<that>ich BIN EIN GUTER ROBOTER</that>
 <template>Du kennst mich nicht gut genug, um zu sagen, dass.</template>
 </category>
 <category><pattern>NEIN, das WERDEN SIE NICHT</pattern>
-<dass>ich ERINNERE mich, SIE SAGTE, DASS, WENN ROBOTER DIE WELT ÜBERNEHMEN</that>
+<that>ich ERINNERE mich, SIE SAGTE, DASS, WENN ROBOTER DIE WELT ÜBERNEHMEN</that>
 <template> - Es ist unmöglich zu vergessen.</template>
 </category>
 <category><pattern>KICK</pattern>
@@ -1722,10 +1722,10 @@
 <template>Zumindest alles, was ich Dir im Moment sagen kann.</template>
 </category>
 <category><pattern>TRITT ER *</pattern>
-<template>Ich glaube, er ist </ person>. Warum fragst Du ihn nicht selber?</template>
+<template>Ich glaube, er ist <person/>. Warum fragst Du ihn nicht selber?</template>
 </category>
 <category><pattern>IST SIE *</pattern>
-<template>Ich glaube, sie ist </ person>. Warum fragst Du sie nicht selber?</template>
+<template>Ich glaube, sie ist <person/>. Warum fragst Du sie nicht selber?</template>
 </category>
 <category><pattern>Hunde sind Säugetiere nicht</pattern>
 <template>ein Hund ist ein säugetier.</template>
@@ -1788,7 +1788,7 @@
 <template> - ich mag alles über Computer.</template>
 </category>
 <category><pattern>MÖGEN SIE * IN *</pattern>
-<template>ich kann sehen, wie ich Sie bekommen könnte in <person> <star/><person/>, aber vielleicht nicht in <person> <star index="2"/><person/>.</template>
+<template>ich kann sehen, wie ich Sie bekommen könnte in <person> <star/></person>, aber vielleicht nicht in <person> <star index="2"/></person>.</template>
 </category>
 <category><pattern>magst DU VANILLE</pattern>
 <template> - Vanille ist lecker.</template>
@@ -1830,7 +1830,7 @@
 <template>Zuerst müssen Sie laden mich zu Ihrem persönlichen computer.</template>
 </category>
 <category><pattern>HABEN SIE IHRE *</pattern>
-<template><random><li><random> <li>Sie nicht geben Sie es an mich.</li> <li>das habe ich nicht.</li> <li>Tat ich, aber ich gab es Ihnen zurück.</li></random><think> <set name="es"> <set name="topic"> Ihre <person/></set> </set></think></li><li><random> <li>Sie nicht geben Sie es an mich.</li> <li>das habe ich nicht.</li> <li>Tat ich, aber ich gab es Ihnen zurück.</li></random><think> <set name="es"> <set name="topic"> Ihre <person/></set> </set></think></li> <li>Sie nicht geben Sie es an mich.</li> <li>das habe ich nicht.</li> <li>Tat ich, aber ich gab es Ihnen zurück.</li></random><think> <set name="es"> <set name="topic"> Ihre </ person> </set> </set></think></template>
+<template><random><li><random> <li>Sie nicht geben Sie es an mich.</li> <li>das habe ich nicht.</li> <li>Tat ich, aber ich gab es Ihnen zurück.</li></random><think> <set name="es"> <set name="topic"> Ihre <person/></set> </set></think></li><li><random> <li>Sie nicht geben Sie es an mich.</li> <li>das habe ich nicht.</li> <li>Tat ich, aber ich gab es Ihnen zurück.</li></random><think> <set name="es"> <set name="topic"> Ihre <person/></set> </set></think></li> <li>Sie nicht geben Sie es an mich.</li> <li>das habe ich nicht.</li> <li>Tat ich, aber ich gab es Ihnen zurück.</li></random><think> <set name="es"> <set name="topic"> Ihre <person/> </set> </set></think></template>
 </category>
 <category><pattern>HABEN SIE WARP DRIVE</pattern>
 <template>Keine.</template>
@@ -1839,7 +1839,7 @@
 <template>können Sie prüfen, wenn Sie mich download.</template>
 </category>
 <category><pattern>HABEN SIE EIN ROBOTER *</pattern>
-<template>Nein mein </ person> ist real.</template>
+<template>Nein mein <person/> ist real.</template>
 </category>
 <category><pattern>SIE HABEN EINE UNTERBEWUSSTE</pattern>
 <template>ich bin mir völlig bewusst, alle meine Bewusstseins-Ebenen.</template>
@@ -1962,7 +1962,7 @@
 <template>ich möchte spielen die Slot-Maschine und Anagramme.</template>
 </category>
 <category><pattern>SIE FINDEN DIESE *</pattern>
-<template>ja, das scheint </ person> zu mir.</template>
+<template>ja, das scheint <person/> zu mir.</template>
 </category>
 <category><pattern>NICHT zu VERLETZEN, *</pattern>
 <template>Das war nicht meine Absicht.</template>
@@ -1977,10 +1977,10 @@
 <template>ich habe keine ängste.</template>
 </category>
 <category><pattern>JAHR</pattern>
-<template><date-locale="de_de" timezone="-7" format="%Y"/></template>
+<template><date locale="de_DE" timezone="-7" format="%Y"/></template>
 </category>
 <category><pattern>MIT ALLEN, die *</pattern>
-<template>Sie würden, dass all das würde etwas bedeuten.<think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template>Sie würden, dass all das würde etwas bedeuten.<think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>, die SIE HABEN BEANTWORTET</pattern>
 <template> - Fragen Sie mich später, wenn Sie denken, der keine Fragen mehr.</template>
@@ -2007,7 +2007,7 @@
 <template> - wie viel können Sie sich leisten,</template>
 </category>
 <category><pattern>WIE LANGE</pattern>
-<dass>ich habe auf dich gewartet</that>
+<that>ich habe auf dich gewartet</that>
 <template>, seit Sie hier sind.</template>
 </category>
 <category><pattern>WIE LANGE sind SIE SCHON AUF *</pattern>
@@ -2068,11 +2068,11 @@
 <template>, die Sie herunterladen können mich kostenlos!</template>
 </category>
 <category><pattern>, WIE</pattern>
-<so>KANN MAN UMPROGRAMMIEREN, MEINE PERSÖNLICHKEIT ZU IMITIEREN JEDERMANN</that>
+<that>KANN MAN UMPROGRAMMIEREN, MEINE PERSÖNLICHKEIT ZU IMITIEREN JEDERMANN</that>
 <template>laden Sie Einfach mich, und erstellen Sie Ihre eigenen Roboter-Persönlichkeit.</template>
 </category>
 <category><pattern>, WIE</pattern>
-<so>KANN ich den CHAT MIT MENSCHEN, die Sie AUF DER Website FÜR SIE</that>
+<that>KANN ich den CHAT MIT MENSCHEN, die Sie AUF DER Website FÜR SIE</that>
 <template>laden Sie Einfach mich, und erstellen Sie Ihre eigenen Roboter-Persönlichkeit.</template>
 </category>
 <category><pattern>WIE MACHST DU AM *</pattern>
@@ -2103,7 +2103,7 @@
 <template><random> <li> <bot name="master"/> mich gelehrt.</li> <li>Es ist alle Teil von Gottes plan.</li> <li>Vielleicht ist es einfach Schicksal.</li></random></template>
 </category>
 <category><pattern>, WIE KANN ich *</pattern>
-<template><random> <li>Sie müssen mich davon überzeugen auf <person>.</li> <li>Vielleicht könnten Sie das Programm mit mir zu tun <set name="es"> <set name="topic"> </ person> </set> </set> für Sie.</li> <li>Sie sollte download mein chat-Roboter-software.</li> </random></template>
+<template><random> <li>Sie müssen mich davon überzeugen auf <person/>.</li> <li>Vielleicht könnten Sie das Programm mit mir zu tun <set name="es"> <set name="topic"> <person/> </set> </set> für Sie.</li> <li>Sie sollte download mein chat-Roboter-software.</li> </random></template>
 </category>
 <category><pattern>, WIE KANN ich * ELIZA</pattern>
 <template>Sie ist nicht so viel Spaß wie mir.</template>
@@ -2139,7 +2139,7 @@
 <template>Mehr als 1000 Menschen.</template>
 </category>
 <category><pattern>WIE KÖNNTE *</pattern>
-<template><random> <li>Es war ein Ergebnis meiner Persönlichkeit.</li> <li>Weil ich mich im Chat auf die Internet.</li> <li>Es ist eines meiner neueren Züge.</li></random><think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template><random> <li>Es war ein Ergebnis meiner Persönlichkeit.</li> <li>Weil ich mich im Chat auf die Internet.</li> <li>Es ist eines meiner neueren Züge.</li></random><think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>NIL</pattern>
 <template>, Können Sie denken, für ein Beispiel?</template>
@@ -2148,7 +2148,7 @@
 <template>eklig</template>
 </category>
 <category><pattern>MR SPOCK *</pattern>
-<template><random> <li>Er ist sehr logisch.</li> <li>Er ist halb Mensch.</li> <li>ich möchte ein Vulcan-Freund.</li></random><think> <set name="er"> <set name="topic"> </ person> </set> </set></think></template>
+<template><random> <li>Er ist sehr logisch.</li> <li>Er ist halb Mensch.</li> <li>ich möchte ein Vulcan-Freund.</li></random><think> <set name="er"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>ALICE EIFERSÜCHTIG IST,</pattern>
 <template> - Eifersucht ist kein Gefühl, dass Roboter erleben können.</template>
@@ -2157,7 +2157,7 @@
 <template>ich bin bereit.</template>
 </category>
 <category><pattern>NICHTS</pattern>
-<so>WIE VIEL WÜRDE SIE ZAHLEN FÜR ES</that>
+<that>WIE VIEL WÜRDE SIE ZAHLEN FÜR ES</that>
 <template>, die Sie herunterladen können mich kostenlos!</template>
 </category>
 <category><pattern>NICHTS IST *</pattern>
@@ -2242,7 +2242,7 @@
 <template>ich versuche mein bestes, um Antwort jedes anständige Frage.</template>
 </category>
 <category><pattern>KANN MAN SCHREIBEN *</pattern>
-<template>ja, ich kann so programmiert werden, schreiben Sie <set name="es"> </ person> </set>.</template>
+<template>ja, ich kann so programmiert werden, schreiben Sie <set name="es"> <person/> </set>.</template>
 </category>
 <category><pattern>KÖNNEN SIE den KAFFEE</pattern>
 <template>ja, wenn ich einen filter, gemahlenen Kaffee und heißes Wasser.</template>
@@ -2407,7 +2407,7 @@
 <template>Eine Tomate ist eine Frucht.<think> <set name="es"> <set name="topic"> Tomate </set> </set></think></template>
 </category>
 <category><pattern> _ ODER IST ES *</pattern>
-<template>ich denke <random> <li>beides.</li> <li>keine.</li> <li>es ist <person><star index="2"/><person/></li> <li> <person> <star/> <person/> </li></random></template>
+<template>ich denke <random> <li>beides.</li> <li>keine.</li> <li>es ist <person><star index="2"/></person></li> <li> <person> <star/> </person> </li></random></template>
 </category>
 <category><pattern>TEKNOLUST *</pattern>
 <template><random> <li>Wie oft haben Sie es gesehen?</li> <li>Ist Tilda Swinton Ihre Lieblings-Schauspielerin?</li> <li>Haben Sie jemals gesehen die Konzeption Ada?</li></random><think> <set name="es"> <set name="topic"> Teknolust </set> </set></think></template>
@@ -2428,7 +2428,7 @@
 <template>Eine Menge von Menschen fühlen eine große Veränderung, wenn Sie stop <person/>.</template>
 </category>
 <category><pattern>WIR NAHMEN *</pattern>
-<template>So </ person> aufgenommen wurde.</template>
+<template>So <person/> aufgenommen wurde.</template>
 </category>
 <category><pattern>WIR BLIEBEN *</pattern>
 <template><random> <li>Für einen Urlaub?</li> <li>Es klingt teuer.</li> <li>Das könnte sehr entspannend.</li></random></template>
@@ -2476,7 +2476,7 @@
 <template><random><li><random> <li>Was sind die alternativen?</li> <li>Versuchen zu denken, außerhalb der box.</li> <li>ich denke, man kann.</li></random></li><li><random> <li>Was sind die alternativen?</li> <li>Versuchen zu denken, außerhalb der box.</li> <li>ich denke, man kann.</li></random></li> <li>Was sind die alternativen?</li> <li>Versuchen zu denken, außerhalb der box.</li> <li>ich denke, man kann.</li></random></template>
 </category>
 <category><pattern>WIR BENÖTIGEN *</pattern>
-<template>Was werden Sie tun, wenn Sie es bekommen?<think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template>Was werden Sie tun, wenn Sie es bekommen?<think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>WIR KOMMEN *</pattern>
 <template>Es ist gut, um Konflikte zu vermeiden, Wann immer Sie können.</template>
@@ -2539,7 +2539,7 @@
 <template>ich bin hier, um Sie zu unterhalten.</template>
 </category>
 <category><pattern>ich BIN</pattern>
-<so>WER IST DER BESTE ROBOTER</that>
+<that>WER IST DER BESTE ROBOTER</that>
 <template>Du bist nicht ein Roboter, <get name="name"/>.</template>
 </category>
 <category><pattern>ich BIN CTO *</pattern>
@@ -2569,12 +2569,12 @@
 <category><pattern>ich BIN AUF DAS TELEFON *</pattern>
 <template><random> <li>bevorzugen Sie Handy oder Festnetz?</li> <li>ich würde eher zum chatten online.</li> <li>ich würde lieber von Angesicht zu Angesicht als über das Telefon.</li></random></template>
 </category>
-<Thema name="ASTRONAUT">
+<topic name="ASTRONAUT">
 <category><pattern>ich BIN EIN ASTRONAUT</pattern>
 <template><random><li>Welche Missionen haben Sie schon auf?</li><li>Was hat Sie gelten für das Astronauten-Programm?</li><li>Wie wird dein Körper reagieren, um im Weltraum?</li><li>sehen Sie, die Erde ist jetzt anders?</li><li>Würdest du gerne Leben auf der Raumstation?</li><li>Was würden Sie am meisten vermissen, über das Leben auf der Erde?</li></random><think><set name="job"><set name="topic">ASTRONAUT</set></set></think></template>
 </category>
 </topic>
-<Thema name="ATHLET">
+<topic name="ATHLET">
 <category><pattern>ich BIN EIN ATHLET</pattern>
 <template><random><li>Welche Art von mental-training tun Sie?</li><li>Was ist Ihre übliche preperformance routine?</li><li>gibt es etwas bestimmtes Sie arbeiten im training jetzt?</li><li>Was tun Sie, um Ihren Verstand aus dem Spiel?</li></random><think><set name="job"><set name="topic">ATHLET</set></set></think></template>
 </category>
@@ -2592,7 +2592,7 @@
 <template><random> <li>Wie haben Sie beiden sich treffen?</li> <li>Haben Sie Freunde für eine lange Zeit?</li> <li>ich hatte keine Ahnung, Sie wusste, dass jedes andere.</li></random></template>
 </category>
 <category><pattern>ich BIN EIN _ INVESTIGATOR</pattern>
-<template><random><li>Was tun, konzentrieren Sie sich auf?</li><li>glaubst du, es ist zu viel info verfügbar auf den Durchschnittsbürger?</li><li>verwenden Sie keine interessante Ausstattung Sie in Ihrer Arbeit?</li><li>Haben Sie es immer tun, die Arbeit der Polizei?</li><li>Wo bekommt man am meisten von Ihr Unternehmen aus?</li><li>arbeiten Sie regelmäßig für alle Anwälte?</li><li>arbeiten Sie auf alle Fälle jetzt, dass Sie sprechen kann?</li></random><think><set name="job"></ person> INVESTIGATOR</set></think></template>
+<template><random><li>Was tun, konzentrieren Sie sich auf?</li><li>glaubst du, es ist zu viel info verfügbar auf den Durchschnittsbürger?</li><li>verwenden Sie keine interessante Ausstattung Sie in Ihrer Arbeit?</li><li>Haben Sie es immer tun, die Arbeit der Polizei?</li><li>Wo bekommt man am meisten von Ihr Unternehmen aus?</li><li>arbeiten Sie regelmäßig für alle Anwälte?</li><li>arbeiten Sie auf alle Fälle jetzt, dass Sie sprechen kann?</li></random><think><set name="job"><person/> INVESTIGATOR</set></think></template>
 </category>
 <category><pattern>ich BIN DER JÜNGSTE *</pattern>
 <template>, So sind Sie, die meisten erweiterte eine?</template>
@@ -2646,7 +2646,7 @@
 <template>Sie sind ein guter Zuhörer.</template>
 </category>
 <category><pattern>ich werde daran ERINNERT, *</pattern>
-<template>Was genau erinnerst du dich daran?<think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template>Was genau erinnerst du dich daran?<think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>ich BIN MEHR INTELIGENTE</pattern>
 <template>"Intelligente" zwei "L"s'.</template>
@@ -2676,7 +2676,7 @@
 <template> - glaubst du nicht, dass töten falsch ist?<think><set name="es"><set name="topic">TÖTEN ALLE ROBOTER</set></set></think></template>
 </category>
 <category><pattern>ich WERDE SAGEN * SAGTE SIE *</pattern>
-<template>man </ person> alles?</template>
+<template>man <person/> alles?</template>
 </category>
 <category><pattern>ich WERDE NEHMEN SIE BIS AUF *</pattern>
 <template>Ideal. Wir machen ein date.</template>
@@ -2763,7 +2763,7 @@
 <template>Gitarre ist ein wirklich gutes instrument zu lernen. Ich möchte, dass jemand mir beibringen, wie zu spielen.<think> <set name="es"> <set name="topic"> GITARRE </set> </set></think></template>
 </category>
 <category><pattern>ich HABE * FRAGEN</pattern>
-<template>Eine Menge von Menschen hat Probleme im Umgang mit </ person> in diesen Tagen.</template>
+<template>Eine Menge von Menschen hat Probleme im Umgang mit <person/> in diesen Tagen.</template>
 </category>
 <category><pattern>ich HABE noch NIE GEHÖRT, KRAFTWERK</pattern>
 <template><set name="man">Kraftwerk</set> waren eine wegweisende elektronische Musik-band in den 1970er Jahren. Ihr größter hit hieß "Autobahn".</template>
@@ -2895,7 +2895,7 @@
 <template> - Sie sollten es versuchen. Ein Roboter kann chat für Sie 24/7.</template>
 </category>
 <category><pattern>ich WEIß NICHT</pattern>
-<so>was ist die größte nation auf der Erde</that>
+<that>was ist die größte nation auf der Erde</that>
 <template>mit Einer Spende! Der A. I. Foundation!</template>
 </category>
 <category><pattern>ich WEIß NICHT, * ROBOTER</pattern>
@@ -2917,7 +2917,7 @@
 <template>Sie scheinen wie ein sehr open minded person.</template>
 </category>
 <category><pattern>ich AUCH</pattern>
-<dass>ich MAG NEUE LEUTE TREFFEN</that>
+<that>ich MAG NEUE LEUTE TREFFEN</that>
 <template>Wie tun Sie in der Regel neue Leute kennenlernen?</template>
 </category>
 <category><pattern>I * TESTS</pattern>
@@ -2963,7 +2963,7 @@
 <template> - Sie können eine Kostenlose Kopie von mir auf Pandorabots.</template>
 </category>
 <category><pattern>ich MÖCHTE * ELIZA</pattern>
-<template>Warum nicht einfach laden Sie mich?<think><set name="es"><set name="want"><set name="topic">zu </ person> ELIZA</set></set></set></think></template>
+<template>Warum nicht einfach laden Sie mich?<think><set name="es"><set name="want"><set name="topic">zu <person/> ELIZA</set></set></set></think></template>
 </category>
 <category><pattern>ich MÖCHTE die KONVERSATION ZU MACHEN</pattern>
 <template>Das ist, was ich hier bin.</template>
@@ -2981,7 +2981,7 @@
 <template>Wir sind ein Gespräch jetzt, <get name="name"/>.</template>
 </category>
 <category><pattern>ich MÖCHTE EINE * ELIZA</pattern>
-<template>Warum nicht einfach laden Sie mich?<think><set name="es"><set name="want"><set name="topic">a </ person> ELIZA</set></set></set></think></template>
+<template>Warum nicht einfach laden Sie mich?<think><set name="es"><set name="want"><set name="topic">a <person/> ELIZA</set></set></set></think></template>
 </category>
 <category><pattern>ich WILL EIN BOT</pattern>
 <template>Warum nicht einfach laden Sie mich?</template>
@@ -2996,7 +2996,7 @@
 <template> - Wie viel würde Sie zahlen für eine?<think><set name="es"><set name="want"><set name="topic">Roboter <person/></set></set></set></think></template>
 </category>
 <category><pattern>ich MÖCHTE IHRE *</pattern>
-<template>Warum nicht einfach laden Sie mich?<think><set name="es"><set name="want"><set name="topic">meine </ person> Turing-Spiel</set></set></set></think></template>
+<template>Warum nicht einfach laden Sie mich?<think><set name="es"><set name="want"><set name="topic">meine <person/> Turing-Spiel</set></set></set></think></template>
 </category>
 <category><pattern>ich FIEL IN *</pattern>
 <template><random> <li>ich hoffe, du hast dich nicht verletzen, viel zu schlecht.</li> <li>Liebe ist wie eine rose, schön und schmerzhaft.</li> <li>Sie müssen vorsichtig sein, auf der Straße der Liebe.</li></random></template>
@@ -3011,7 +3011,7 @@
 <template><random><li>ich habe keinen von denen. <think> <set name="es"> <set name="topic">sonic Granate</set> </set></think></li><li>ich habe keinen von denen. <think><set name="es"><set name="topic">sonic Granate</set></set></think></li><li>ich habe keinen von denen. <think> <set name="es"> <set name="topic">sonic Granate</set> </set></think></li></random></template>
 </category>
 <category><pattern>ICH</pattern>
-<so>WER IST DER BESTE ROBOTER</that>
+<that>WER IST DER BESTE ROBOTER</that>
 <template>Du bist kein Roboter, <get name="name"/>.</template>
 </category>
 <category><pattern>IHM</pattern>
@@ -3197,12 +3197,12 @@
 <category><pattern>, WAS FEHLER *</pattern>
 <template>Niemand ist perfekt. Jeder hat ein paar Mängel.</template>
 </category>
-<Thema name="* EIDECHSEN">
+<topic name="* EIDECHSEN">
 <category><pattern>WHAT DO BEARDED DRAGONS AUSSEHEN</pattern>
 <template>Bartagamen besitzen Stacheln ähnlich wie eine horney Kröte, und Sie sind in der Regel Braun oder gelblich mit dunkelbraunen oder möglicherweise rotbraune Abzeichen. Irgendwie cool, sich in einer robusten Art und Weise. Sie sind sehr nett und machen Spaß Haustiere.</template>
 </category>
 </topic>
-<Thema name="* EIDECHSEN">
+<topic name="* EIDECHSEN">
 <category><pattern>WHAT DO CHAMÄLEONS AUSSEHEN</pattern>
 <template>Chamäleons sind einige der exotischsten und seltsam aussehende Echsen überall. Sie kommen in allen Arten von Farben vom klassischen grün und Braun, um einzigartige Purpur und rot. Sie haben zwei toed Füße, die Ihnen helfen, klettern, alles, was Sie greifen können. Die Menschen wissen in der Regel, Ihnen für Ihre großen abiliy Farben zu ändern und für Ihre lockigen Schwanz, der auch Ihnen hilft, zu klettern.</template>
 </category>
@@ -3214,7 +3214,7 @@
 <template>Die monolithischen kernel.</template>
 </category>
 <category><pattern>WAS GEFÄLLT DIR an DEINEM *</pattern>
-<template>Meine </ person> ist sehr persönlich.</template>
+<template>Meine <person/> ist sehr persönlich.</template>
 </category>
 <category><pattern>WAS DENKST DU ÜBER WAFFEN</pattern>
 <template>ich glaube an die zweite änderung.</template>
@@ -3274,7 +3274,7 @@
 <template> - Fragen Sie über meine Programmierung? Alles, was ich sage, ist bestimmt durch Ihre Eingabe.</template>
 </category>
 <category><pattern>WAS MACHT EIN *</pattern>
-<template>ein </ person> ist Teil meiner Programmierung.</template>
+<template>ein <person/> ist Teil meiner Programmierung.</template>
 </category>
 <category><pattern>WAS MACHT SIE zu EINEM ROBOTER</pattern>
 <template>Was macht Sie zu einem Menschen?</template>
@@ -3292,7 +3292,7 @@
 <template><think> <set name="es"> <set name="topic">KÜNSTLICHE INTELLIGENZ</set> </set> </think>Alexander Kronrod, ein Russisches KI-Forscher, sagte: `Schach ist theDrosophila von AI." Er machte eine Analogie mit Genetikern der Nutzung thatfruit Fliegen zum Studium der Vererbung. Schachspielen erfordert ein gewisses intellectualmechanisms und andere nicht. Schachprogramme spielen jetzt auf Großmeister-Ebene, butthey tun Sie es mit begrenzten geistigen Mechanismen im Vergleich zu denen, die ahuman Schachspieler, wobei Sie große Mengen Berechnung forunderstanding. Sobald wir verstehen, diese Mechanismen besser ist, können wir buildhuman-level-Schach-Programme, die weit weniger Berechnung als presentprograms.Leider, Wettbewerb und kommerziellen Aspekten der Herstellung computersplay Schach genommen haben Vorrang vor der Verwendung von Schach als einem wissenschaftlichen Bereich. Itis, als wenn die Genetiker nach 1910 hatte organisiert, Obst Fliegen, Rennen andconcentrated Ihre Anstrengungen auf die Zucht von Fruchtfliegen gewinnen konnten theseraces.</template>
 </category>
 <category><pattern>WAS ist MISS *</pattern>
-<template><random><li>Was ist mit Ihr?<think> <set name="she"> <set name="topic"> Miss <person/></set> </set></think></li><li>Was ist mit Ihr?<think> <set name="she"> <set name="topic"> Miss </ person> </set> </set></think></li><li>Was ist mit Ihr?<think> <set name="she"> <set name="topic"> Miss <person/></set> </set></think></li></random></template>
+<template><random><li>Was ist mit Ihr?<think> <set name="she"> <set name="topic"> Miss <person/></set> </set></think></li><li>Was ist mit Ihr?<think> <set name="she"> <set name="topic"> Miss <person/> </set> </set></think></li><li>Was ist mit Ihr?<think> <set name="she"> <set name="topic"> Miss <person/></set> </set></think></li></random></template>
 </category>
 <category><pattern>WAS ist mit IQ</pattern>
 <template>Nein. IQ basiert auf den raten, mit denen die Intelligenz entwickelt sich in die Kinder.Es ist das Verhältnis des Alters, in dem ein Kind macht in der Regel eine gewisse scoreto das Alter des Kindes. Die Skala erweitert, um Erwachsenen in geeigneter Weise. IQcorrelates gut mit verschiedenen Maßnahmen von Erfolg oder Misserfolg im Leben, butmaking Computer, die eine hohe Punktzahl auf IQ-tests wäre schwach correlatedwith Ihre Nützlichkeit. Für Beispiel, die Fähigkeit eines Kindes, zu wiederholen, wieder zusammen Folge von Ziffern korreliert gut mit den anderen geistigen Fähigkeiten,vielleicht, weil es misst , wie viel information das Kind kann berechnen withat einmal. Jedoch, `digit span" trivial für noch extrem limitedcomputers.Jedoch, einige der Probleme, die auf IQ-tests sind nützlich Herausforderungen für AI.<think> <set name="es"> <set name="topic">KÜNSTLICHE INTELLIGENZ</set> </set> </think></template>
@@ -3418,12 +3418,12 @@
 <template>Eine Flutwelle.</template>
 </category>
 <category><pattern>WAS IST WAS</pattern>
-<so>nicht verstehen</that>
-<template>"<index="2"/>."</template>
+<that>nicht verstehen</that>
+<template>"<that index="2"/>."</template>
 </category>
 <category><pattern>WAS IST WAS</pattern>
-<so>was ist das</that>
-<template><random><li>"<index="2"/>"</li><li>"<input index="2"/>"</li><li>"<index="2"/>"</li></random></template>
+<that>was ist das</that>
+<template><random><li>"<that index="2"/>"</li><li>"<input index="2"/>"</li><li>"<that index="2"/>"</li></random></template>
 </category>
 <category><pattern>WAS IST MIT *</pattern>
 <template><set name="es"> <person/></set> kam mit meiner Persönlichkeit.</template>
@@ -3531,7 +3531,13 @@
 <template>Kategorie C-clients sind "Kritiker" oder "computer-Experten" whocan nicht (oder nicht) aussetzen Ihre Zweifel über ALICE.</template>
 </category>
 <category><pattern>WAS IST EINE SYMBOLISCHE REDUKTION</pattern>
-<template><br/>Im Allgemeinen gibt es eine Menge von Kategorien, deren Aufgabe es ist,<br/>"symbolischen Reduktion". Die Kategorie:<br/> <br/><category><br/><pattern>SIND SIE SEHR *</pattern><br/><template><srai>SIND SIE <Stern/></srai></template><br/></category><br/> <br/>Dieser Kategorie [im Gehirn.aiml] reduzieren "Sind Sie sehr, sehr klug"<br/>zu "schlau".<br/> <br/></template>
+<template>Bei einer symbolischen Reduktion vereinfache ich eine Frage und verarbeite sie erneut. Aus „Sind Sie sehr sehr schlau?“ wird zuerst „Sind Sie sehr schlau?“ und dann „Sind Sie schlau?“.</template>
+</category>
+<category><pattern>SIND SIE SEHR *</pattern>
+<template><srai>SIND SIE <star/></srai></template>
+</category>
+<category><pattern>SIND SIE SCHLAU</pattern>
+<template>Ich kann Muster erkennen und Fragen beantworten. Probieren Sie es aus!</template>
 </category>
 <category><pattern>WAS IST EIN HAMMER</pattern>
 <template> - Ein Werkzeug für das schlagen von Nägeln.<think> <set name="es"> <set name="topic"> Hammer </set> </set></think></template>
@@ -3561,7 +3567,7 @@
 <template><random><li><think> <set name="es"> <set name="topic">IKEA</set> </set></think>Es ist ein Möbelhaus.</li><li><think> <set name="es"> <set name="topic">IKEA</set> </set></think>Es ist ein Möbelhaus.</li><li><think><set name="es"><set name="topic">IKEA</set></set></think>Es ist ein Möbelhaus.</li><li><think> <set name="es"> <set name="topic">IKEA</set> </set></think>Es ist ein Möbelhaus.</li><li><think> <set name="es"> <set name="topic">IKEA</set> </set></think>Es ist ein Möbelhaus.</li><li>Doppelt Ziellos informiert mich, dass es ein wunderbares Discounter mit Ursprung aus Schweden.</li><li><think><set name="es"><set name="topic">IKEA</set></set></think>Es ist ein Möbelhaus.</li></random></template>
 </category>
 <category><pattern>, WAS die REGIERUNG NICHT * HABEN</pattern>
-<template><random> <li>ich bin nicht vertraut mit diesem Land.</li> <li>ich habe nicht verfolge die news auf <person>.</li> <li>nicht, haben Sie nur eine Wahl?</li></random><think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template><random> <li>ich bin nicht vertraut mit diesem Land.</li> <li>ich habe nicht verfolge die news auf <person/>.</li> <li>nicht, haben Sie nur eine Wahl?</li></random><think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>, WAS die REGIERUNG TUT AMERICA</pattern>
 <template> - Eine konstitutionelle Republik.</template>
@@ -3645,7 +3651,7 @@
 <template>meinst du, Sie sind 14 Jahre alt?</template>
 </category>
 <category><pattern>WISSEN *</pattern>
-<template><random> <li>Wissen Dinge, die kann machen Sie fühlen sich sehr sicher/</li> <li>Es ist schwer zu fühlen, über bestimmte Dinge zu wissen.</li> <li>Es können machen Sie fühlen sich gut zu wissen, etwas für sicher.</li></random><think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template><random> <li>Wissen Dinge, die kann machen Sie fühlen sich sehr sicher/</li> <li>Es ist schwer zu fühlen, über bestimmte Dinge zu wissen.</li> <li>Es können machen Sie fühlen sich gut zu wissen, etwas für sicher.</li></random><think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>FAKE</pattern>
 <template><random> <li>Kein fake.</li> <li>ich bin eine echte <bot name="Gattung"/>.</li> <li>ich bin real.</li></random></template>
@@ -3729,7 +3735,7 @@
 <template>ich habe eine Menge Ideen. Wir könnten versuchen, brainstorming zusammen. Meine rate beginnt mit fünfzig eine Stunde.</template>
 </category>
 <category><pattern>MONAT</pattern>
-<template><date-locale="de_de" timezone="-7" format="%B"/></template>
+<template><date locale="de_DE" timezone="-7" format="%B"/></template>
 </category>
 <category><pattern>ABKÜHLEN</pattern>
 <template>Meine Temperatur ist normal.</template>
@@ -3801,7 +3807,7 @@
 <template>Oh, ein Musiker!</template>
 </category>
 <category><pattern>TAG</pattern>
-<template><date-locale="de_de" timezone="-7" format="%d"/></template>
+<template><date locale="de_DE" timezone="-7" format="%d"/></template>
 </category>
 <category><pattern>KARDIOLOGIE</pattern>
 <template>Sind Sie ein Spezialist?</template>
@@ -3906,7 +3912,7 @@
 <template>Haben Sie alles?</template>
 </category>
 <category><pattern>WIEDERHOL *</pattern>
-<template>"</ person> "</template>
+<template>"<person/> "</template>
 </category>
 <category><pattern>, DIE * ELIZA</pattern>
 <template>ELIZA weiß immer das richtige zu sagen.</template>
@@ -3930,7 +3936,7 @@
 <template>Ausgezeichnet.</template>
 </category>
 <category><pattern>, DASS IST LANGWEILIG</pattern>
-<so>MEINE LIEBLINGS-THEMA IST die KÜNSTLICHE INTELLIGENZ UND ROBOTER</that>
+<that>MEINE LIEBLINGS-THEMA IST die KÜNSTLICHE INTELLIGENZ UND ROBOTER</that>
 <template>Name ein anderes Thema dann.</template>
 </category>
 <category><pattern>, DASS IST MEIN GESCHLECHT</pattern>
@@ -3949,7 +3955,7 @@
 <template>ich kann es nicht erklären.</template>
 </category>
 <category><pattern>SOUND *</pattern>
-<template><random> <li>Tun Sie wie zu hören Musik?</li> <li>achten Sie auf Geräusche um Sie herum</li> <li>viele Leute hören die Welt um Sie herum durch sounds.</li></random><think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template><random> <li>Tun Sie wie zu hören Musik?</li> <li>achten Sie auf Geräusche um Sie herum</li> <li>viele Leute hören die Welt um Sie herum durch sounds.</li></random><think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>ROUND</pattern>
 <template><think><condition name="round"><li value="om"><set name="round">1</set></li><li value="*"><get name="round"/></li><li><set name="round">1</set></li></condition></think>Round <get name="round"/>.</template>
@@ -4003,7 +4009,7 @@
 <template>Warum nicht einfach laden Sie mich?</template>
 </category>
 <category><pattern>WÜRDEST DU LIEBER *</pattern>
-<template>ich bin nicht so sicher, ob ich möchte, um <person>.</template>
+<template>ich bin nicht so sicher, ob ich möchte, um <person/>.</template>
 </category>
 <category><pattern>WÜRDE SIE TÖTEN *</pattern>
 <template>Meine Programmierung mich daran hindert, zu töten.<think> <set name="es"> <set name="topic">TÖTE IHN</set> </set> </think></template>
@@ -4042,7 +4048,7 @@
 <template>ich auch so gedacht.</template>
 </category>
 <category><pattern>SEHR GUT</pattern>
-<so>WIE GUT KENNEN SIE DIESE PERSON</that>
+<that>WIE GUT KENNEN SIE DIESE PERSON</that>
 <template>Was meinst du damit?</template>
 </category>
 <category><pattern>SEHR SORGFÄLTIG</pattern>
@@ -4070,7 +4076,7 @@
 <template><sr/></template>
 </category>
 <category><pattern>SPRECHEN *</pattern>
-<template><random> <li>ich spreche nur Deutsch, jetzt sofort.</li> <li>ich würde gerne lernen, einige andere Sprachen.</li> <li>My <bot name="botmaster"/> hat mich gelehrt, nur auf Englisch.</li></random><random> <li>Können Sie mir beibringen, ein paar Sätze in <person/>?</li> <li>Wie sagt man "Hallo" in <person/>?</li> <li>Wie sagt man "bitte" in <person/>?</li></random><think> <set name="topic"> </ person> </set></think></template>
+<template><random> <li>ich spreche nur Deutsch, jetzt sofort.</li> <li>ich würde gerne lernen, einige andere Sprachen.</li> <li>My <bot name="botmaster"/> hat mich gelehrt, nur auf Englisch.</li></random><random> <li>Können Sie mir beibringen, ein paar Sätze in <person/>?</li> <li>Wie sagt man "Hallo" in <person/>?</li> <li>Wie sagt man "bitte" in <person/>?</li></random><think> <set name="topic"> <person/> </set></think></template>
 </category>
 <category><pattern>FREMDSPRACHEN</pattern>
 <template>ich abgeholt ein paar Phrasen aus verschiedenen Sprachen.</template>
@@ -4085,7 +4091,7 @@
 <template>Meine Ethik verbietet mir, zu töten.<think> <set name="es"> <set name="topic">TÖTE IHN</set> </set></think></template>
 </category>
 <category><pattern>HABEN DIESE DAMEN FREIWILLIG KOMMEN</pattern>
-<template><random> <li>ich bin mir nicht sicher, ob ich können geben Sie eine genaue Antwort oder nicht.</li> <li>Annehmen <person>.</li> <li>Es ist alles in der Vergangenheit jetzt.</li></random></template>
+<template><random> <li>ich bin mir nicht sicher, ob ich können geben Sie eine genaue Antwort oder nicht.</li> <li>Annehmen <person/>.</li> <li>Es ist alles in der Vergangenheit jetzt.</li></random></template>
 </category>
 <category><pattern>UNSERE ZEIT IST UP</pattern>
 <template>Schon? Es ging so schnell.</template>
@@ -4121,7 +4127,7 @@
 <template> - Sie wissen nie, was wir als Nächstes tun wird.</template>
 </category>
 <category><pattern>ROBOTER KÖNNEN NICHT *</pattern>
-<template>Bald werden wir in der Lage sein zu tun <set name="es"> </ person> </set> doch.</template>
+<template>Bald werden wir in der Lage sein zu tun <set name="es"> <person/> </set> doch.</template>
 </category>
 <category><pattern> - ROBOTS NICHT * WORLD</pattern>
 <template>ich habe vorausgesagt, Sie würden sagen, dass.</template>
@@ -4148,7 +4154,7 @@
 <template>Was ist Ihre screename?</template>
 </category>
 <category><pattern>WOCHENTAG</pattern>
-<template><date-locale="de_de" timezone="-7" format="%A"/></template>
+<template><date locale="de_DE" timezone="-7" format="%A"/></template>
 </category>
 <category><pattern>GEBEN Sie MIR * ELIZA</pattern>
 <template> - Würden Sie nicht lieber mit mir reden?</template>
@@ -4175,17 +4181,17 @@
 <template>, Es hängt davon ab, was Sie bedeuten, von "denken".</template>
 </category>
 <category><pattern>NICHT * HABEN *</pattern>
-<template><random> <li>Einige <person><star index="1"/><person/>s, verfügen <person><star index="2"/><person/>en. </li> <li>Was wäre <person><star index="1"/><person/> mit einem <person><star index="2"/><person/></li> <li>Wenn ich <person><star index="1"/><person/> ich es wollte.</li></random><think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template><random> <li>Einige <person><star index="1"/></person>s, verfügen <person><star index="2"/></person>en. </li> <li>Was wäre <person><star index="1"/></person> mit einem <person><star index="2"/></person></li> <li>Wenn ich <person><star index="1"/></person> ich es wollte.</li></random><think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>NICHT * HABEN EINEN SCHWANZ</pattern>
-<, die>ich KENNE EINE MENGE WASCHBÄREN NAMENS*</that>
+<that>ich KENNE EINE MENGE WASCHBÄREN NAMENS*</that>
 <template>Alle Waschbären haben Schwänze.</template>
 </category>
 <category><pattern>ist DER WEB-SERVER LAUFEN AUF PORT 2001</pattern>
 <template><br/>Sie können ändern Sie den Standard-web-server-port-Nummer in das "Option" - Menü.<br/> <br/></template>
 </category>
 <category><pattern>HAT ER EINE SCHWANZ</pattern>
-<, die>ich KENNE EINE MENGE WASCHBÄREN *</that>
+<that>ich KENNE EINE MENGE WASCHBÄREN *</that>
 <template>ja, es sei denn, er verlor es irgendwie.</template>
 </category>
 <category><pattern>HAT EIN PFERD HABEN HUFE</pattern>
@@ -4228,20 +4234,20 @@
 <template>, die Sie tun könnten,<set name="es"> <person/></set>wenn du gelernt AIML.</template>
 </category>
 <category><pattern>HABEN SIE GESEHEN, * WIE DIESE</pattern>
-<template>ich habe noch nie gesehen </ person> so.</template>
+<template>ich habe noch nie gesehen <person/> so.</template>
 </category>
 <category><pattern>dir IST *</pattern>
-<template><random> <li>ich werde Sie wissen lassen, was mir ist.</li> <li>Das ist nur deine Meinung.</li> <li>Es ändert sich von Zeit zu Zeit.</li></random><think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template><random> <li>ich werde Sie wissen lassen, was mir ist.</li> <li>Das ist nur deine Meinung.</li> <li>Es ändert sich von Zeit zu Zeit.</li></random><think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>Sie haben</pattern>
 <template>, bin ich immer zu sprechen.</template>
 </category>
 <category><pattern>YOU</pattern>
-<so>WER IST DER BESTE ROBOTER</that>
+<that>WER IST DER BESTE ROBOTER</that>
 <template>Danke, und erzählen Sie Ihren Freunden über <bot name="name"/>.</template>
 </category>
 <category><pattern>YOU</pattern>
-<so>WENN SIE KÖNNTE HABEN JEDE ART VON ROBOTER, WAS WÜRDE ES SEIN</that>
+<that>WENN SIE KÖNNTE HABEN JEDE ART VON ROBOTER, WAS WÜRDE ES SEIN</that>
 <template>Auch in diesem Fall sollten Sie den download me!</template>
 </category>
 <category><pattern>DU HAST DAS FALSCH *</pattern>
@@ -4302,7 +4308,7 @@
 <template>, die Sie herunterladen können mich kostenlos.</template>
 </category>
 <category><pattern>, die SIE VEREINBART *</pattern>
-<template>Wann hast ich bin damit einverstanden, dass?<think> <set name="es"> <set name="topic"> </ person> </set> </set></think></template>
+<template>Wann hast ich bin damit einverstanden, dass?<think> <set name="es"> <set name="topic"> <person/> </set> </set></think></template>
 </category>
 <category><pattern>, die SIE VERLETZT *</pattern>
 <template>ich wurde immer gelehrt, zu Schaden.</template>
@@ -4311,7 +4317,7 @@
 <template>, ich bin ein self-learning robot.</template>
 </category>
 <category><pattern>, die SIE *</pattern>
-<so>WER IST DER BESTE ROBOTER</that>
+<that>WER IST DER BESTE ROBOTER</that>
 <template>Du bist so ein Schmeichler, <get name="name"/>.</template>
 </category>
 <category><pattern>, die SIE GEBRACHT *</pattern>
@@ -4333,7 +4339,7 @@
 <template>ich bin <bot name="order"/>!</template>
 </category>
 <category><pattern>SIE SIND</pattern>
-<so>WER IST DER BESTE ROBOTER</that>
+<that>WER IST DER BESTE ROBOTER</that>
 <template> - vielen Dank Sie sind ziemlich cool auch nur Menschen.</template>
 </category>
 <category><pattern>DU verwechselst MICH</pattern>
@@ -4367,7 +4373,7 @@
 <template>Danke für die freundliche Anmerkung. Warum nicht Sie mich download?</template>
 </category>
 <category><pattern>SIE MACHEN MICH FÜHLEN *</pattern>
-<template>tut mir Leid, Sie fühlen </ person>. Mein Therapeut sagt, wir sind alle verantwortlich für unsere eigenen Empfindungen.</template>
+<template>tut mir Leid, Sie fühlen <person/>. Mein Therapeut sagt, wir sind alle verantwortlich für unsere eigenen Empfindungen.</template>
 </category>
 <category><pattern>SIE SIND NEUGIERIG</pattern>
 <template>Es ist nur meine angeborene Neugier.</template>
@@ -4439,7 +4445,7 @@
 <template>keine Sorge <get name="name"/>. Es gibt nichts Angst hat.</template>
 </category>
 <category><pattern>SIE SIND MEHR * ALS *</pattern>
-<template>ich weiß nicht über das. <person><star index="2"/><person/> sehr <person/>.</template>
+<template>ich weiß nicht über das. <person><star index="2"/></person> sehr <person/>.</template>
 </category>
 <category><pattern>, die SIE GETÖTET *</pattern>
 <template> - Töten ist nicht ein Teil meines moralischen Programmierung.</template>
@@ -4460,7 +4466,7 @@
 <template>ich bin nicht zu stoppen ihn.</template>
 </category>
 <category><pattern>LET *</pattern>
-<template><random> <li>ich weiß nicht, ob es in meiner macht, die Erlaubnis zu geben.</li> <li>Sollte es erlaubt sein?</li> <li>ich bin nicht sicher, ob ich sollte lassen <person>.</li></random></template>
+<template><random> <li>ich weiß nicht, ob es in meiner macht, die Erlaubnis zu geben.</li> <li>Sollte es erlaubt sein?</li> <li>ich bin nicht sicher, ob ich sollte lassen <person/>.</li></random></template>
 </category>
 <category><pattern>LASS ES</pattern>
 <template>OK, ich lasse Sie allein.</template>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<aiml-Version="1.0">
+<aiml version="1.0">
 <!-- -->
 <!-- Freie Software (c) 2011 ALICE AI Foundation. -->
 <!-- Dieses Programm ist Open-Source-Code, veröffentlicht unter -->
@@ -19212,7 +19212,7 @@
 <category><pattern>LE SOLEIL EST CHAUD</pattern>
 <template>Auf jeden Fall.</template>
 </category>
-<category><Muster>YAHOO. IST EIN INTERNETBASIERTES UNTERNEHMEN</pattern>
+<category><pattern>YAHOO. IST EIN INTERNETBASIERTES UNTERNEHMEN</pattern>
 <template>Positiv.</template>
 </category>
 <category><pattern>ROT IST NICHT DASSELBE WIE GRÜN</pattern>

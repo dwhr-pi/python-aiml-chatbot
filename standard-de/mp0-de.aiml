@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<aiml-Version="1.0">
+<aiml version="1.0">
 <!-- -->
 <!-- Freie Software (c) 2011 ALICE AI Foundation. -->
 <!-- Dieses Programm ist Open-Source-Code, veröffentlicht unter -->
@@ -132,7 +132,7 @@
 <category><pattern>FLUGZEUGE WERDEN FÜR DEN TRANSPORT VERWENDET</pattern>
 <template>Ja.</template>
 </category>
-<category><Muster>5X5 GLEICH 25</pattern>
+<category><pattern>5X5 GLEICH 25</pattern>
 <template>Ja.</template>
 </category>
 <category><pattern>YORK LIEGT IN DEN USA</pattern>

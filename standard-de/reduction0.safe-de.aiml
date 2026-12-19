@@ -232,7 +232,7 @@
 <template><srai> <star /> oder <star index="2" /></srai></template>
 </category>
 <category><pattern>WAS IST BESSER * ODER *</pattern>
-<template><srai> <star /> oder < - star-index="1" /></srai></template>
+<template><srai> <star /> oder <star index="1" /></srai></template>
 </category>
 <category><pattern>DIE STADT, in der ich LEBEN *</pattern>
 <template><srai> ich Lebe in <star /></srai></template>
@@ -241,7 +241,7 @@
 <template><srai> <star /> <star index="2" /></srai></template>
 </category>
 <category><pattern>_ BI M *</pattern>
-<template><srai> <star index="1" /> M <Stern-index="2" /></srai>.<srai> ich BIN BI</srai></template>
+<template><srai> <star index="1" /> M <star index="2" /></srai>.<srai> ich BIN BI</srai></template>
 </category>
 <category><pattern>_ ERSTAUNLICHEN *</pattern>
 <template><srai> <star /> <star index="2" /></srai></template>
@@ -1267,7 +1267,7 @@
 <template><srai> <star /> beeinflusst</srai></template>
 </category>
 <category><pattern>_ beeinflußten *</pattern>
-<template><srai> <star /> beeinflusst <von star index="2" /></srai></template>
+<template><srai> <star /> beeinflusst <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE DESTROIED</pattern>
 <template><srai> <star /> destroied</srai></template>
@@ -2689,7 +2689,7 @@
 <template><srai> <star /> trat</srai></template>
 </category>
 <category><pattern>_ eingetreten war *</pattern>
-<template><srai> <star / > <hereingekommen star index="2" /></srai></template>
+<template><srai> <star /> <star index="2" /></srai></template>
 </category>
 <category><pattern>_ GEENDET HATTE,</pattern>
 <template><srai> <star /> ended</srai></template>
@@ -3109,7 +3109,7 @@
 <template><srai> <star /> sagte</srai></template>
 </category>
 <category><pattern>_ GESAGT HATTE *</pattern>
-<template><srai> <star /> sagte <der star index="2" /></srai></template>
+<template><srai> <star /> sagte <star index="2" /></srai></template>
 </category>
 <category><pattern>_ GENANNT HATTE,</pattern>
 <template><srai> <star /> Namen</srai></template>
@@ -3259,7 +3259,7 @@
 <template><srai> <star /> mit der Bezeichnung</srai></template>
 </category>
 <category><pattern>_ BESCHRIFTET HATTE *</pattern>
-<template><srai> <star /> mit <Sterne-index="2" /></srai></template>
+<template><srai> <star /> mit <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HATTE VERSCHRAUBT</pattern>
 <template><srai> <star /> verschraubt</srai></template>
@@ -5497,7 +5497,7 @@
 <template><srai> <star /> wird entstaubt</srai></template>
 </category>
 <category><pattern>_ BEKOMMEN HATTE VERZWEIGTEN</pattern>
-<template><srai> <star / > - Verzweigung</srai></template>
+<template><srai> <star /> - Verzweigung</srai></template>
 </category>
 <category><pattern>_ BEKOMMEN HATTE, HÖRTE</pattern>
 <template><srai> <star /> hören</srai></template>
@@ -7075,7 +7075,7 @@
 <template><srai> <star /> beeinflusst</srai></template>
 </category>
 <category><pattern>_ BEEINFLUßT HAT *</pattern>
-<template><srai> <star /> beeinflusst <von star index="2" /></srai></template>
+<template><srai> <star /> beeinflusst <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HAT DESTROIED</pattern>
 <template><srai> <star /> destroied</srai></template>
@@ -8500,7 +8500,7 @@
 <template><srai> <star /> trat</srai></template>
 </category>
 <category><pattern>_ EINGETRAGEN HAT *</pattern>
-<template><srai> <star / > <hereingekommen star index="2" /></srai></template>
+<template><srai> <star /> <star index="2" /></srai></template>
 </category>
 <category><pattern>_ IST BEENDET</pattern>
 <template><srai> <star /> ended</srai></template>
@@ -8920,7 +8920,7 @@
 <template><srai> <star /> sagte</srai></template>
 </category>
 <category><pattern>_ GESAGT HAT *</pattern>
-<template><srai> <star /> sagte <der star index="2" /></srai></template>
+<template><srai> <star /> sagte <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HAT den NAMEN</pattern>
 <template><srai> <star /> Namen</srai></template>
@@ -9070,7 +9070,7 @@
 <template><srai> <star /> mit der Bezeichnung</srai></template>
 </category>
 <category><pattern>_ GEKENNZEICHNET HAT, *</pattern>
-<template><srai> <star /> mit <Sterne-index="2" /></srai></template>
+<template><srai> <star /> mit <star index="2" /></srai></template>
 </category>
 <category><pattern>_ IST VERSCHRAUBT</pattern>
 <template><srai> <star /> verschraubt</srai></template>
@@ -11308,7 +11308,7 @@
 <template><srai> <star /> wird entstaubt</srai></template>
 </category>
 <category><pattern>_ BEKOMMEN HAT VERZWEIGTE</pattern>
-<template><srai> <star / > - Verzweigung</srai></template>
+<template><srai> <star /> - Verzweigung</srai></template>
 </category>
 <category><pattern>_ ABBEKOMMEN HAT, GEHÖRT</pattern>
 <template><srai> <star /> hören</srai></template>
@@ -11899,13 +11899,13 @@
 <template><srai> <star /> <star index="2" /></srai></template>
 </category>
 <category><pattern>_ IST NICHT * ES IST *</pattern>
-<template><srai> <star /> ist < - star-index="3" /></srai></template>
+<template><srai> <star /> ist <star index="3" /></srai></template>
 </category>
 <category><pattern>_ SEHR *</pattern>
 <template><srai> <star /> <star index="2" /></srai></template>
 </category>
 <category><pattern>_ JEMAND, der * SOWIE *</pattern>
-<template><srai> <star /> Somone who <star index="2" /></srai>. <srai> <star /> Somone who < - star-index="3" /></srai></template>
+<template><srai> <star /> Somone who <star index="2" /></srai>. <srai> <star /> Somone who <star index="3" /></srai></template>
 </category>
 <category><pattern>_ JEDER SCHEINT ZU STIMMEN, DASS *</pattern>
 <template><srai> <star index="2" /></srai></template>
@@ -11965,7 +11965,7 @@
 <template><srai> <star /> haben Sie auf <star index="2" /></srai></template>
 </category>
 <category><pattern>_ bekam auf *</pattern>
-<template><srai> <star / > <hereingekommen star index="2" /></srai></template>
+<template><srai> <star /> <star index="2" /></srai></template>
 </category>
 <category><pattern>_ ORIGINAL *</pattern>
 <template><srai> <star /> <star index="2" /></srai></template>
@@ -13033,7 +13033,7 @@
 <template><srai> <star /> beeinflusst</srai></template>
 </category>
 <category><pattern>_ ausgewirkt HABEN, *</pattern>
-<template><srai> <star /> beeinflusst <von star index="2" /></srai></template>
+<template><srai> <star /> beeinflusst <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HABEN DESTROIED</pattern>
 <template><srai> <star /> destroied</srai></template>
@@ -14458,7 +14458,7 @@
 <template><srai> <star /> trat</srai></template>
 </category>
 <category><pattern>_ EINGEGEBEN HABEN *</pattern>
-<template><srai> <star / > <hereingekommen star index="2" /></srai></template>
+<template><srai> <star /> <star index="2" /></srai></template>
 </category>
 <category><pattern>_ BEENDET HABEN</pattern>
 <template><srai> <star /> ended</srai></template>
@@ -14563,7 +14563,7 @@
 <template><srai> <star /> annoied <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HABEN *</pattern>
-<template><srai> <star /> MIT <Sterne-index="2" /></srai></template>
+<template><srai> <star /> MIT <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HABEN</pattern>
 <template><srai> <star /> got</srai></template>
@@ -14878,7 +14878,7 @@
 <template><srai> <star /> sagte</srai></template>
 </category>
 <category><pattern>_ GESAGT HABEN *</pattern>
-<template><srai> <star /> sagte <der star index="2" /></srai></template>
+<template><srai> <star /> sagte <star index="2" /></srai></template>
 </category>
 <category><pattern>_ BENANNTE</pattern>
 <template><srai> <star /> Namen</srai></template>
@@ -15028,7 +15028,7 @@
 <template><srai> <star /> mit der Bezeichnung</srai></template>
 </category>
 <category><pattern>_ GEKENNZEICHNET HABEN *</pattern>
-<template><srai> <star /> mit <Sterne-index="2" /></srai></template>
+<template><srai> <star /> mit <star index="2" /></srai></template>
 </category>
 <category><pattern>_ HABEN VERSCHRAUBTER</pattern>
 <template><srai> <star /> verschraubt</srai></template>

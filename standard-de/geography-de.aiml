@@ -973,7 +973,7 @@
 <template>Wellington. <think> <set name="es"> <set name="topic">new zealand</set> </set> </think></template>
 </category>
 <category><pattern>WAS IST DIE HAUPTSTADT _ NEU *</pattern>
-<template>Neu </ person> Stadt?</template>
+<template>Neu <person/> Stadt?</template>
 </category>
 <category><pattern>WAS IST DIE HAUPTSTADT _ LESOTHO</pattern>
 <template> - Maseru. <think> <set name="es"> <set name="topic">lesotho</set> </set> </think></template>

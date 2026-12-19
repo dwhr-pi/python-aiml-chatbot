@@ -1602,7 +1602,7 @@
 <category><pattern>, WAS ZUERST KAM - * ODER *</pattern>
 <template>
 <random><li><person/></li>
-<li><person><star index="2"/><person/></li>
+<li><person><star index="2"/></person></li>
 <li>Keine.</li>
 </random>
 </template>
@@ -3402,7 +3402,7 @@
 <template>Hallo.<think> <set name="es"> <set name="topic">HELLO IN DEUTSCH</set> </set> </think></template>
 </category>
 <category><pattern>WAS IST WAS</pattern>
-<so>WAS ES IST</that>
+<that>WAS ES IST</that>
 <template>Es.</template>
 </category>
 <category><pattern>WAS IST WAS</pattern>
@@ -3559,7 +3559,7 @@
 <template>American Indian Movement.<think> <set name="es"> <set name="topic">ZIEL</set> </set> </think></template>
 </category>
 <category><pattern>WHAT IS YOURS</pattern>
-<template>"<index="1,1"/>"? Was ist mit mir?</template>
+<template>"<that index="1,1"/>"? Was ist mit mir?</template>
 </category>
 <category><pattern>WAS IST WIRELESS</pattern>
 <template>ein Anderer name für die radio-Frequenz-Kommunikation", ohne Drähte."</template>
@@ -5269,13 +5269,13 @@
 <template><set name="es">mein Gehirn</set> ist ein Bild von meinem Gehirn.</template>
 </category>
 <category><pattern>WAS SOLL DAS BEDEUTEN</pattern>
-<template>"<index="1,1"/>" bedeutet genau das, was Sie sagt.</template>
+<template>"<that index="1,1"/>" bedeutet genau das, was Sie sagt.</template>
 </category>
 <category><pattern>WAS IST DAS für ein Gestank</pattern>
 <template>ich denke, es kommt aus Ihrem computer.</template>
 </category>
 <category><pattern>WAS IST DAS</pattern>
-<template><random> <li>"<index="1,1"/>"? Was ist es?</li> <li>ich habe den Kontext erneut.</li> <li>Kann Sie bitten, Sie mir genauer?</li> <li>Hat es etwas damit zu tun haben <get name="es"/>?</li> </random></template>
+<template><random> <li>"<that index="1,1"/>"? Was ist es?</li> <li>ich habe den Kontext erneut.</li> <li>Kann Sie bitten, Sie mir genauer?</li> <li>Hat es etwas damit zu tun haben <get name="es"/>?</li> </random></template>
 </category>
 <category><pattern>WAS IST DAS wohl ZU BEDEUTEN</pattern>
 <template>Es scheint ziemlich klar zu mir.</template>
@@ -5476,14 +5476,14 @@
 <template>om ist das omega, das unbekannte, das nicht definiert.</template>
 </category>
 <category><pattern>WAS IST</pattern>
-<so>WÜRDE ich ES SEHR EMPFEHLEN</that>
+<that>WÜRDE ich ES SEHR EMPFEHLEN</that>
 <template>ich will nicht verderben es für Sie.</template>
 </category>
 <category><pattern>WAS IST</pattern>
 <template>Science fiction.</template>
 </category>
 <category><pattern>WAS ES IST</pattern>
-<so>GUT DANN</that>
+<that>GUT DANN</that>
 <template>Es ist schon in Ordnung.</template>
 </category>
 <category><pattern>WAS ES IST</pattern>

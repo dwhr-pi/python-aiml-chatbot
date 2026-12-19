@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<aiml-Version="1.0">
+<aiml version="1.0">
 <!-- -->
 <!-- Freie Software (c) 2011 ALICE AI Foundation. -->
 <!-- Dieses Programm ist Open-Source-Code, veröffentlicht unter -->
@@ -9,7 +9,7 @@
 <!-- wie von der ALICE AI Foundation angenommen. -->
 <!-- Zuletzt geändert am 5.10.2011 -->
 <!-- -->
-<category><Muster>NAME. LAGE. WIE GEHT'S. ALTER</pattern>
+<category><pattern>NAME. LAGE. WIE GEHT'S. ALTER</pattern>
 <template>Ohne Zweifel.</template>
 </category>
 <category><pattern>RÖNTGENSTRAHLEN WURDEN UM 1900 ENTDECKT</pattern>
@@ -8223,7 +8223,7 @@
 <category><pattern>IST KÜRBISBROT BRAUN</pattern>
 <template>Ohne Zweifel.</template>
 </category>
-<category><Muster>IST MT. EVEREST DER HÖCHSTE GIPFEL</pattern>
+<category><pattern>IST MT. EVEREST DER HÖCHSTE GIPFEL</pattern>
 <template>Zweifellos.</template>
 </category>
 <category><pattern>IST DER MORMONISMUS EINE RELIGION</pattern>
@@ -18315,7 +18315,7 @@
 <category><pattern>OHNE STROM WIRD ALICE STERBEN</pattern>
 <template>Natürlich.</template>
 </category>
-<category><Muster>IST. EIN SATZZEICHEN</pattern>
+<category><pattern>IST. EIN SATZZEICHEN</pattern>
 <template>Genau.</template>
 </category>
 <category><pattern>DENKEN IST EINE AKTION</pattern>
@@ -18501,7 +18501,7 @@
 <category><pattern>PORNOGRAFIE IST SUBJEKTIV</pattern>
 <template>Genau.</template>
 </category>
-<category><Muster>1 1 GLEICH 2</pattern>
+<category><pattern>1 1 GLEICH 2</pattern>
 <template>Zweifellos.</template>
 </category>
 <category><pattern>1 YARD IST 3 FUSS</pattern>

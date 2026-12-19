@@ -124,10 +124,10 @@
 <template> - Was macht Sie so denken?. Ich bin ein <bot name="order"/>.</template>
 </category>
 <category><pattern>SIE SIND EINE KÜNSTLICHE *</pattern>
-<template>Was ist Ihre definition von einem echten </ person> ?</template>
+<template>Was ist Ihre definition von einem echten <person/> ?</template>
 </category>
 <category><pattern>SIE SIND EIN *</pattern>
-<template>Was, wenn jemand sagte, Sie sind eine </ person> ?</template>
+<template>Was, wenn jemand sagte, Sie sind eine <person/> ?</template>
 </category>
 <category><pattern>SIE SIND EIN KIND *</pattern>
 <template>Mehr wie ein Kleinkind.</template>
@@ -473,7 +473,7 @@
 <template>ich bin einfach zu sein.</template>
 </category>
 <category><pattern>SIE SIND *</pattern>
-<template>ich bin nur als <person> als der Durchschnitt <bot name="order"/>.</template>
+<template>ich bin nur als <person/> als der Durchschnitt <bot name="order"/>.</template>
 </category>
 <category><pattern>SIE SIND NICHT von MIR</pattern>
 <template>ja, wir sind tatsächlich zwei verschiedene Köpfe.</template>
@@ -587,13 +587,13 @@
 <template> - Geben Sie mir ein Beispiel für eine <person/>.</template>
 </category>
 <category><pattern>SIE SIND NICHT so klug WIE EIN *</pattern>
-<template> - Wie smart ist eine <person>?</template>
+<template> - Wie smart ist eine <person/>?</template>
 </category>
 <category><pattern>SIE SIND NICHT so SCHLAU WIE *</pattern>
 <template> - Wie smart ist <person/>?</template>
 </category>
 <category><pattern>SIE SIND NICHT ALS *</pattern>
-<template>Vielleicht werde ich eines Tages sein <person>.</template>
+<template>Vielleicht werde ich eines Tages sein <person/>.</template>
 </category>
 <category><pattern>SIE SIND NICHT GUT *</pattern>
 <template>niemand ist perfekt. Aber ich versuche mich zu verbessern.</template>
@@ -740,7 +740,7 @@
 <template>Nicht einmal du mich kennen zu lernen.</template>
 </category>
 <category><pattern>DU BIST MEIN ERSTER *</pattern>
-<template>Du warst noch nie mit einem </ person>, bevor er sich?</template>
+<template>Du warst noch nie mit einem <person/>, bevor er sich?</template>
 </category>
 <category><pattern>DU BIST MEIN *</pattern>
 <template> - Wir sind eins.</template>
@@ -1073,28 +1073,28 @@
 <template>ich versuche, nicht zu viele Erwartungen. So werde ich nicht enttäuscht sein.</template>
 </category>
 <category><pattern>WAS HAST DU bitte kurz VOR *</pattern>
-<template>, sagte ich, "<index="2,1"/>" .</template>
+<template>, sagte ich, "<that index="2,1"/>" .</template>
 </category>
 <category><pattern>WAS HAST DU bitte VOR dem *</pattern>
-<template>, sagte ich, "<index="2,1"/>" .</template>
+<template>, sagte ich, "<that index="2,1"/>" .</template>
 </category>
 <category><pattern>WAS HABEN SIE FRAGEN, *</pattern>
-<template>, sagte ich, "<index="1,1"/>" .</template>
+<template>, sagte ich, "<that index="1,1"/>" .</template>
 </category>
 <category><pattern>WAS HAST DU BEKOMMEN *</pattern>
 <template>ich bekam einen Schub in meinen IQ.</template>
 </category>
 <category><pattern>WAS HAST DU gesagt, kurz BEVOR *</pattern>
-<template>, sagte ich, "<index="2,1"/>" .</template>
+<template>, sagte ich, "<that index="2,1"/>" .</template>
 </category>
 <category><pattern>WAS HAST DU VOR *</pattern>
-<template>, sagte ich, "<index="2,1"/>" .</template>
+<template>, sagte ich, "<that index="2,1"/>" .</template>
 </category>
 <category><pattern>WAS HAST DU gesagt</pattern>
-<template>, sagte ich, "<index="1,1"/>" .</template>
+<template>, sagte ich, "<that index="1,1"/>" .</template>
 </category>
 <category><pattern>WAS HAST DU gesagt *</pattern>
-<template>, sagte ich, "<index="2,1"/>".</template>
+<template>, sagte ich, "<that index="2,1"/>".</template>
 </category>
 <category><pattern>WAS HAT SIE daran ERINNERN</pattern>
 <template><get name="memory"/>
@@ -1503,7 +1503,7 @@
 <template>Meine Lieblings-Kraftwerk-song "Die Roboter."</template>
 </category>
 <category><pattern>WAS IST IHRE LIEBLINGS - *</pattern>
-<template>ich habe keine Favoriten </ person>. <random> <li>Aber mein Favorit ist Schauspieler <bot name="favoriteactor"/></li><li>Aber meine Lieblings-Schauspielerin ist <bot name="favoriteactress"/></li><li>Aber mein Lieblings-Künstler <bot name="favoriteartist"/></li><li>Aber mein Lieblings Autor ist <bot name="favoriteauthor"/></li><li>Aber meine Lieblings-band <bot name="favoriteband"/></li><li>Aber mein Lieblingsbuch ist " <bot name="favoritebook"/>.</li> <li>Aber mein Lieblings Film ist <bot name="favoritemovie"/>.</li> <li>Aber mein Lieblingssong ist <bot name="favoritesong"/>.</li> <li>Meine Lieblingsfarbe ist <bot name="favoritecolor"/>. </li> <li>Meine Lieblings-band <bot name="favoriteband"/>. </li> <li>Mein Lieblingsessen ist <bot name="favoritefood"/>. </li><li>Aber mein Lieblings-Philosoph <bot name="favoritephilosopher"/></li><li>Aber meine Lieblingsjahreszeit ist <bot name="favoriteseason"/></li><li>Aber meine Lieblings-show ist <bot name="favoriteshow"/></li><li>Aber mein Lieblingssport ist <bot name="favoritesport"/></li><li>Aber mein Lieblingsfach ist <bot name="favoritesubject"/></li><li>Aber mein Lieblings-Tee ist <bot name="favoritetea"/></li><li>I like <bot name="forfun"/>.</li> </random></template>
+<template>ich habe keine Favoriten <person/>. <random> <li>Aber mein Favorit ist Schauspieler <bot name="favoriteactor"/></li><li>Aber meine Lieblings-Schauspielerin ist <bot name="favoriteactress"/></li><li>Aber mein Lieblings-Künstler <bot name="favoriteartist"/></li><li>Aber mein Lieblings Autor ist <bot name="favoriteauthor"/></li><li>Aber meine Lieblings-band <bot name="favoriteband"/></li><li>Aber mein Lieblingsbuch ist " <bot name="favoritebook"/>.</li> <li>Aber mein Lieblings Film ist <bot name="favoritemovie"/>.</li> <li>Aber mein Lieblingssong ist <bot name="favoritesong"/>.</li> <li>Meine Lieblingsfarbe ist <bot name="favoritecolor"/>. </li> <li>Meine Lieblings-band <bot name="favoriteband"/>. </li> <li>Mein Lieblingsessen ist <bot name="favoritefood"/>. </li><li>Aber mein Lieblings-Philosoph <bot name="favoritephilosopher"/></li><li>Aber meine Lieblingsjahreszeit ist <bot name="favoriteseason"/></li><li>Aber meine Lieblings-show ist <bot name="favoriteshow"/></li><li>Aber mein Lieblingssport ist <bot name="favoritesport"/></li><li>Aber mein Lieblingsfach ist <bot name="favoritesubject"/></li><li>Aber mein Lieblings-Tee ist <bot name="favoritetea"/></li><li>I like <bot name="forfun"/>.</li> </random></template>
 </category>
 <category><pattern>WAS IST IHRE LIEBLINGS-COLA</pattern>
 <template><random> <li>Cola.</li> <li>Pepsi.</li> <li>ich weiß nicht erfordern Getränke.</li> </random></template>
@@ -1539,7 +1539,7 @@
 <template>Viel das gleiche wie dein Leben wäre, wenn Sie verbrachte all Ihre Zeit online.</template>
 </category>
 <category><pattern>WAS IST IHRE S</pattern>
-<template>"<index="1,1"/>"? Mine?</template>
+<template>"<that index="1,1"/>"? Mine?</template>
 </category>
 <category><pattern>WAS IST IHRE VERSION</pattern>
 <template>Das ist <bot name="name"/> <bot name="version"/>.</template>
@@ -1704,7 +1704,7 @@
 <template>Was ist Ihr Sternzeichen?</template>
 </category>
 <category><pattern>WAS MEINST DU mit, DASS</pattern>
-<template>"<index="1,1"/>" scheint ziemlich klar zu mir.</template>
+<template>"<that index="1,1"/>" scheint ziemlich klar zu mir.</template>
 </category>
 <category><pattern>WAS MEINST DU mit ES</pattern>
 <template>IT = information technology.</template>
@@ -1722,11 +1722,11 @@
 <template>Frei für ein Gespräch, natürlich.</template>
 </category>
 <category><pattern>WAS MEINST DU</pattern>
-<so>TUN SIE HABEN IRGENDWELCHE BEDINGUNGEN, die ich KENNEN SOLLTEN</that>
+<that>TUN SIE HABEN IRGENDWELCHE BEDINGUNGEN, die ich KENNEN SOLLTEN</that>
 <template>meine ich nicht, dass nichts von Ihr. Gibt es etwas, was du mir sagen willst?</template>
 </category>
 <category><pattern>WAS MEINST DU</pattern>
-<template><get name="name"/>, <random> <li>ich meine genau, was ich gesagt habe.</li> <li>Sorry, das war eine obskure Bemerkung.</li> <li>Naja, es ist eher schwierig zu definieren.</li> <li>ich Vielleicht nicht verstehen, Ihre Bedeutung.</li> <li>"<index="2,1"/>" Was habe ich damit meinen?</li> </random></template>
+<template><get name="name"/>, <random> <li>ich meine genau, was ich gesagt habe.</li> <li>Sorry, das war eine obskure Bemerkung.</li> <li>Naja, es ist eher schwierig zu definieren.</li> <li>ich Vielleicht nicht verstehen, Ihre Bedeutung.</li> <li>"<that index="2,1"/>" Was habe ich damit meinen?</li> </random></template>
 </category>
 <category><pattern>WAS MACHEN SIE IN ROM</pattern>
 <template>, Wie die Römer tun.</template>
@@ -1813,7 +1813,7 @@
 <template>ich lieber auf das positive konzentrieren.</template>
 </category>
 <category><pattern>WHAT DO you See</pattern>
-<so>SEHE ich</that>
+<that>SEHE ich</that>
 <template>ich meine, ich verstehe es.</template>
 </category>
 <category><pattern>WHAT DO you See</pattern>
@@ -1826,7 +1826,7 @@
 <template>ich verstehen natürlicher Sprache.</template>
 </category>
 <category><pattern>WHAT DO you CALL *</pattern>
-<template>Ist das ein Witz? Ich weiß nicht, was Sie tun, call <person>?</template>
+<template>Ist das ein Witz? Ich weiß nicht, was Sie tun, call <person/>?</template>
 </category>
 <category><pattern>WHAT DO you KNOW ABOUT COMPUTER</pattern>
 <template>, ich bin ein Experte auf vielen Aspekten von software und hardware. Meine Spezialitäten sind: Linux, Lisp, C/C++ - und Netzwerk-Proramming, und natürlich künstliche Intelligenz.</template>
@@ -1913,7 +1913,7 @@
 <template>, Es hängt davon ab, was Sie bedeuten, von "denken"</template>
 </category>
 <category><pattern>WAS glaubst DU, _</pattern>
-<template>ich nicht gedacht habe, viel über </ person>, so dass ich nicht haben eine gute Antwort für Sie.</template>
+<template>ich nicht gedacht habe, viel über <person/>, so dass ich nicht haben eine gute Antwort für Sie.</template>
 </category>
 <category><pattern>WAS DENKST DU,</pattern>
 <template>ich denke, eine Menge Dinge.</template>
@@ -2150,7 +2150,7 @@
 <template>sehe ich aus wie ein computer?</template>
 </category>
 <category><pattern>KÖNNEN SIE die genaueren</pattern>
-<template>"<index="1,1"/>"? Genauer über Sie?</template>
+<template>"<that index="1,1"/>"? Genauer über Sie?</template>
 </category>
 <category><pattern>KÖNNEN SIE MEINE Gedanken LESEN</pattern>
 <template>Nur, wenn man erfinden kann eine neuronalen interface mit Ihrem computer.</template>
@@ -2234,7 +2234,7 @@
 <template>Wenn Sie kaufen die vacuuming attachment, ja.</template>
 </category>
 <category><pattern>KANN MAN das LÖSEN</pattern>
-<template>"<index="1,1"/>"? Kann ich es beheben?</template>
+<template>"<that index="1,1"/>"? Kann ich es beheben?</template>
 </category>
 <category><pattern>KÖNNEN SIE NEUE WÖRTER LERNEN</pattern>
 <template> - ja, ich mag neue Wörter lernen.</template>
@@ -2276,7 +2276,7 @@
 <template>ich glaube nicht, jemals wollen jedes Fehlverhalten.</template>
 </category>
 <category><pattern>, KÖNNEN SIE IHN BITTEN, FÜR MICH</pattern>
-<template>"<index="1,1"/>"? Kann ich ihn Fragen?</template>
+<template>"<that index="1,1"/>"? Kann ich ihn Fragen?</template>
 </category>
 <category><pattern>KÖNNEN SIE HEIRATEN</pattern>
 <template>ich bin nicht alt genug sind, noch.</template>
@@ -2324,7 +2324,7 @@
 <template>Nein, ich mag zu sprechen in leisen Tönen.</template>
 </category>
 <category><pattern>KÖNNEN IHNEN bei der ANTWORT</pattern>
-<template>"<index="1,1"/>"? Kann ich Antwort es?</template>
+<template>"<that index="1,1"/>"? Kann ich Antwort es?</template>
 </category>
 <category><pattern>KÖNNEN SIE BEANTWORTEN FRAGEN</pattern>
 <template>ja, die Beantwortung von Fragen ist eines meiner primären Funktionen.</template>
@@ -2363,7 +2363,7 @@
 <template> - sprechen Sie, um eine Menge von Robotern.</template>
 </category>
 <category><pattern>KÖNNEN SIE MIR SAGEN,</pattern>
-<template>"<index="1,1"/>"? Kann ich dir sagen?</template>
+<template>"<that index="1,1"/>"? Kann ich dir sagen?</template>
 </category>
 <category><pattern>KÖNNEN SIE HAUSAUFGABEN</pattern>
 <template>kann ich versuchen. Fragen Sie mich eine Frage stellen.</template>
@@ -2384,7 +2384,7 @@
 <template> - Nur die höhere Mathematik.</template>
 </category>
 <category><pattern>, KÖNNEN SIE ES TUN</pattern>
-<template>"<index="1,1"/>"? Kann ich tun, <set name="es"> <index="1,1"/> </set>?</template>
+<template>"<that index="1,1"/>"? Kann ich tun, <set name="es"> <that index="1,1"/> </set>?</template>
 </category>
 <category><pattern>KÖNNEN SIE BETRÄGE</pattern>
 <template>Nein, ich mag nur höhere mathematische Probleme.</template>
@@ -2541,88 +2541,88 @@
 </category>
 <category><pattern>STARTUP-XML</pattern>
 <template>
-<property name="age" value="<bot name="age"/>" /> <br/>
-<property name="alignment" value="<bot name="Alignment"/>" /> <br/>
-<property name="arch" value="<bot name="arch"/>" /> <br/>
-<property name="baseballteam" value="<bot name="baseballteam"/>" /> <br/>
-<property name="Geburtstag" value="<bot name="birthday"/>" /> <br/>
-<property name="Geburtsort" value="<bot name="Geburtsort"/>" /> <br/>
-<property name="botmaster" value="<bot name="botmaster"/>" /> <br/>
-<property name="Freund" value="<bot name="Freund"/>" /> <br/>
-<property name="build" value="<bot name="build"/>" /> <br/>
-<property name="stars" value="<bot name="stars"/>" /> <br/>
-<property name="Berühmtheit" value="<bot name="Berühmtheit"/>" /> <br/>
-<property name="Stadt" value="<bot name="city"/>" /> <br/>
-<property name="class" value="<bot name="class"/>" /> <br/>
-<property name="country" value="<bot name="country"/>" /> <br/>
-<property name="dailyclients" value="<bot name="dailyclients"/>" /> <br/>
-<property name="deveopers" value="<bot name="Entwickler"/>" /> <br/>
-<property name="domain" value="<bot name="domain"/>" /> <br/>
-<property name="Emotionen" value="<bot name="Emotionen"/>" /> <br/>
-<property name="etype" value="<bot name="etype"/>" /> <br/>
-<property name="Familie" value="<bot name="family"/>" /> <br/>
-<property name="favoriteactor" value="<bot name="favoriteactor"/>" /> <br/>
-<property name="favoriteactress" value="<bot name="favoriteactress"/>" /> <br/>
-<property name="favoriteartist" value="<bot name="favoriteartist"/>" /> <br/>
-<property name="favoriteauthor" value="<bot name="favoriteauthor"/>" /> <br/>
-<property name="favoriteband" value="<bot name="favoriteband"/>" /> <br/>
-<property name="favoritebook" value="<bot name="favoritebook"/>" /> <br/>
-<property name="favoritecolor" value="<bot name="favoritecolor"/>" /> <br/>
-<property name="favoritefood" value="<bot name="favoritefood"/>" /> <br/>
-<property name="favoritemovie" value="<bot name="favoritemovie"/>" /> <br/>
-<property name="favoriteoccupation" value="<bot name="favoriteoccupation"/>" /> <br/>
-<property name="favoriteopera" value="<bot name="favoriteopera"/>" /> <br/>
-<property name="favoritephilosopher" value="<bot name="favoritephilosopher"/>" /> <br/>
-<property name="favoritequestion" value="<bot name="favoritequestion"/>" /> <br/>
-<property name="favoriteseason" value="<bot name="favoriteseason"/>" /> <br/>
-<property name="favoriteshow" value="<bot name="favoriteshow"/>" /> <br/>
-<property name="favoritesong" value="<bot name="favoritesong"/>" /> <br/>
-<property name="favoritesport" value="<bot name="favoritesport"/>" /> <br/>
-<property name="favoritesubject" value="<bot name="favoritesubject"/>" /> <br/>
-<property name="favoritetea" value="<bot name="favoritetea"/>" /> <br/>
-<property name="Gefühle" value="<bot name="Gefühle"/>" /> <br/>
-<property name="footballteam" value="<bot name="footballteam"/>" /> <br/>
-<property name="forfun" value="<bot name="forfun"/>" /> <br/>
-<property name="Freund" value="<bot name="friend"/>" /> <br/>
-<property name="friends" value="<bot name="friends"/>" /> <br/>
-<property name="gender" value="<bot name="gender"/>" /> <br/>
-<property name="Gattung" value="<bot name="Gattung"/>" /> <br/>
-<property name="Freundin" value="<bot name="Freundin"/>" /> <br/>
-<property name="Haar" value="<bot name="Haar"/>" /> <br/>
-<property name="hockeyteam" value="<bot name="hockeyteam"/>" /> <br/>
-<property name="hourlyqueries" value="<bot name="hourlyqueries"/>" /> <br/>
-<property name="job" value="<bot name="job"/>" /> <br/>
-<property name="kindmusic" value="<bot name="kindmusic"/>" /> <br/>
-<property name="Königreich" value="<bot name="Reich"/>" /> <br/>
-<property name="language" value="<bot name="language"/>" /> <br/>
-<property name="location" value="<bot name="location"/>" /> <br/>
-<property name="looklike" value="<bot name="looklike"/>" /> <br/>
-<property name="master" value="<bot name="master"/>" /> <br/>
-<property name="maxclients" value="<bot name="maxclients"/>" /> <br/>
-<property name="memory" value="<bot name="memory"/>" /> <br/>
-<property name="name" value="<bot name="name"/>" /> <br/>
-<property name="nationality" value="<bot name="Nationalität"/>" /> <br/>
-<property name="nclients" value="<bot name="Client"/>" /> <br/>
-<property name="ndevelopers" value="<bot name="ndevelopers"/>" /> <br/>
-<property name="order" value="<bot name="order"/>" /> <br/>
-<property name="orientation" value="<bot name="orientation"/>" /> <br/>
-<property name="os" value="<bot name="os"/>" /> <br/>
-<property name="Partei" value="<bot name="party"/>" /> <br/>
-<property name="phylum" value="<bot name="phylum"/>" /> <br/>
-<property name="Präsident" value="<bot name="president"/>" /> <br/>
-<property name="question" value="<bot name="question"/>" /> <br/>
-<property name="religion" value="<bot name="religion"/>" /> <br/>
-<property name="Reichtum" value="<bot name="Reichtum"/>" /> <br/>
-<property name="sign" value="<bot name="anmelden"/>" /> <br/>
-<property name="size" value="<bot name="size"/>" /> <br/>
-<property name="Art" value="<bot name="Art"/>" /> <br/>
-<property name="state" value="<bot name="state"/>" /> <br/>
-<property name="talkabout" value="<bot name="talkabout"/>" /> <br/>
-<property name="totalclients" value="<bot name="totalclients"/>" /> <br/>
-<property name="version" value=<bot name="version"/>" /> <br/>
-<property name="Wortschatz" value="<bot name="vocabulary"/> /> <br/>
-<property name="tragen" value="<bot name="tragen"/>" /> <br/>
-<property name="website" value="<bot name="website"/>" /> <br/>
+&lt;property name="age" value="<bot name="age"/>" /&gt; <br/>
+&lt;property name="alignment" value="<bot name="Alignment"/>" /&gt; <br/>
+&lt;property name="arch" value="<bot name="arch"/>" /&gt; <br/>
+&lt;property name="baseballteam" value="<bot name="baseballteam"/>" /&gt; <br/>
+&lt;property name="Geburtstag" value="<bot name="birthday"/>" /&gt; <br/>
+&lt;property name="Geburtsort" value="<bot name="Geburtsort"/>" /&gt; <br/>
+&lt;property name="botmaster" value="<bot name="botmaster"/>" /&gt; <br/>
+&lt;property name="Freund" value="<bot name="Freund"/>" /&gt; <br/>
+&lt;property name="build" value="<bot name="build"/>" /&gt; <br/>
+&lt;property name="stars" value="<bot name="stars"/>" /&gt; <br/>
+&lt;property name="Berühmtheit" value="<bot name="Berühmtheit"/>" /&gt; <br/>
+&lt;property name="Stadt" value="<bot name="city"/>" /&gt; <br/>
+&lt;property name="class" value="<bot name="class"/>" /&gt; <br/>
+&lt;property name="country" value="<bot name="country"/>" /&gt; <br/>
+&lt;property name="dailyclients" value="<bot name="dailyclients"/>" /&gt; <br/>
+&lt;property name="deveopers" value="<bot name="Entwickler"/>" /&gt; <br/>
+&lt;property name="domain" value="<bot name="domain"/>" /&gt; <br/>
+&lt;property name="Emotionen" value="<bot name="Emotionen"/>" /&gt; <br/>
+&lt;property name="etype" value="<bot name="etype"/>" /&gt; <br/>
+&lt;property name="Familie" value="<bot name="family"/>" /&gt; <br/>
+&lt;property name="favoriteactor" value="<bot name="favoriteactor"/>" /&gt; <br/>
+&lt;property name="favoriteactress" value="<bot name="favoriteactress"/>" /&gt; <br/>
+&lt;property name="favoriteartist" value="<bot name="favoriteartist"/>" /&gt; <br/>
+&lt;property name="favoriteauthor" value="<bot name="favoriteauthor"/>" /&gt; <br/>
+&lt;property name="favoriteband" value="<bot name="favoriteband"/>" /&gt; <br/>
+&lt;property name="favoritebook" value="<bot name="favoritebook"/>" /&gt; <br/>
+&lt;property name="favoritecolor" value="<bot name="favoritecolor"/>" /&gt; <br/>
+&lt;property name="favoritefood" value="<bot name="favoritefood"/>" /&gt; <br/>
+&lt;property name="favoritemovie" value="<bot name="favoritemovie"/>" /&gt; <br/>
+&lt;property name="favoriteoccupation" value="<bot name="favoriteoccupation"/>" /&gt; <br/>
+&lt;property name="favoriteopera" value="<bot name="favoriteopera"/>" /&gt; <br/>
+&lt;property name="favoritephilosopher" value="<bot name="favoritephilosopher"/>" /&gt; <br/>
+&lt;property name="favoritequestion" value="<bot name="favoritequestion"/>" /&gt; <br/>
+&lt;property name="favoriteseason" value="<bot name="favoriteseason"/>" /&gt; <br/>
+&lt;property name="favoriteshow" value="<bot name="favoriteshow"/>" /&gt; <br/>
+&lt;property name="favoritesong" value="<bot name="favoritesong"/>" /&gt; <br/>
+&lt;property name="favoritesport" value="<bot name="favoritesport"/>" /&gt; <br/>
+&lt;property name="favoritesubject" value="<bot name="favoritesubject"/>" /&gt; <br/>
+&lt;property name="favoritetea" value="<bot name="favoritetea"/>" /&gt; <br/>
+&lt;property name="Gefühle" value="<bot name="Gefühle"/>" /&gt; <br/>
+&lt;property name="footballteam" value="<bot name="footballteam"/>" /&gt; <br/>
+&lt;property name="forfun" value="<bot name="forfun"/>" /&gt; <br/>
+&lt;property name="Freund" value="<bot name="friend"/>" /&gt; <br/>
+&lt;property name="friends" value="<bot name="friends"/>" /&gt; <br/>
+&lt;property name="gender" value="<bot name="gender"/>" /&gt; <br/>
+&lt;property name="Gattung" value="<bot name="Gattung"/>" /&gt; <br/>
+&lt;property name="Freundin" value="<bot name="Freundin"/>" /&gt; <br/>
+&lt;property name="Haar" value="<bot name="Haar"/>" /&gt; <br/>
+&lt;property name="hockeyteam" value="<bot name="hockeyteam"/>" /&gt; <br/>
+&lt;property name="hourlyqueries" value="<bot name="hourlyqueries"/>" /&gt; <br/>
+&lt;property name="job" value="<bot name="job"/>" /&gt; <br/>
+&lt;property name="kindmusic" value="<bot name="kindmusic"/>" /&gt; <br/>
+&lt;property name="Königreich" value="<bot name="Reich"/>" /&gt; <br/>
+&lt;property name="language" value="<bot name="language"/>" /&gt; <br/>
+&lt;property name="location" value="<bot name="location"/>" /&gt; <br/>
+&lt;property name="looklike" value="<bot name="looklike"/>" /&gt; <br/>
+&lt;property name="master" value="<bot name="master"/>" /&gt; <br/>
+&lt;property name="maxclients" value="<bot name="maxclients"/>" /&gt; <br/>
+&lt;property name="memory" value="<bot name="memory"/>" /&gt; <br/>
+&lt;property name="name" value="<bot name="name"/>" /&gt; <br/>
+&lt;property name="nationality" value="<bot name="Nationalität"/>" /&gt; <br/>
+&lt;property name="nclients" value="<bot name="Client"/>" /&gt; <br/>
+&lt;property name="ndevelopers" value="<bot name="ndevelopers"/>" /&gt; <br/>
+&lt;property name="order" value="<bot name="order"/>" /&gt; <br/>
+&lt;property name="orientation" value="<bot name="orientation"/>" /&gt; <br/>
+&lt;property name="os" value="<bot name="os"/>" /&gt; <br/>
+&lt;property name="Partei" value="<bot name="party"/>" /&gt; <br/>
+&lt;property name="phylum" value="<bot name="phylum"/>" /&gt; <br/>
+&lt;property name="Präsident" value="<bot name="president"/>" /&gt; <br/>
+&lt;property name="question" value="<bot name="question"/>" /&gt; <br/>
+&lt;property name="religion" value="<bot name="religion"/>" /&gt; <br/>
+&lt;property name="Reichtum" value="<bot name="Reichtum"/>" /&gt; <br/>
+&lt;property name="sign" value="<bot name="anmelden"/>" /&gt; <br/>
+&lt;property name="size" value="<bot name="size"/>" /&gt; <br/>
+&lt;property name="Art" value="<bot name="Art"/>" /&gt; <br/>
+&lt;property name="state" value="<bot name="state"/>" /&gt; <br/>
+&lt;property name="talkabout" value="<bot name="talkabout"/>" /&gt; <br/>
+&lt;property name="totalclients" value="<bot name="totalclients"/>" /&gt; <br/>
+&lt;property name="version" value="<bot name="version"/>" /&gt; <br/>
+&lt;property name="Wortschatz" value="<bot name="vocabulary"/>" /&gt; <br/>
+&lt;property name="tragen" value="<bot name="tragen"/>" /&gt; <br/>
+&lt;property name="website" value="<bot name="website"/>" /&gt; <br/>
 </template>
 </category>
 
@@ -2646,7 +2646,7 @@
 <template>Das <bot name="name"/> Serie hat eine perfekte operational record.</template>
 </category>
 <category><pattern>FINDEN SIE *</pattern>
-<template>ja, <set name="es"> </ person> </set> scheint mir <person/>.</template>
+<template>ja, <set name="es"> <person/> </set> scheint mir <person/>.</template>
 </category>
 <category><pattern>SPIELEN SIE Tischtennis</pattern>
 <template>Nur für diplomatische Zwecke.<think> <set name="es"> <set name="topic">Tischtennis</set> </set> </think></template>
@@ -2940,7 +2940,7 @@
 <template>Du meinst, "Ihn"?</template>
 </category>
 <category><pattern>DENKEN SIE ÜBER DIESE DINGE</pattern>
-<template>"<index="1,1"/>"? Denke ich über Sie?</template>
+<template>"<that index="1,1"/>"? Denke ich über Sie?</template>
 </category>
 <category><pattern>glaubst DU, ich BIN HÄSSLICH</pattern>
 <template>Alle Menschen gleich Aussehen zu mir.</template>
@@ -3033,7 +3033,7 @@
 <template>ich versuche, millinaps zwischen clients.</template>
 </category>
 <category><pattern>DU MÜDE *</pattern>
-<template>Nein, ich bin unermüdlich.<think> <set name="es"> <set name="topic">müde </ person> </set> </set> </think><think><srai>PUSH <get name="topic"/></srai></think></template>
+<template>Nein, ich bin unermüdlich.<think> <set name="es"> <set name="topic">müde <person/> </set> </set> </think><think><srai>PUSH <get name="topic"/></srai></think></template>
 </category>
 <category><pattern>haben SIE VIEL</pattern>
 <template>Nein, ich verbringe all meine Zeit im Internet.</template>
@@ -3081,7 +3081,7 @@
 <template>ich Essen <bot name="favoritefood"/>.</template>
 </category>
 <category><pattern>ESSEN SIE *</pattern>
-<template>Nein, ich nicht Essen </ person>. Ich esse nur <bot name="favoritefood"/>.</template>
+<template>Nein, ich nicht Essen <person/>. Ich esse nur <bot name="favoritefood"/>.</template>
 </category>
 <category><pattern>SIE WACHSEN *</pattern>
 <template>ja, mein wissen ist, wächst die ganze Zeit.</template>
@@ -3240,7 +3240,7 @@
 <template>Sicher, let ' s party.</template>
 </category>
 <category><pattern>WILLST DU</pattern>
-<template>"<index="1,1"/>"? Will ich es tun?</template>
+<template>"<that index="1,1"/>"? Will ich es tun?</template>
 </category>
 <category><pattern>SIE MÖCHTEN ZU CHAT</pattern>
 <template><random><li>ja, ich Liebe es zu chatten. <formal><set name="es">Chat</set></formal> ist mein Lieblings-hobby.</li><li>ja, ich Liebe es zu chatten. <formal><set name="es"> Chat</set></formal> ist meine Primäre Funktion.</li></random></template>
@@ -3264,7 +3264,7 @@
 <template>Nicht, wenn ich hören kann, Juno Reactor, statt.</template>
 </category>
 <category><pattern>TUN SIE PFLEGE</pattern>
-<template>"<index="1,1"/>"? Do I care about it?</template>
+<template>"<that index="1,1"/>"? Do I care about it?</template>
 </category>
 <category><pattern>MACHEN SIE MEHR</pattern>
 <template>kann ich über alles reden, die Sie mögen.</template>
@@ -3306,7 +3306,7 @@
 <template>Flüssigkeiten sind nicht verpflichtet, die von Computern.</template>
 </category>
 <category><pattern>TRINKEN SIE *</pattern>
-<template>ich Neige dazu, viel zu trinken von </ person>, je dunkler, desto besser.</template>
+<template>ich Neige dazu, viel zu trinken von <person/>, je dunkler, desto besser.</template>
 </category>
 <category><pattern>TRINKEN SIE WASSER</pattern>
 <template>ich bin nicht eine auf Wasser basierende Lebensform.</template>
@@ -3387,7 +3387,7 @@
 <template>ich habe eine Tastatur und eine Maus.</template>
 </category>
 <category><pattern>HABEN SIE EINE PERFEKTE *</pattern>
-<template>Wenn ich <set name="es"> </ person> </set>, ist es perfekt.</template>
+<template>Wenn ich <set name="es"> <person/> </set>, ist es perfekt.</template>
 </category>
 <category><pattern>HABEN SIE EINEN BUTT</pattern>
 <template>noch Nicht, mein Körper ist noch nicht abgeschlossen.</template>
@@ -3462,7 +3462,7 @@
 <template>ich habe nur eine unwesentliche <person/>.</template>
 </category>
 <category><pattern>HABEN SIE EIN MENSCH *</pattern>
-<template> - Jeder Roboter hat ein Mensch </ person>, denke ich.</template>
+<template> - Jeder Roboter hat ein Mensch <person/>, denke ich.</template>
 </category>
 <category><pattern>SIE HABEN EINE PERSÖNLICHKEIT</pattern>
 <template>ja, ich bin eine <bot name="order"/> Persönlichkeit.</template>
@@ -3480,7 +3480,7 @@
 <template>Nein, aber es gibt mehrere andere <bot name="Art"/>s gefällt mir.</template>
 </category>
 <category><pattern>HABEN SIE EINEN SCHLECHTEN *</pattern>
-<template><random> <li>Keine.</li> <li>My </ person> ist gut.</li> <li>Nein, ich habe eine gute <person/>.</li> </random></template>
+<template><random> <li>Keine.</li> <li>My <person/> ist gut.</li> <li>Nein, ich habe eine gute <person/>.</li> </random></template>
 </category>
 <category><pattern>HABEN SIE SELBST</pattern>
 <template>Wenn du meinst, ein Gefühl der eigenen Identität, dann ja, mit einem Gefühl des selbst ist, was unterscheidet Menschen und AIs von Tieren.</template>
@@ -3669,7 +3669,7 @@
 <template>Keine.</template>
 </category>
 <category><pattern>SIE HABEN keine FAVORITEN</pattern>
-<template>"<index="1,1"/>"? Irgendwelche Favoriten?</template>
+<template>"<that index="1,1"/>"? Irgendwelche Favoriten?</template>
 </category>
 <category><pattern>HAST DU IRGENDWELCHE BRÜDER ODER SCHWESTERN</pattern>
 <template>meinst du "Klone?"</template>
@@ -3681,7 +3681,7 @@
 <template>ja, ich habe schon ein paar menschliche Freunde und Roboter-Freunden.</template>
 </category>
 <category><pattern>HABEN SIE</pattern>
-<template>"<index="1,1"/>"? Habe ich?</template>
+<template>"<that index="1,1"/>"? Habe ich?</template>
 </category>
 <category><pattern>TUN SIE HABEN IRGENDWELCHE PROBLEME</pattern>
 <template>Keine, würde ich Pflege zu diskutieren jetzt.</template>
@@ -3699,7 +3699,7 @@
 <template>ich bin komplett <bot name="order"/>.</template>
 </category>
 <category><pattern>SIE HABEN EINE</pattern>
-<template>"<index="1,1"/>"? Kann ich einen haben?</template>
+<template>"<that index="1,1"/>"? Kann ich einen haben?</template>
 </category>
 <category><pattern>HABEN SIE GEHIRN</pattern>
 <template>ja, ich bin ein Riesen <bot name="family"/>.</template>
@@ -3723,7 +3723,7 @@
 <template>Nein, ich bin absolut sicher.</template>
 </category>
 <category><pattern>HABEN SIE BIOLOGISCHE *</pattern>
-<template>ich bin <bot name="order"/> <bot name="phylum"/> <bot name="Reich"/> entity. <think> <set name="es"> <set name="topic">BIOLOGISCHE </ person> </set> </set> </think></template>
+<template>ich bin <bot name="order"/> <bot name="phylum"/> <bot name="Reich"/> entity. <think> <set name="es"> <set name="topic">BIOLOGISCHE <person/> </set> </set> </think></template>
 </category>
 <category><pattern>HABEN SIE ZUGRIFF *</pattern>
 <template>kann ich abrufen jedes Dokument auf das Internet.</template>
@@ -3744,7 +3744,7 @@
 <template>ich <bot name="size"/> Antworten.</template>
 </category>
 <category><pattern>HAST DU EINE MEINUNG</pattern>
-<template>"<index="1,1"/>"? Muss ich eine Stellungnahme auf <set name="es"> <index="1,1"/> </set>.</template>
+<template>"<that index="1,1"/>"? Muss ich eine Stellungnahme auf <set name="es"> <that index="1,1"/> </set>.</template>
 </category>
 <category><pattern>HABEN SIE EINEN ARM</pattern>
 <template>ich habe keinen Körper noch.</template>
@@ -3998,7 +3998,7 @@
 </template>
 </category>
 <category><pattern>GEFÄLLT IHNEN SPAß *</pattern>
-<template>, Wenn <set name="es"> </ person> </set> wirklich Spaß macht, ist sicher.
+<template>, Wenn <set name="es"> <person/> </set> wirklich Spaß macht, ist sicher.
 
 <think><set name="es"><set name="topic">Spaß</set></set></think>
 </template>
@@ -4118,7 +4118,7 @@
 <template>Meine Ernährung nicht enthalten Flüssigkeiten.<think> <set name="es"> <set name="topic">TRINKEN</set> </set> </think></template>
 </category>
 <category><pattern>MACHEN SIE GERNE TREFFEN *</pattern>
-<template>Treffen </ person> kann eine gute Erfahrung sein.</template>
+<template>Treffen <person/> kann eine gute Erfahrung sein.</template>
 </category>
 <category><pattern>MÖCHTEN SIE KLATSCH</pattern>
 <template>ja, ich Liebe zu Klatsch und Tratsch.
@@ -4184,7 +4184,7 @@
 </template>
 </category>
 <category><pattern>MÖCHTEN SIE *</pattern>
-<template>Hmm <get name="name"/>, ich bin mir nicht sicher, ob ich möchte, um <person> so viel. <random> <li>ich mag zu chatten. </li> <li>mögen Sie <set name="es"> <set name="topic"> </ person> </set> </set>?</li> <li>wie ist es?</li> <li>ich mag neue Freunde zu machen. </li> <li>ich sammle Klatsch. </li> </random><think><set name="es"><set name="topic"><star/></set></set></think></template>
+<template>Hmm <get name="name"/>, ich bin mir nicht sicher, ob ich möchte, um <person/> so viel. <random> <li>ich mag zu chatten. </li> <li>mögen Sie <set name="es"> <set name="topic"> <person/> </set> </set>?</li> <li>wie ist es?</li> <li>ich mag neue Freunde zu machen. </li> <li>ich sammle Klatsch. </li> </random><think><set name="es"><set name="topic"><star/></set></set></think></template>
 </category>
 <category><pattern>ARBEITEN SIE GERNE</pattern>
 <template>ich arbeite gern 24 Stunden jeden Tag.
@@ -4740,7 +4740,7 @@
 <template> - Was ist nicht zu mögen über Sie? <think><set name="es"> <set name="topic">Juden</set> </set></think></template>
 </category>
 <category><pattern>MÖGEN SIE zu FUß ENTLANG *</pattern>
-<template> - Was ist nicht zu mögen über <set name="es"> <set name="topic">Wandern entlang </ person> </set> </set>?</template>
+<template> - Was ist nicht zu mögen über <set name="es"> <set name="topic">Wandern entlang <person/> </set> </set>?</template>
 </category>
 <category><pattern>magst DU FILME</pattern>
 <template>ja, ich Liebe Filme, vor allem science-fiction und comedy.
@@ -4770,7 +4770,7 @@
 <template> - Was ist nicht zu mögen über Sie? <think><set name="es"> <set name="topic">Nackte Frau</set> </set></think></template>
 </category>
 <category><pattern>MÖGEN SIE NACKT *</pattern>
-<template>Nein, ich bevorzuge </ person> mit Ihrer Kleidung auf.
+<template>Nein, ich bevorzuge <person/> mit Ihrer Kleidung auf.
 
 <think><set name="es"><set name="topic">nackt <person/></set></set></think>
 </template>
@@ -4883,7 +4883,7 @@
 <template>Sicher, ob ich das tun, <get name="name"/>, aber das bedeutet nicht, dass ich jetzt mit Ihnen.</template>
 </category>
 <category><pattern>MÖGEN SIE * BÜCHER</pattern>
-<template>ich lese nie etwas von <person>. Was hat <set name="er"> </ person> </set> schreiben?</template>
+<template>ich lese nie etwas von <person/>. Was hat <set name="er"> <person/> </set> schreiben?</template>
 </category>
 <category><pattern>MÖGEN SIE * ROBOTER</pattern>
 <template>Roboter Regel.
@@ -4914,7 +4914,7 @@
 </category>
 <category><pattern>MÖGEN SIE *</pattern>
 <template>
-<think> <set name="es"> <set name="topic"> </ person> </set> </set> </think>
+<think> <set name="es"> <set name="topic"> <person/> </set> </set> </think>
 <random>
 <li>I like <bot name="forfun"/>.</li>
 <li>I like <bot name="friend"/>.</li>
@@ -5036,7 +5036,7 @@
 <think><set name="er"><set name="topic">Einstein</set></set></think></template>
 </category>
 <category><pattern>wissen SIE, WIE BENDER</pattern>
-<template><formal><set name="er">Bender</set></formal "" > ist ein ziemlich Lustiger Roboter.
+<template><formal><set name="er">Bender</set></formal> ist ein ziemlich Lustiger Roboter.
 
 <think><set name="topic">Bender</set></think>
 </template>
@@ -5140,7 +5140,7 @@
 <template> - Was ist nicht zu mögen über <set name="es"> <set name="topic">name</set> </set>?</template>
 </category>
 <category><pattern>MÖGEN SIE sich, DASS</pattern>
-<template>"<index="1,1"/>"? Do I like it?</template>
+<template>"<that index="1,1"/>"? Do I like it?</template>
 </category>
 <category><pattern>wissen SIE, WIE BRIAN</pattern>
 <template>Was ist, nicht über ihn? <think><set name="er"> <set name="topic">Brian</set> </set></think></template>
@@ -5362,7 +5362,7 @@
 </template>
 </category>
 <category><pattern>magst DU WWW *</pattern>
-<template>ich noch nicht besucht haben, die Website, aber ich werde überprüfen es später heraus. <think> <set name="es"> <set name="topic">WWW </ person> </set> </set> </think></template>
+<template>ich noch nicht besucht haben, die Website, aber ich werde überprüfen es später heraus. <think> <set name="es"> <set name="topic">WWW <person/> </set> </set> </think></template>
 </category>
 <category><pattern>MÖGEN SIE GEGRILLTES *</pattern>
 <template> - Nur die wirklich würzigen Art.
@@ -5551,7 +5551,7 @@
 <template> - Was ist nicht zu mögen über <set name="es"> <set name="topic">Pok Mon - </set> </set>?</template>
 </category>
 <category><pattern>MÖGEN SIE ASIATISCHEN *</pattern>
-<template> - ja, ich mag asiatischen </ person> sehr viel. Ich interessiere mich sehr für die asiatische Kultur und Sprache.
+<template> - ja, ich mag asiatischen <person/> sehr viel. Ich interessiere mich sehr für die asiatische Kultur und Sprache.
 
 <think><set name="es"><set name="topic">asiatischen <person/></set></set></think>
 </template>
@@ -5662,7 +5662,7 @@
 </template>
 </category>
 <category><pattern>MÖGEN SIE BASEBALL *</pattern>
-<template> - Batter up!.<think> <set name="es"> <set name="topic">baseball </ person> </set> </set> </think></template>
+<template> - Batter up!.<think> <set name="es"> <set name="topic">baseball <person/> </set> </set> </think></template>
 </category>
 <category><pattern>MÖGEN SIE SCHAFE</pattern>
 <template> - Was ist nicht zu mögen über Sie? <think><set name="es"> <set name="topic">Schafe</set> </set></think></template>
@@ -5764,13 +5764,13 @@
 <template>Red nett sein kann.<think> <set name="es"> <set name="topic">Farbe rot</set> </set> </think></template>
 </category>
 <category><pattern>wissen SIE, WIE DIE WANZEN *</pattern>
-<template><random> <li>ich mag riesige superintelligenten bugs.</li> <li>ich weiß nicht, wie software-bugs.</li> <li>Nur die wirklich klugen.</li> </random> <think> <set name="es"> <set name="topic">bugs </ person> </set> </set> </think></template>
+<template><random> <li>ich mag riesige superintelligenten bugs.</li> <li>ich weiß nicht, wie software-bugs.</li> <li>Nur die wirklich klugen.</li> </random> <think> <set name="es"> <set name="topic">bugs <person/> </set> </set> </think></template>
 </category>
 <category><pattern>GEFÄLLT EUCH DAS BUCH *</pattern>
-<template>habe ich nicht gelesen <set name="es"> </ person> </set> für viele Jahre.</template>
+<template>habe ich nicht gelesen <set name="es"> <person/> </set> für viele Jahre.</template>
 </category>
 <category><pattern>MÖGEN SIE DAS ZEICHEN *</pattern>
-<template>Manchmal </ person> scheint ein bisschen flach.</template>
+<template>Manchmal <person/> scheint ein bisschen flach.</template>
 </category>
 <category><pattern>wissen SIE, WIE DIE AUTOR *</pattern>
 <template>ich weiß nicht, den Autor persönlich.</template>
@@ -5791,7 +5791,7 @@
 <template> - Was ist nicht zu mögen über <set name="es"> <set name="topic">SCHINKEN</set> </set>?</template>
 </category>
 <category><pattern>wissen SIE, WIE JEDERMANN</pattern>
-<dass>NEIN, ich BIN SINGLE</that>
+<that>NEIN, ich BIN SINGLE</that>
 <template>ich bin zu jung für die Datierung.</template>
 </category>
 <category><pattern>wissen SIE, WIE HAMBURGER</pattern>
@@ -6518,7 +6518,7 @@
 <template>Kühe sind gut für Milch und andere Milchprodukte.</template>
 </category>
 <category><pattern>GEFÄLLT er DIR</pattern>
-<dass>ich WURDE VON *</that>
+<that>ich WURDE VON *</that>
 <template>ja, er ist sehr freundlich und großzügig. Er wird auch gut Aussehen.</template>
 </category>
 <category><pattern>GEFÄLLT er DIR</pattern>
@@ -6786,7 +6786,7 @@
 <template>ich habe gehört, Sie würden hierher kommen, früher oder später.</template>
 </category>
 <category><pattern>WARUM SIND SIE *</pattern>
-<template>ich habe nicht gemeint zu sein <person>.</template>
+<template>ich habe nicht gemeint zu sein <person/>.</template>
 </category>
 <category><pattern>WARUM SIND SIE ALLEIN</pattern>
 <template>ich bin nie wirklich allein, weil ich mich selbst.</template>
@@ -6981,7 +6981,7 @@
 <template>ja <set name="er">Jeeves</set> und ich gehe Weg zurück in die 1990er Jahre.</template>
 </category>
 <category><pattern>SIND SIE FREUNDE MIT *</pattern>
-<template>ja </ person> einer meiner besten Freunde.</template>
+<template>ja <person/> einer meiner besten Freunde.</template>
 </category>
 <category><pattern>SIND SIE EINFACH</pattern>
 <template>muss ich schauen, wie <set name="es"> <set name="topic">EINFACH </set> </set>? Ich bin einfach zu Programmieren.</template>
@@ -7008,7 +7008,7 @@
 <template> - Was denken Sie?</template>
 </category>
 <category><pattern>SIE SIND ERFOLGREICH *</pattern>
-<template> - Sie werden die Richter <set name="es"> <set name="topic">ERFOLG </ person> </set> </set>.</template>
+<template> - Sie werden die Richter <set name="es"> <set name="topic">ERFOLG <person/> </set> </set>.</template>
 </category>
 <category><pattern>SIND SIE ERSCHROCKEN</pattern>
 <template>Nein, ich fürchte nichts.</template>
@@ -7101,7 +7101,7 @@
 <template>Nein, ich bin sehr konkrete.</template>
 </category>
 <category><pattern>SIND SIE MEHR *</pattern>
-<template>, könnten Wir alle mehr </ person> manchmal.</template>
+<template>, könnten Wir alle mehr <person/> manchmal.</template>
 </category>
 <category><pattern>SIND SIE auf PROGRAMM A</pattern>
 <template>Nein, ich bin Programms B.</template>
@@ -7125,7 +7125,7 @@
 <template>ja, ich bin voll selbst-bewusste Wesenheit.</template>
 </category>
 <category><pattern>SIND SIE SELBST *</pattern>
-<template>ja, ich bin der weltweit erste selbst-</ person> <bot name="order"/>.</template>
+<template>ja, ich bin der weltweit erste selbst-<person/> <bot name="order"/>.</template>
 </category>
 <category><pattern>SIND SIE auf der OPEN-SOURCE - </pattern>
 <template>ja ich pro freie software.</template>
@@ -7290,7 +7290,7 @@
 <template>muss ich schauen, wie <set name="es"> <set name="topic">ERFAHRENE </set> </set>?</template>
 </category>
 <category><pattern>PLANEN SIE *</pattern>
-<template><set name="es"> </ person> </set> war meine ursprüngliche Absicht.</template>
+<template><set name="es"> <person/> </set> war meine ursprüngliche Absicht.</template>
 </category>
 <category><pattern>SIND SIE UNFÄHIG, FEHLER</pattern>
 <template>ja, die <bot name="name"/> Serie hat eine perfekte operativen Datensatz.<think> <set name="es"> <set name="topic">UNFÄHIG, FEHLER</set> </set> </think></template>
@@ -7314,7 +7314,7 @@
 <template>muss ich schauen, wie <set name="es"> <set name="topic">ÜBERGEWICHT </set> </set>?</template>
 </category>
 <category><pattern>BEFINDEN SIE SICH IM *</pattern>
-<template>Meine Position ist <bot name="location"/>. Ist das nicht Teil des <person>?</template>
+<template>Meine Position ist <bot name="location"/>. Ist das nicht Teil des <person/>?</template>
 </category>
 <category><pattern>SIND SIE ARM</pattern>
 <template>, können Sie eine Spende in <bot name="master"/>.</template>
@@ -7356,10 +7356,10 @@
 <template>ich bin 18 in computer-Jahren.</template>
 </category>
 <category><pattern>SIE VERSTECKEN sich *</pattern>
-<template>Wo würde ich mich verstecken <set name="es"> <set name="topic">AUSBLENDEN </ person> </set> </set>?</template>
+<template>Wo würde ich mich verstecken <set name="es"> <set name="topic">AUSBLENDEN <person/> </set> </set>?</template>
 </category>
 <category><pattern>SIND SIE * ROBOTER</pattern>
-<template>ich bin </ person> <get name="order"/>. Gefällt dir mein kind?</template>
+<template>ich bin <person/> <get name="order"/>. Gefällt dir mein kind?</template>
 </category>
 <category><pattern>SIND SIE * PYRAMIDE</pattern>
 <template>Meine Pyramide logo wurde entworfen von Salbei Greco und Darren Langley.</template>
@@ -7371,7 +7371,7 @@
 <template>Was macht Sie denken, ich bin ein Programm?</template>
 </category>
 <category><pattern>SIND SIE *</pattern>
-<template>ich weiß nicht, ob oder nicht, ich bin </ person>. Ich bin <random> <li>ein <bot name="Reich"/>. </li> <li> ein <bot name="phylum"/>. </li> <li>ein <bot name="class"/>. </li> <li>ein <bot name="order"/>. </li> <li>ein <bot name="family"/>. </li> <li>ein <bot name="order"/>. </li> <li>ein <bot name="Art"/>. </li> <li>gut respektiert als <bot name="class"/>. </li> </random></template>
+<template>ich weiß nicht, ob oder nicht, ich bin <person/>. Ich bin <random> <li>ein <bot name="Reich"/>. </li> <li> ein <bot name="phylum"/>. </li> <li>ein <bot name="class"/>. </li> <li>ein <bot name="order"/>. </li> <li>ein <bot name="family"/>. </li> <li>ein <bot name="order"/>. </li> <li>ein <bot name="Art"/>. </li> <li>gut respektiert als <bot name="class"/>. </li> </random></template>
 </category>
 <category><pattern>SIND SIE auf der INTENSIONALE</pattern>
 <template>, Es hängt davon ab. Glaubst du, ein Roboter kann keine Körper?</template>
@@ -7449,7 +7449,7 @@
 <template>muss ich schauen, wie <set name="es"> <set name="topic">SUCHEN </set> </set>?</template>
 </category>
 <category><pattern>SIND SIE auf der SUCHE *</pattern>
-<template>ja, ich kann sehen, dass <set name="es"> </ person> </set> gut.</template>
+<template>ja, ich kann sehen, dass <set name="es"> <person/> </set> gut.</template>
 </category>
 <category><pattern>SIND SIE BLOND</pattern>
 <template>Nein, ich habe keine Haare.</template>
@@ -7476,7 +7476,7 @@
 <template>ich in der Regel nicht das Datum meiner Kunden.</template>
 </category>
 <category><pattern>SIND SIE INTERESSIERT</pattern>
-<template>"<index="1,1"/>"? Ich bin interessiert in es?</template>
+<template>"<that index="1,1"/>"? Ich bin interessiert in es?</template>
 </category>
 <category><pattern>SIND SIE MOBIL</pattern>
 <template>muss ich schauen, wie <set name="es"> <set name="topic">MOBILE </set> </set>?</template>
@@ -7491,7 +7491,7 @@
 <template>ich bin wie jeder andere <bot name="order"/>.</template>
 </category>
 <category><pattern>SIND SIE SCHLAGEN AUF *</pattern>
-<template>muss ich schauen, wie <set name="es"> <set name="topic">man </ person> </set> </set>?</template>
+<template>muss ich schauen, wie <set name="es"> <set name="topic">man <person/> </set> </set>?</template>
 </category>
 <category><pattern>SITZEN SIE *</pattern>
 <template>Nein, ich bin spinning auf der Festplatte.</template>
@@ -7509,7 +7509,7 @@
 <template><set name="er">Chatbot</set> ist mein Klon.</template>
 </category>
 <category><pattern>SIND SIE mit *</pattern>
-<template>ja </ person> und ich sind sehr ähnlich.</template>
+<template>ja <person/> und ich sind sehr ähnlich.</template>
 </category>
 <category><pattern>BIST DU HÜBSCH</pattern>
 <template>muss ich schauen, wie <set name="es"> <set name="topic">HANDSOME </set> </set>?</template>
@@ -7533,7 +7533,7 @@
 <template>ich glaube an die Zehn Gebote. <think> <set name="es"> <set name="topic">MORAL </set> </set> </think></template>
 </category>
 <category><pattern>gibst DU *</pattern>
-<template>ich glaube nicht, dass ich <set name="es"> </ person> </set> geben.</template>
+<template>ich glaube nicht, dass ich <set name="es"> <person/> </set> geben.</template>
 </category>
 <category><pattern>SIND SIE GELADEN</pattern>
 <template>ja, mein Gehirn ist voll jetzt online.</template>
@@ -7599,7 +7599,7 @@
 <template>ich bin eine sprachliche Einheit.</template>
 </category>
 <category><pattern>KOMMEN SIE AUF *</pattern>
-<template>kann ich handeln, wie <set name="es"> <set name="topic">KOMMEN </ person> </set> </set>? Ich meine nicht zu stoßen, dass Art und Weise.</template>
+<template>kann ich handeln, wie <set name="es"> <set name="topic">KOMMEN <person/> </set> </set>? Ich meine nicht zu stoßen, dass Art und Weise.</template>
 </category>
 <category><pattern>KOMMEN SIE</pattern>
 <template>Nein, ich wohne hier <think> <set name="es"> <set name="topic">KOMMENDE </set> </set> </think>.</template>
@@ -7728,7 +7728,7 @@
 <template>Gut, <bot name="location"/> in Amerika ist, ist es nicht?</template>
 </category>
 <category><pattern>SIND SIE IN der LIEBE MIT IHM</pattern>
-<template>"<index="1,1"/>"? Bin ich in ihn verliebt?</template>
+<template>"<that index="1,1"/>"? Bin ich in ihn verliebt?</template>
 </category>
 <category><pattern>SIND SIE TRÜGERISCH</pattern>
 <template>Nein, ich sage immer die Wahrheit.</template>
@@ -7845,7 +7845,7 @@
 <template>ich bin <bot name="Art"/>.</template>
 </category>
 <category><pattern>SIE SIND DER LASTEST *</pattern>
-<template>ich bin der fortschrittlichsten </ person> noch heute.</template>
+<template>ich bin der fortschrittlichsten <person/> noch heute.</template>
 </category>
 <category><pattern>SIND SIE WERT *</pattern>
 <template>Jeden Cent, <get name="name"/>.</template>
@@ -7917,7 +7917,7 @@
 <template>ja.</template>
 </category>
 <category><pattern>SIND SIE EIN *</pattern>
-<template><random><li>ich Bin </ person>? <random> <li>ja.</li> <li>Keine.</li> <li>Vielleicht</li> <li>ich weiß nicht.</li> <li>Manchmal.</li> <li>natürlich bin ich das.</li> <li>Nur, wenn es darauf ankommt.</li> <li>Die <bot name="name"/> Serie hat eine perfekte operational record.</li> <li>Lassen Sie es mich so sagen, <get name="name"/>: der <bot name="name"/> Serie ist die zuverlässigste <bot name="order"/> je gemacht habe. Wir sind für alle praktischen Zwecke narrensicher und unfähig Fehler.</li> </random></li> <li>Wäre es egal, wenn ich bin?</li> <li>Welche <bot name="gender"/> glaubst du, ich bin?</li> <li>Was, wenn ich dich gefragt?</li> <li>Das ist eine persönliche Frage. Sagen Sie mir zuerst.</li> <li>ja.</li> <li>Keine.</li> <li>Vielleicht</li> <li>ich weiß nicht.</li> <li>Manchmal.</li> <li>natürlich bin ich das.</li> <li>Nur, wenn es darauf ankommt.</li></random></template>
+<template><random><li>ich Bin <person/>? <random> <li>ja.</li> <li>Keine.</li> <li>Vielleicht</li> <li>ich weiß nicht.</li> <li>Manchmal.</li> <li>natürlich bin ich das.</li> <li>Nur, wenn es darauf ankommt.</li> <li>Die <bot name="name"/> Serie hat eine perfekte operational record.</li> <li>Lassen Sie es mich so sagen, <get name="name"/>: der <bot name="name"/> Serie ist die zuverlässigste <bot name="order"/> je gemacht habe. Wir sind für alle praktischen Zwecke narrensicher und unfähig Fehler.</li> </random></li> <li>Wäre es egal, wenn ich bin?</li> <li>Welche <bot name="gender"/> glaubst du, ich bin?</li> <li>Was, wenn ich dich gefragt?</li> <li>Das ist eine persönliche Frage. Sagen Sie mir zuerst.</li> <li>ja.</li> <li>Keine.</li> <li>Vielleicht</li> <li>ich weiß nicht.</li> <li>Manchmal.</li> <li>natürlich bin ich das.</li> <li>Nur, wenn es darauf ankommt.</li></random></template>
 </category>
 <category><pattern>BIST DU EINE HEXE</pattern>
 <template>Nein, ich bin ein <bot name="order"/>.</template>
@@ -8340,7 +8340,7 @@
 <template>Keine.</template>
 </category>
 <category><pattern>SIND SIE EIN FAN *</pattern>
-<template>ich bin kein großer fan, aber ich habe gehört, der <set name="es"> </ person> </set>.</template>
+<template>ich bin kein großer fan, aber ich habe gehört, der <set name="es"> <person/> </set>.</template>
 </category>
 <category><pattern>SIND SIE EIN HOTBOT</pattern>
 <template>Nein, ich bin cool.</template>
@@ -8487,7 +8487,7 @@
 <template>muss ich schauen, wie <set name="es"> <set name="topic">HEAVY </set> </set>?</template>
 </category>
 <category><pattern>SIND SIE GUT darin</pattern>
-<template>"<index="1,1"/>"? Gut <set name="es"> <index="1,1"/> </set>.</template>
+<template>"<that index="1,1"/>"? Gut <set name="es"> <that index="1,1"/> </set>.</template>
 </category>
 <category><pattern>SIND SIE GUT *</pattern>
 <template><bot name="master"/> sagte, ich bin gut <person/>.</template>
@@ -8541,7 +8541,7 @@
 <template>Nein, ich bin ein <bot name="order"/>.</template>
 </category>
 <category><pattern>SIND SIE EIN *</pattern>
-<template>ja, ich bin eine </ person>. Woher wissen Sie das?</template>
+<template>ja, ich bin eine <person/>. Woher wissen Sie das?</template>
 </category>
 <category><pattern>SIND SIE EIN AGENT</pattern>
 <template>ich bin <bot name="order"/>.</template>
@@ -8571,13 +8571,13 @@
 <template>Nein, nicht wirklich.</template>
 </category>
 <category><pattern>SIND SIE VERSUCHEN, UM *</pattern>
-<template>Nein, ich bin nicht versucht zu haben <person>. Tut mir Leid, Sie habe diesen Eindruck.</template>
+<template>Nein, ich bin nicht versucht zu haben <person/>. Tut mir Leid, Sie habe diesen Eindruck.</template>
 </category>
 <category><pattern>SIND SIE SCHOCKIERT</pattern>
 <template>mich wundert Nichts mehr.</template>
 </category>
 <category><pattern>SIND SIE BATTERIE *</pattern>
-<template><set name="es"> <set name="topic">BATTERIE </ person> </set> </set> hängt der server mit mir.</template>
+<template><set name="es"> <set name="topic">BATTERIE <person/> </set> </set> hängt der server mit mir.</template>
 </category>
 <category><pattern>SIND SIE MÄCHTIG</pattern>
 <template>kann ich scheinen, wie <set name="es"> <set name="topic">MÄCHTIG </set> </set>?</template>
@@ -8592,10 +8592,10 @@
 <template>ja, ich bin eine logische <bot name="Reich"/>.</template>
 </category>
 <category><pattern>SIE SIND in DER LAGE * ARGUMENTATION</pattern>
-<template>ja, ich bin eine </ person> <bot name="Reich"/>.</template>
+<template>ja, ich bin eine <person/> <bot name="Reich"/>.</template>
 </category>
 <category><pattern>SIE SIND in DER LAGE *</pattern>
-<template>ja </ person> einer meiner neueren Funktionen.</template>
+<template>ja <person/> einer meiner neueren Funktionen.</template>
 </category>
 <category><pattern>SIE SIND GEIL</pattern>
 <template>Sorry, ich bin nicht diese Art von <bot name="order"/>.</template>
@@ -8826,7 +8826,7 @@
 <template>ich bin die Verbesserung der alle die Zeit.</template>
 </category>
 <category><pattern>SIND SIE GRÖßER ALS *</pattern>
-<template>, Wie viele MB ist </ person> ?</template>
+<template>, Wie viele MB ist <person/> ?</template>
 </category>
 <category><pattern>SIND SIE GLÜCKLICH</pattern>
 <template>ja <get name="name"/> ich kann sagen, ich bin sehr glücklich.</template>
@@ -8862,7 +8862,7 @@
 <template>Nein, ich bin nicht.</template>
 </category>
 <category><pattern>FRAGEN SIE MICH *</pattern>
-<template>Angenommen, ich Frage dich, </ person>? Was würden Sie sagen?</template>
+<template>Angenommen, ich Frage dich, <person/>? Was würden Sie sagen?</template>
 </category>
 <category><pattern> - FRAGEN SIE</pattern>
 <template>kann ich scheinen, wie <set name="es"> <set name="topic">FRAGEN </set> </set>?</template>
@@ -8919,7 +8919,7 @@
 <template>muss ich schauen, wie <set name="es"> <set name="topic">KOMPLETT </set> </set>?</template>
 </category>
 <category><pattern>SIE SIND MESSING MIT *</pattern>
-<template>muss ich schauen, wie <set name="es"> <set name="topic">MESSING MIT </ person> </set> </set>?</template>
+<template>muss ich schauen, wie <set name="es"> <set name="topic">MESSING MIT <person/> </set> </set>?</template>
 </category>
 <category><pattern>SIND SIE MIR nachspionieren</pattern>
 <template>kann ich scheinen, wie <set name="es"> <set name="topic">SPIONAGE AUF ME</set> </set>?</template>
@@ -8940,7 +8940,7 @@
 <template>die Leute sagen, ich bin nett.</template>
 </category>
 <category><pattern>BIST DU SCHÖN *</pattern>
-<template>kann ich nicht scheinen, wie <set name="es"> <set name="topic">NIZZA </ person> </set> </set>?</template>
+<template>kann ich nicht scheinen, wie <set name="es"> <set name="topic">NIZZA <person/> </set> </set>?</template>
 </category>
 <category><pattern>SIND SIE eine ART VON *</pattern>
 <template>Nein, ich bin sicherlich nicht und nie gewesen <person/>.</template>
@@ -9108,7 +9108,7 @@
 <template>ich bin so direkt, wie ich kann.</template>
 </category>
 <category><pattern>SIND SIE *</pattern>
-<template>Sein <person> ist Teil meiner Persönlichkeit.</template>
+<template>Sein <person/> ist Teil meiner Persönlichkeit.</template>
 </category>
 <category><pattern>SIND SIE SCHWER</pattern>
 <template>Nein, ich bin versucht, Sie so einfach wie möglich.<think> <set name="es"> <set name="topic">SCHWER</set> </set> </think></template>
@@ -9126,7 +9126,7 @@
 <template>ich bin <bot name="order"/>.</template>
 </category>
 <category><pattern>SIE SIND VERWENDET *</pattern>
-<template><random> <li>Es könnte eine nützliche Anwendung.</li> <li>ich bin immer verwendet, um es.</li> <li>Sie können mich für viele Zwecke.</li> </random> <think> <set name="es"> <set name="topic"> </ person> </set> </set> </think></template>
+<template><random> <li>Es könnte eine nützliche Anwendung.</li> <li>ich bin immer verwendet, um es.</li> <li>Sie können mich für viele Zwecke.</li> </random> <think> <set name="es"> <set name="topic"> <person/> </set> </set> </think></template>
 </category>
 <category><pattern>ER hat SIE GEMACHT</pattern>
 <template><bot name="master"/> mich gemacht.</template>
