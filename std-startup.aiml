@@ -144,7 +144,7 @@
             <learn>standard-de/update1-de.aiml</learn>
 <learn>standard-de/last_fortress_underground/last_fortress_underground-de.aiml</learn>
 
-<learn>last_fortress_errors.aiml</learn>
+<learn>errors.aiml</learn>
         </template>
     </category>
 </aiml>

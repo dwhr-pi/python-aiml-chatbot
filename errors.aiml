@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+  <!-- Fallback für gültige, aber unbekannte Eingaben. Leere Eingaben werden in safe_respond.py abgefangen. -->
+  <category>
+    <pattern>HILFE</pattern>
+    <template>Bitte stelle eine konkrete Frage zum Spiel, zum Beispiel: WAS IST EINE APC, WAS IST VIP oder WAS SIND ALLIANZEN?</template>
+  </category>
+  <category>
+    <pattern>HELP</pattern>
+    <template>Ask me about APCs, heroes, buildings, research, gear, alliances, seasons or VIP.</template>
+  </category>
+  <category>
+    <pattern>ICH WEISS NICHT</pattern>
+    <template>Kein Problem. Nenne mir bitte einen konkreten Begriff aus dem Spiel oder frage zum Beispiel: WAS IST FORSCHUNG?</template>
+  </category>
+  <!-- Must be loaded after the standard AIML set so it acts as the final fallback. -->
+  <category>
+    <pattern>*</pattern>
+    <template>Das kenne ich noch nicht sicher. Versuche es mit einer kürzeren Frage, zum Beispiel WAS IST APC, WAS IST VIP oder WAS SIND HELDEN?</template>
+  </category>
+</aiml>
